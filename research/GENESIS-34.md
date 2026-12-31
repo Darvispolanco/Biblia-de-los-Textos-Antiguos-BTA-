@@ -1,8 +1,8 @@
 # Investigación textual y lingüística — Génesis 34
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Versión:** borrador de trabajo 0.1  
-**Estado:** provisional; colación crítica completa y revisión externa independiente pendientes.
+**Versión:** primera edición publicada 1.0  
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance y método
 Traducción de trabajo desde el hebreo. No se emplean traducciones españolas como fuente, base, autoridad ni comparador. El WLC es una representación digital del Códice de Leningrado y no agota la evidencia textual. El relato contiene violencia y abuso; se conserva el sentido del texto sin incorporar detalles gráficos ni justificar las acciones de los personajes.
