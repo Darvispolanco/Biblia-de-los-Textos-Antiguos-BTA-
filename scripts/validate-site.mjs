@@ -36,3 +36,10 @@ assert.match(genesis, /GÉNESIS · CAPÍTULO 1/, "No se encuentra la página de 
 assert.equal((genesis.match(/class="verse"/g) || []).length, 31, "Génesis 1 debe contener 31 versículos");
 assert.match(app, /window\.location\.href="genesis-1\.html"/, "El capítulo 1 de Génesis no está conectado al lector");
 console.log("Validación correcta: Génesis 1 publicado con 31 versículos y acceso desde la biblioteca.");
+
+assert.ok(app.includes("grid.hidden=true"), "El lector debe reemplazar la biblioteca sin desplazar la página");
+assert.ok(!app.includes("reader.scrollIntoView"), "El lector no debe forzar desplazamiento automático");
+assert.ok(genesis.includes('data-panel="panel-text"') && genesis.includes('data-panel="panel-notes"') && genesis.includes('data-panel="panel-research"'), "Génesis 1 debe separar texto, notas y fuentes en apartados");
+assert.equal((genesis.match(/class="chapter-panel/g) || []).length, 3, "Génesis 1 debe tener tres paneles independientes");
+console.log("Validación correcta: lector en el mismo lugar y apartados independientes para texto, notas y fuentes.");
+
