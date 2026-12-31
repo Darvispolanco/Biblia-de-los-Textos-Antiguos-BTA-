@@ -63,7 +63,7 @@ En 4:11–12 el suelo (אֲדָמָה) aparece como receptor de la sangre y como
 
 ### 3.8 Génesis 4:15 — לָכֵן / οὐχ οὕτως
 
-El texto masorético tiene לָכֵן («por tanto/por eso»), mientras que la LXX y otras versiones antiguas presentan una lectura equivalente a οὐχ οὕτως («no así/no será así»). La diferencia puede corresponder a una variante hebrea o a una solución traductora ante la frase. La traducción BTA mantiene «por eso» en el aparato de base, pero el texto español de trabajo ha optado por «No será así» para hacer legible la respuesta de protección; esto implica seguir la lectura antigua reflejada en la LXX, no una lectura masorética literal. Esta decisión debe considerarse provisional y queda marcada para revisión.
+El texto masorético tiene לָכֵן («por tanto/por eso»), mientras que la LXX y otras versiones antiguas presentan una lectura equivalente a οὐχ οὕτως («no así/no será así»). La diferencia puede corresponder a una variante hebrea o a una solución traductora ante la frase. La traducción principal sigue la lectura masorética «por eso». La LXX y otras versiones antiguas reflejan una lectura equivalente a «no será así». Se mantiene la variante en el aparato sin sustituir silenciosamente el texto base.
 
 La frase שִׁבְעָתַיִם יֻקָּם expresa venganza siete veces/sietefold. No determina por sí sola un sistema de represalias ni una práctica judicial.
 
@@ -111,7 +111,7 @@ La unidad tiene paralelismo poético: «escuchen mi voz / presten oído a mi pal
 1. Revisar si «con la ayuda de YHWH» en 4:1 explicita demasiado la frase hebrea; valorar una formulación más abierta.
 2. Reevaluar la solución de 4:7 tras cotejar gramáticas y comentarios especializados; no convertir una lectura probable en certeza.
 3. Mantener el aparato de 4:8 con la distinción explícita entre MT, SP, LXX y 4QGenᵇ.
-4. Reconsiderar el texto español de 4:15: actualmente «No será así» sigue la lectura de LXX, mientras que el expediente declara el MT como base principal. Debe armonizarse en revisión futura; para esta versión de trabajo se señala de forma transparente.
+4. La decisión de 4:15 quedó armonizada: el texto principal sigue לָכֵן («por eso») del MT y la lectura «no será así» de la LXX permanece en el aparato.
 5. Cotejar transliteración de nombres propios y los matices de instrumentos y metalurgia con diccionarios especializados.
 6. Verificar las variantes de 4:24 en una edición crítica de LXX antes de fijar la formulación española definitiva.
 
