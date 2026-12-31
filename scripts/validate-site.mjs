@@ -1,0 +1,32 @@
+import { readFileSync } from "node:fs";
+import assert from "node:assert/strict";
+
+const app = readFileSync("app.js", "utf8");
+const html = readFileSync("index.html", "utf8");
+
+function readArray(name) {
+  const match = app.match(new RegExp("const " + name + "=\\[(.*?)\\];", "s"));
+  assert.ok(match, `No se encontró el arreglo ${name}`);
+  return JSON.parse(`[${match[1]}]`);
+}
+
+const oldBooks = readArray("oldBooks");
+const newBooks = readArray("newBooks");
+const chapterCounts = readArray("chapterCounts");
+const allBooks = [...oldBooks, ...newBooks];
+
+assert.equal(oldBooks.length, 39, "El Antiguo Testamento debe contener 39 libros");
+assert.equal(newBooks.length, 27, "El Nuevo Testamento debe contener 27 libros");
+assert.equal(allBooks.length, 66, "El canon debe contener 66 libros");
+assert.equal(new Set(allBooks).size, 66, "Hay nombres de libros duplicados");
+assert.equal(chapterCounts.length, 66, "Cada libro debe tener un número de capítulos");
+assert.ok(chapterCounts.every(n => Number.isInteger(n) && n > 0), "Hay cantidades de capítulos inválidas");
+
+for (const id of ["bookGrid", "emptyState", "bookReader", "readerTitle", "readerStatus", "chapterGrid", "closeReader", "bookSearch", "themeToggle"]) {
+  assert.ok(html.includes(`id="${id}"`), `Falta el elemento #${id} en index.html`);
+  if (id !== "emptyState") assert.ok(app.includes(`#${id}`), `app.js no conecta con #${id}`);
+}
+
+assert.ok(app.includes('showBook(btn.dataset.book)'), "La selección de libros no abre el lector");
+assert.ok(app.includes('data-chapter'), "No se generan botones de capítulos");
+console.log("Validación correcta: 66 libros, 66 cantidades de capítulos y controles del lector presentes.");
