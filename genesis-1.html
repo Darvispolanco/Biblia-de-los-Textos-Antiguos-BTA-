@@ -25,6 +25,7 @@ footer{background:var(--navy);color:#dce1e8;padding:22px max(5vw,22px);font:13px
 @media(prefers-color-scheme:dark){:root{--paper:#111a25;--ink:#e7eaf0;--muted:#aab4c0;--card:#1b2837;--line:#344252}h1,h2,h3{color:#edf1f6}.status{background:#2c2b25;color:#f0e8d2}}
 
 .event-heading{margin:30px 0 16px;padding:13px 16px;border-left:4px solid var(--gold);border-radius:0 8px 8px 0;background:rgba(213,180,106,.12);color:var(--navy);font:700 18px/1.35 system-ui,sans-serif}.event-heading:first-child{margin-top:0}.event-heading span{display:block;margin-bottom:4px;color:#9a7835;font:800 10px/1.4 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}@media(prefers-color-scheme:dark){.event-heading{color:#edf1f6;background:rgba(213,180,106,.09)}}
+.chapter-navigation{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:30px 0 8px;padding-top:20px;border-top:1px solid var(--line);font-family:system-ui,sans-serif}.chapter-nav-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:11px 17px;border:1px solid var(--gold);border-radius:9px;background:var(--navy);color:#fff;text-decoration:none;font-size:14px;font-weight:700;transition:transform .15s,opacity .15s}.chapter-nav-button:hover{transform:translateY(-1px);opacity:.92}.chapter-nav-home{color:var(--muted);font-size:13px;font-weight:600;text-decoration:none;padding:10px}.chapter-nav-button.unavailable{background:var(--card);border-color:var(--line);color:var(--muted);opacity:.55;cursor:not-allowed}@media(max-width:520px){.chapter-navigation{display:grid;grid-template-columns:1fr 1fr}.chapter-nav-home{grid-column:1/-1;grid-row:1;text-align:center}.chapter-nav-button{width:100%;font-size:13px;padding:10px 8px}.chapter-nav-button.previous{grid-column:1;grid-row:2}.chapter-nav-button.next{grid-column:2;grid-row:2}}
 </style>
 </head>
 <body>
@@ -104,7 +105,11 @@ footer{background:var(--navy);color:#dce1e8;padding:22px max(5vw,22px);font:13px
 <p><strong>Estado de revisión:</strong> borrador público 0.1. Pendiente de revisión lingüística independiente, colación crítica exhaustiva y revisión de las decisiones señaladas en las notas. Fecha: 30-12-2026.</p>
 <p><a href="research/GENESIS-1.md">Abrir el expediente completo de investigación textual →</a></p>
 </div>
-<div class="actions"><a href="index.html">← Volver a la biblioteca</a><a href="research/GENESIS-1.md">Consultar investigación textual</a></div>
+<nav class="chapter-navigation" aria-label="Navegación entre capítulos">
+ <span class="chapter-nav-button unavailable" aria-disabled="true">← Capítulo anterior</span>
+ <a class="chapter-nav-home" href="index.html">Biblioteca</a>
+ <a class="chapter-nav-button next" href="genesis-2.html">Siguiente capítulo <span aria-hidden="true">→</span></a>
+ </nav>
 </main>
 <footer>BTA · Biblia de los Textos Antiguos · Traducción de trabajo independiente</footer>
 <script>
