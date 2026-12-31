@@ -1,0 +1,60 @@
+# Investigación textual y lingüística — Génesis 21
+
+**Proyecto:** Biblia de los Textos Antiguos (BTA)  
+**Versión:** borrador de trabajo 0.1  
+**Fecha:** 30 de diciembre de 2026  
+**Estado:** borrador; colación crítica completa pendiente.
+
+## 1. Alcance y política
+
+Traducción de trabajo desde el hebreo. La forma masorética digital representada por WLC es un punto de partida provisional, no el único testigo ni una autoridad incuestionable. No se emplean traducciones españolas como fuente, base, autoridad o comparador. No se afirma acceso a autógrafos.
+
+## 2. Estructura narrativa
+
+- 1–7: Nace Isaac conforme a la promesa.
+- 8–13: La celebración y la decisión sobre Ismael.
+- 14–21: Agar e Ismael en el desierto.
+- 22–34: El pacto entre Abraham y Abimélec en Berseba.
+
+## 3. Decisiones lingüísticas y cuestiones abiertas
+
+- 21:1 — פָּקַד. El verbo puede expresar atender, visitar o intervenir. Aquí señala que YHWH cumple lo anunciado a Sara; no se reduce a una visita física.
+- 21:2 — לַמּוֹעֵד. «En el tiempo señalado». El relato enlaza el nacimiento con el plazo anunciado en Génesis 18.
+- 21:3 — יִצְחָק. El nombre Isaac está relacionado con la raíz צחק, «reír». El juego de palabras se despliega en los versículos 6–7.
+- 21:4 — מִילָּה. La circuncisión se realiza al octavo día, conforme al mandato de Génesis 17:12.
+- 21:6 — צְחֹק. La risa de Sara adquiere un sentido público y compartido; no se debe imponer un único matiz emocional a cada aparición de la raíz.
+- 21:8 — הִגָּמֵל. Se refiere al destete. La celebración marca un hito familiar, aunque el texto no indica la edad del niño.
+- 21:9 — מְצַחֵק. Forma participial de צחק. Puede significar reírse, jugar o burlarse; el objeto exacto de la burla no se especifica en el texto masorético.
+- 21:10 — גָּרֵשׁ. Imperativo de expulsar o despedir. La petición de Sara tiene consecuencias para Agar e Ismael y no se presenta aquí como un modelo general de trato.
+- 21:12 — כִּי בְיִצְחָק יִקָּרֵא לְךָ זָרַע. La frase identifica la línea de descendencia del pacto a través de Isaac. No niega la descendencia biológica de Ismael, reconocida en el versículo siguiente.
+- 21:13 — גּוֹי. «Nación» o pueblo. La promesa a Ismael se formula separadamente de la línea de Isaac.
+- 21:14 — חֵמֶת. Recipiente de cuero para transportar líquidos; «odre» conserva el tipo de objeto sin fijar capacidad.
+- 21:14 — מִדְבַּר בְּאֵר שָׁבַע. El desierto de Berseba es la zona narrativa del desplazamiento; no se ofrece una ruta geográfica detallada.
+- 21:16 — כִּמְטַחֲוֵי קֶשֶׁת. Expresión de distancia aproximada como la que alcanza un disparo de arco. Se conserva como comparación, sin convertirla en una medida exacta.
+- 21:17 — אֶת־קוֹל הַנַּעַר. Dios oye la voz del muchacho. El relato atribuye la escucha al muchacho, aunque Agar sea quien llora en el versículo anterior.
+- 21:18 — וְהַחֲזִיקִי אֶת־יָדֵךְ בּוֹ. Literalmente, «sostén tu mano en él». Es una expresión de apoyo y cuidado; la versión la hace comprensible como «sostenlo de la mano».
+- 21:19 — וַיִּפְקַח אֱלֹהִים אֶת־עֵינֶיהָ. «Dios abrió sus ojos». El giro puede describir percepción concedida; el pozo ya estaba allí en el escenario narrativo.
+- 21:20 — רֹבֶה קַשָּׁת. La expresión se relaciona con ser arquero o experto con el arco. El Pentateuco Samaritano y la tradición masorética presentan diferencias de forma/lectura que deben cotejarse directamente antes de establecer una variante sustantiva.
+- 21:22 — פִיכֹל. Nombre propio de Ficol. La identificación histórica de este personaje y de Abimélec con otros usos de esos nombres no puede resolverse solo desde este pasaje.
+- 21:23 — נִין וְנֶכֶד. Términos de parentesco generacional; su equivalencia exacta puede variar según el uso. Se conserva la idea de descendientes.
+- 21:25 — הוֹכִחַ. Abraham presenta una queja o reclamación formal por el pozo. El verbo puede implicar reprender, discutir o exigir reparación.
+- 21:27 — וַיִּכְרְתוּ שְׁנֵיהֶם בְּרִית. «Ambos hicieron un pacto». La expresión literal de cortar un pacto pertenece al lenguaje convencional de alianzas.
+- 21:28–30 — שֶׁבַע כְּבָשֹׂת. El juego entre «siete» (שבע) y «jurar» (שבע) está en el trasfondo del nombre Berseba.
+- 21:30 — לְעֵדָה. «Como testimonio». Las siete corderas funcionan como señal vinculada a la propiedad o excavación del pozo.
+- 21:31 — בְּאֵר שָׁבַע. El topónimo admite asociación narrativa con «pozo del juramento» y «pozo de siete». El relato relaciona ambas formas mediante el juramento y las siete corderas.
+- 21:33 — אֵל עוֹלָם. «Dios eterno». El título se conserva sin convertirlo en una fórmula teológica posterior.
+
+## 4. Testigos y fuentes de consulta
+
+- Texto hebreo y alineación MT/LXX/SP: https://textorah.org/genesis/21/
+- WLC, Génesis 21: https://www.blueletterbible.org/wlc/gen/21/
+- La edición comparativa permite observar variantes del Pentateuco Samaritano y la Septuaginta; cada lectura debe verificarse en edición y contexto.
+- No se atribuyen lecturas a Qumrán sin signatura y cobertura confirmadas.
+- La investigación textual general distingue el Texto Masorético, la Septuaginta y el Pentateuco Samaritano como testigos relevantes; véase el capítulo introductorio de *The Cambridge Companion to the Hebrew Bible/Old Testament* sobre testigos textuales.
+
+## 5. Estado
+
+- Versículos: 34.
+- Secciones narrativas: 4.
+- Notas: 25.
+- Borrador de trabajo 0.1; requiere colación crítica verso por verso y revisión externa independiente.
