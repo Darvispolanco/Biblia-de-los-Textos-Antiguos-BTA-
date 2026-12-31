@@ -38,13 +38,17 @@
 | 28 | Borrador de trabajo 0.1 | [Génesis 28](../genesis-28.html) |
 | 29 | Borrador de trabajo 0.1 | [Génesis 29](../genesis-29.html) |
 | 30 | Borrador de trabajo 0.1 | [Génesis 30](../genesis-30.html) |
-| 31–50 | Pendiente de investigación y traducción | — |
-| 24 | Borrador de trabajo 0.1 | [Génesis 24](../genesis-24.html) |\n| 25 | Borrador de trabajo 0.1 | [Génesis 25](../genesis-25.html) |\n| 26 | Borrador de trabajo 0.1 | [Génesis 26](../genesis-26.html) |\n| 27–50 | Pendiente de investigación y traducción | — |
+| 31 | Borrador de trabajo 0.1 | [Génesis 31](../genesis-31.html) |
+| 32 | Borrador de trabajo 0.1 | [Génesis 32](../genesis-32.html) |
+| 33 | Borrador de trabajo 0.1 | [Génesis 33](../genesis-33.html) |
+| 34 | Borrador de trabajo 0.1 | [Génesis 34](../genesis-34.html) |
+| 35 | Borrador de trabajo 0.1 | [Génesis 35](../genesis-35.html) |
+| 36–50 | Pendiente de investigación y traducción | — |
 
 ## Criterios para marcar un capítulo como borrador público
 
 - Texto completo con todos los versículos del capítulo.
-- Secciones narrativas tituladas, con rangos de versículos.
+- Secciones narrativas tituladas, con rangos de versículos colocados inmediatamente antes del texto correspondiente.
 - Notas de vocabulario, morfología, sintaxis y decisiones de traducción.
 - Fuentes identificadas y límites de la colación declarados.
 - Sin comparar ni usar traducciones españolas como fuente.
@@ -57,6 +61,7 @@ La base masorética representada por WLC es una referencia provisional de trabaj
 
 ## Resumen
 
-- Capítulos con página de trabajo publicada: 30 de 50.
-- Capítulos pendientes: 20.
+- Capítulos con página de trabajo publicada: 35 de 50 (70 %).
+- Capítulos pendientes: 15.
+- Los capítulos 1–17 se registran como borradores públicos; 18–35 como borradores de trabajo.
 - La revisión crítica completa y la revisión externa independiente siguen pendientes para todos los capítulos.
