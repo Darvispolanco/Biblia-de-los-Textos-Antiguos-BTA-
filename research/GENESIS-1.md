@@ -1,7 +1,7 @@
 # Investigación textual inicial — Génesis 1
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Estado:** investigación documental preliminar; no es una traducción publicada.  
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 **Fecha de registro:** 30 de diciembre de 2026.
 
 ## 1. Objetivo y límites
