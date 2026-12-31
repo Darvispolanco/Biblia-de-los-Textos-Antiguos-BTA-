@@ -163,5 +163,6 @@ for (let chapter = 1; chapter <= 17; chapter++) {
   const page = readFileSync(`genesis-${chapter}.html`, "utf8");
   assert.ok(page.includes('class="chapter-navigation"'), `Génesis ${chapter}: falta navegación de capítulos`);
   if (chapter > 1) assert.ok(page.includes(`href="genesis-${chapter-1}.html"`), `Génesis ${chapter}: falta enlace al capítulo anterior`);
-  if (chapter < 16) assert.ok(page.includes(`href="genesis-${chapter+1}.html"`), `Génesis ${chapter}: falta enlace al capítulo siguiente`);
+  if (chapter < 17) assert.ok(page.includes(`href="genesis-${chapter+1}.html"`), `Génesis ${chapter}: falta enlace al capítulo siguiente`);
+  else assert.ok(page.includes("aria-disabled=\"true\""), "El último capítulo publicado debe deshabilitar el botón siguiente");
 }
