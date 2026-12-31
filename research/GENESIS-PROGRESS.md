@@ -43,7 +43,12 @@
 | 33 | Borrador de trabajo 0.1 | [Génesis 33](../genesis-33.html) |
 | 34 | Borrador de trabajo 0.1 | [Génesis 34](../genesis-34.html) |
 | 35 | Borrador de trabajo 0.1 | [Génesis 35](../genesis-35.html) |
-| 36–50 | Pendiente de investigación y traducción | — |
+| 36 | Borrador de trabajo 0.1 | [Génesis 36](../genesis-36.html) |
+| 37 | Borrador de trabajo 0.1 | [Génesis 37](../genesis-37.html) |
+| 38 | Borrador de trabajo 0.1 | [Génesis 38](../genesis-38.html) |
+| 39 | Borrador de trabajo 0.1 | [Génesis 39](../genesis-39.html) |
+| 40 | Borrador de trabajo 0.1 | [Génesis 40](../genesis-40.html) |
+| 41–50 | Pendiente de investigación y traducción | — |
 
 ## Criterios para marcar un capítulo como borrador público
 
@@ -57,11 +62,11 @@
 
 ## Criterio de trabajo
 
-La base masorética representada por WLC es una referencia provisional de trabajo, no el único testigo ni una autoridad incuestionable. Las variantes de la Septuaginta, el Pentateuco Samaritano y Qumrán se incorporarán solo después de verificar el testimonio y su cobertura real. No se afirmará que una variante está atestiguada por un manuscrito si no se ha comprobado.
+La base masorética representada por WLC es una referencia provisional de trabajo, no el único testigo ni una autoridad incuestionable. Las variantes de la Septuaginta, el Pentateuco Samaritano y Qumrán se incorporan solo cuando se verifica el testimonio y su cobertura real. No se afirma que una variante está atestiguada por un manuscrito sin haberlo comprobado.
 
 ## Resumen
 
-- Capítulos con página de trabajo publicada: 35 de 50 (70 %).
-- Capítulos pendientes: 15.
-- Los capítulos 1–17 se registran como borradores públicos; 18–35 como borradores de trabajo.
+- Capítulos con página de trabajo publicada: 40 de 50 (80 %).
+- Capítulos pendientes: 10.
+- Los capítulos 1–17 se registran como borradores públicos; 18–40 como borradores de trabajo.
 - La revisión crítica completa y la revisión externa independiente siguen pendientes para todos los capítulos.
