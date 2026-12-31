@@ -113,3 +113,19 @@ for (const [chapter, expected] of Object.entries(eventSections)) {
   assert.ok(html.includes("Versículos "), `Génesis ${chapter} debe mostrar los rangos de versículos de cada acontecimiento`);
 }
 console.log("Validación correcta: los capítulos 1–7 incluyen títulos de acontecimientos y rangos de versículos.");
+
+
+const additionalGenesis = {
+  8: { verses: 22, sections: 4 },
+  9: { verses: 29, sections: 4 },
+  10: { verses: 32, sections: 5 }
+};
+for (const [chapter, expected] of Object.entries(additionalGenesis)) {
+  const page = readFileSync(`genesis-${chapter}.html`, "utf8");
+  const verseCount = (page.match(/class="verse"/g) || []).length;
+  const sectionCount = (page.match(/class="event-heading"/g) || []).length;
+  assert.equal(verseCount, expected.verses, `Génesis ${chapter}: número de versículos incorrecto`);
+  assert.equal(sectionCount, expected.sections, `Génesis ${chapter}: divisiones por acontecimientos incorrectas`);
+  assert.ok(page.includes("panel-notes") && page.includes("panel-research"), `Génesis ${chapter}: faltan apartados independientes`);
+  assert.ok(page.includes(`research/GENESIS-${chapter}.md`), `Génesis ${chapter}: falta el expediente de investigación`);
+}
