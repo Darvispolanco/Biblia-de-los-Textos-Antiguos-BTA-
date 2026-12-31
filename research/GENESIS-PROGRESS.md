@@ -49,6 +49,6 @@ La base masorética representada por WLC es una referencia provisional de trabaj
 
 ## Resumen
 
-- Capítulos con página de trabajo publicada: 26 de 50.
-- Capítulos pendientes: 24.
+- Capítulos con página de trabajo publicada: 30 de 50.
+- Capítulos pendientes: 20.
 - La revisión crítica completa y la revisión externa independiente siguen pendientes para todos los capítulos.
