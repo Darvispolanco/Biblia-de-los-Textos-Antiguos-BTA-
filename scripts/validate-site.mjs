@@ -227,8 +227,8 @@ for (const [chapter, expected] of Object.entries(batch27to30)) {
   assert.equal((page.match(/class="chapter-panel/g) || []).length, 3, "Génesis " + chapter + ": deben existir tres apartados");
   assert.ok(page.includes("research/GENESIS-" + chapter + ".md"), "Génesis " + chapter + ": falta enlace al expediente");
   assert.ok(readFileSync("research/GENESIS-" + chapter + ".md", "utf8").length > 100, "Génesis " + chapter + ": expediente vacío o ausente");
-  assert.ok(page.includes(\`href="genesis-\${Number(chapter)-1}.html"\`), "Génesis " + chapter + ": falta capítulo anterior");
-  if (Number(chapter) < 30) assert.ok(page.includes(\`href="genesis-\${Number(chapter)+1}.html"\`), "Génesis " + chapter + ": falta capítulo siguiente");
+  assert.ok(page.includes("href=\"genesis-" + (Number(chapter)-1) + ".html\""), "Génesis " + chapter + ": falta capítulo anterior");
+  if (Number(chapter) < 30) assert.ok(page.includes("href=\"genesis-" + (Number(chapter)+1) + ".html\""), "Génesis " + chapter + ": falta capítulo siguiente");
   assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), "Génesis " + chapter + ": títulos fuera de orden");
 }
 assert.ok(app.includes("Array.from({length:30"), "La biblioteca debe conectar Génesis 1–30");
