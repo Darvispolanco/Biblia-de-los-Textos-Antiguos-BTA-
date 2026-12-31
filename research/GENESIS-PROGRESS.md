@@ -31,6 +31,14 @@
 | 21 | Borrador de trabajo 0.1 | [Génesis 21](../genesis-21.html) |
 | 22 | Borrador de trabajo 0.1 | [Génesis 22](../genesis-22.html) |
 | 23 | Borrador de trabajo 0.1 | [Génesis 23](../genesis-23.html) |
+| 24 | Borrador de trabajo 0.1 | [Génesis 24](../genesis-24.html) |
+| 25 | Borrador de trabajo 0.1 | [Génesis 25](../genesis-25.html) |
+| 26 | Borrador de trabajo 0.1 | [Génesis 26](../genesis-26.html) |
+| 27 | Borrador de trabajo 0.1 | [Génesis 27](../genesis-27.html) |
+| 28 | Borrador de trabajo 0.1 | [Génesis 28](../genesis-28.html) |
+| 29 | Borrador de trabajo 0.1 | [Génesis 29](../genesis-29.html) |
+| 30 | Borrador de trabajo 0.1 | [Génesis 30](../genesis-30.html) |
+| 31–50 | Pendiente de investigación y traducción | — |
 | 24 | Borrador de trabajo 0.1 | [Génesis 24](../genesis-24.html) |\n| 25 | Borrador de trabajo 0.1 | [Génesis 25](../genesis-25.html) |\n| 26 | Borrador de trabajo 0.1 | [Génesis 26](../genesis-26.html) |\n| 27–50 | Pendiente de investigación y traducción | — |
 
 ## Criterios para marcar un capítulo como borrador público
