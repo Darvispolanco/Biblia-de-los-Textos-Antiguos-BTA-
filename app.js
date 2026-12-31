@@ -1,5 +1,26 @@
 const oldBooks=["Génesis","Éxodo","Levítico","Números","Deuteronomio","Josué","Jueces","Rut","1 Samuel","2 Samuel","1 Reyes","2 Reyes","1 Crónicas","2 Crónicas","Esdras","Nehemías","Ester","Job","Salmos","Proverbios","Eclesiastés","Cantares","Isaías","Jeremías","Lamentaciones","Ezequiel","Daniel","Oseas","Joel","Amós","Abdías","Jonás","Miqueas","Nahúm","Habacuc","Sofonías","Hageo","Zacarías","Malaquías"];
 const newBooks=["Mateo","Marcos","Lucas","Juan","Hechos","Romanos","1 Corintios","2 Corintios","Gálatas","Efesios","Filipenses","Colosenses","1 Tesalonicenses","2 Tesalonicenses","1 Timoteo","2 Timoteo","Tito","Filemón","Hebreos","Santiago","1 Pedro","2 Pedro","1 Juan","2 Juan","3 Juan","Judas","Apocalipsis"];
-let testament="old";const grid=document.querySelector("#bookGrid"),search=document.querySelector("#bookSearch");
-function render(){const books=testament==="old"?oldBooks:newBooks,q=search.value.trim().toLocaleLowerCase("es"),filtered=books.filter(b=>b.toLocaleLowerCase("es").includes(q));grid.innerHTML=filtered.map((b,i)=>'<button class="book" type="button" data-book="'+b+'"><span>'+b+'</span><small>'+String(i+1).padStart(2,"0")+'</small></button>').join("");document.querySelector("#emptyState").hidden=filtered.length!==0;grid.querySelectorAll("[data-book]").forEach(btn=>btn.addEventListener("click",()=>alert(btn.dataset.book+"\n\nEste libro está registrado en el canon del proyecto. Su texto se incorporará después de completar la investigación textual y la revisión de traducción.")));}
-document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{testament=btn.dataset.testament;document.querySelectorAll(".tab").forEach(t=>t.classList.toggle("active",t===btn));render()}));search.addEventListener("input",render);document.querySelector("#themeToggle").addEventListener("click",()=>document.body.classList.toggle("dark"));render();
+const chapterCounts=[50,40,27,36,34,24,21,4,31,24,22,25,29,36,10,13,10,42,150,31,12,8,66,52,5,48,12,14,3,9,1,4,7,3,3,3,2,14,4,28,16,24,21,28,16,16,13,6,6,4,4,5,3,6,4,3,1,13,5,5,3,5,1,1,1,22];
+const chapters={};
+[...oldBooks,...newBooks].forEach((book,i)=>chapters[book]=chapterCounts[i]);
+let testament="old";
+const grid=document.querySelector("#bookGrid"),search=document.querySelector("#bookSearch");
+const reader=document.querySelector("#bookReader"),readerTitle=document.querySelector("#readerTitle"),chapterGrid=document.querySelector("#chapterGrid"),readerStatus=document.querySelector("#readerStatus");
+function render(){
+ const books=testament==="old"?oldBooks:newBooks,q=search.value.trim().toLocaleLowerCase("es"),filtered=books.filter(b=>b.toLocaleLowerCase("es").includes(q));
+ grid.innerHTML=filtered.map((b)=>'<button class="book" type="button" data-book="'+b.replaceAll('"','&quot;')+'" aria-controls="bookReader"><span>'+b+'</span><small>'+chapters[b]+' cap.</small></button>').join("");
+ document.querySelector("#emptyState").hidden=filtered.length!==0;
+ grid.querySelectorAll("[data-book]").forEach(btn=>btn.addEventListener("click",()=>showBook(btn.dataset.book)));
+}
+function showBook(book){
+ reader.hidden=false;readerTitle.textContent=book;
+ readerStatus.textContent="Texto en investigación. No hay capítulos traducidos publicados todavía.";
+ chapterGrid.innerHTML=Array.from({length:chapters[book]},(_,i)=>'<button type="button" class="chapter" data-chapter="'+(i+1)+'" aria-label="Capítulo '+(i+1)+'">'+(i+1)+'</button>').join("");
+ chapterGrid.querySelectorAll("[data-chapter]").forEach(btn=>btn.addEventListener("click",()=>{readerStatus.textContent=book+" "+btn.dataset.chapter+": pendiente de investigación textual y revisión lingüística. No se mostrará un texto provisional como traducción final.";chapterGrid.querySelectorAll(".chapter").forEach(c=>c.classList.toggle("selected",c===btn));}));
+ reader.scrollIntoView({behavior:"smooth",block:"start"});
+}
+document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{testament=btn.dataset.testament;document.querySelectorAll(".tab").forEach(t=>{const active=t===btn;t.classList.toggle("active",active);t.setAttribute("aria-selected",String(active));});reader.hidden=true;render();}));
+search.addEventListener("input",render);
+document.querySelector("#themeToggle").addEventListener("click",()=>{const dark=document.body.classList.toggle("dark");document.querySelector("#themeToggle").setAttribute("aria-pressed",String(dark));});
+document.querySelector("#closeReader").addEventListener("click",()=>{reader.hidden=true;});
+render();
