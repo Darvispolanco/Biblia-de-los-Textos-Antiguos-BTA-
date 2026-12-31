@@ -264,3 +264,104 @@ En esta fase no se afirma que exista una variante consonántica sustantiva en 1:
 ## 10. Estado editorial actualizado
 
 **Investigación documental preliminar de Génesis 1:1–2.** Se han documentado las principales cuestiones léxicas y sintácticas, pero todavía no existe una traducción española aprobada ni un aparato crítico completo. La siguiente etapa es estudiar Génesis 1:3 y después revisar la coherencia sintáctica del conjunto 1:1–3, sin alterar el texto fuente ni convertir interpretaciones teológicas en datos lingüísticos.
+
+
+## 11. Expediente textual — Génesis 1:3
+
+### 11.1 Texto hebreo
+
+**Consonántico:** ויאמר אלהים יהי אור ויהי אור
+
+**Vocalizado (WLC):** וַיֹּאמֶר אֱלֹהִים יְהִי אֹור וַיְהִי־אֹור
+
+**Transliteración de trabajo:** *Wayyomer Elohim: yehí or; wayehí or.*
+
+### 11.2 Morfología
+
+| Forma | Análisis | Observación |
+|---|---|---|
+| וַיֹּאמֶר | אמר, Qal wayyiqtol, 3.ª masc. sing. | «Y dijo». |
+| אֱלֹהִים | Sustantivo masculino, morfológicamente plural | En esta oración concuerda con el verbo singular; funciona como sujeto singular. |
+| יְהִי | היה, Qal yiqtol corto, 3.ª masc. sing.; tradicionalmente yusivo | Forma volitiva: «sea/exista» o «que haya», según contexto. |
+| אֹור | Sustantivo masc. sing. absoluto | «Luz/iluminación». |
+| וַיְהִי | היה, Qal wayyiqtol, 3.ª masc. sing. | «Y hubo/fue»; continúa la narración. |
+| אֹור | Sustantivo masc. sing. absoluto | Repite el sustantivo de la cláusula anterior. |
+
+No debe llamarse «imperativo» a יְהִי en sentido morfológico estricto: es una forma de tercera persona con valor volitivo, tradicionalmente clasificada como yusivo. Algunas gramáticas describen primero la forma como yiqtol corto y explican su modalidad a partir de su morfología y contexto.
+
+### 11.3 וַיֹּאמֶר אֱלֹהִים
+
+וַיֹּאמֶר es una forma wayyiqtol del verbo אמר, «decir». En la narración hebrea wayyiqtol suele hacer avanzar la secuencia narrativa. אֱלֹהִים es el sujeto y aparece con verbo singular. Aunque la terminación del sustantivo es morfológicamente plural, la concordancia de esta cláusula es singular. Este dato gramatical no debe ser sustituido por inferencias basadas solamente en la forma externa del nombre.
+
+La equivalencia de trabajo «y dijo Dios» es transparente. Si el «decir» se interpreta como discurso audible, decreto narrativo o recurso literario, esa discusión pertenece a la interpretación del relato y no a la morfología del verbo.
+
+### 11.4 יְהִי אוֹר
+
+יְהִי procede de היה, cuyo campo básico comprende «ser», «estar» y, según el contexto, «llegar a ser». La forma corta tiene valor volitivo en esta cláusula. Posibles soluciones españolas son «sea la luz», «que haya luz» o «que exista luz».
+
+«Hágase la luz» comunica bien la fuerza directiva en español, pero el verbo hebreo no es עָשָׂה (*hacer*), sino una forma de היה. Por eso «hágase» puede ser una solución idiomática, pero no una equivalencia léxica exacta. No se debe inferir de esta forma verbal, por sí sola, un mecanismo metafísico de origen.
+
+### 11.5 אוֹר — luz
+
+אוֹר designa luz o iluminación. En 1:3 aparece como sustantivo masculino singular, sin artículo, y funciona como sujeto posverbal de יְהִי y וַיְהִי. El contexto inmediato lo relaciona con la oscuridad mencionada en 1:2; los versículos 1:4–5 desarrollan la distinción y la denominación de ambos períodos.
+
+El versículo 1:3 no identifica explícitamente una fuente astronómica de la luz. Los cuerpos lumínicos aparecen en la secuencia posterior, en 1:14–18. Se registra esta disposición literaria sin adelantar una explicación física o teológica que el sustantivo no expresa por sí mismo.
+
+### 11.6 Paralelismo y estructura
+
+La secuencia consta de tres movimientos:
+
+1. וַיֹּאמֶר אֱלֹהִים — acción de decir.
+2. יְהִי אוֹר — declaración volitiva.
+3. וַיְהִי־אוֹר — cláusula narrativa que presenta el resultado.
+
+La repetición de אוֹר enlaza la declaración con el resultado. La diferencia entre יְהִי y וַיְהִי es gramaticalmente importante: la primera forma tiene valor volitivo en su cláusula; la segunda es wayyiqtol y hace avanzar el relato. La observación literaria no autoriza a añadir detalles que el texto no contiene.
+
+### 11.7 Versiones antiguas
+
+| Testigo o versión | Lectura registrada | Observación |
+|---|---|---|
+| Texto masorético | וַיֹּאמֶר אֱלֹהִים יְהִי אֹור וַיְהִי־אֹור | Texto hebreo vocalizado de referencia. |
+| Pentateuco samaritano | ויאמר אלהים יהי אור ויהי אור | La transcripción digital consultada muestra la misma secuencia consonántica principal; no es colación exhaustiva. |
+| Septuaginta | Καὶ εἶπεν ὁ Θεός· Γενηθήτω φῶς· καὶ ἐγένετο φῶς | γενηθήτω, de γίνομαι: «que llegue a ser/exista». |
+| Símaco | ἔστω φῶς· καὶ ἐγένετο φῶς | ἔστω, de εἰμί: «sea». |
+| Aquila y Teodoción | γενηθήτω φῶς· καὶ ἐγένετο φῶς | La fuente consultada registra una formulación semejante a la Septuaginta. |
+| Targum Onkelos | יְהֵי נְהוֹרָא ... וַהֲוָה נְהוֹרָא | Vocabulario arameo para «ser/haber» y «luz». |
+| Peshitta | ܢܗܘܐ ܢܘܗܪܐ ... ܘܗܘܐ ܢܘܗܪܐ | Conserva la estructura general de mandato y resultado. |
+
+Las diferencias entre γενηθήτω («llegue a ser») y ἔστω («sea») son relevantes para la historia de la traducción. No demuestran por sí mismas una Vorlage hebrea consonánticamente distinta: pueden ser decisiones de equivalencia en griego.
+
+### 11.8 Variantes y límites de la evidencia
+
+En la comparación digital consultada, la transcripción masorética y la samaritana presentan la misma secuencia consonántica principal. Las versiones antiguas mantienen el sentido general, aunque difieren en su formulación.
+
+Conclusión limitada: **en las fuentes digitales consultadas no se ha identificado una variante consonántica sustantiva que cambie el contenido de Génesis 1:3**. Esto no demuestra que no existan variantes en todos los manuscritos o tradiciones. La página comparativa menciona el Códice Bodmer 21, pero no proporciona en el extracto una colación exhaustiva.
+
+Pendiente:
+- Consultar el aparato crítico de la Biblia Hebraica para Génesis 1:3.
+- Comprobar la edición crítica del Pentateuco samaritano.
+- Revisar una edición crítica de la Septuaginta y distinguir variantes griegas de variantes hebreas.
+- Verificar si los fragmentos de Qumrán conservan material legible del versículo; no atribuirles una lectura sin referencia de edición y fragmento.
+
+### 11.9 Resultado provisional
+
+- **Morfología:** וַיֹּאמֶר y וַיְהִי son wayyiqtol; יְהִי es una forma corta de היה con valor volitivo en este contexto.
+- **Sintaxis:** cláusula de discurso, declaración volitiva y cláusula narrativa de resultado.
+- **Léxico:** אוֹר significa «luz/iluminación»; el versículo no identifica explícitamente su fuente astronómica.
+- **Estilo:** la repetición de אוֹר conecta la declaración con el resultado.
+- **Versiones:** las traducciones antiguas conservan la estructura general, con diferencias en cómo expresan el matiz de היה.
+- **Variantes:** no se ha identificado una variante consonántica sustantiva en la comparación limitada; el aparato completo sigue pendiente.
+- **Traducción española:** no aprobada. «Sea la luz», «que haya luz» y «hágase la luz» deben evaluarse por precisión, naturalidad y coherencia con 1:1–2.
+- **Confianza:** alta en la identificación general de las formas y estructura; moderada en la equivalencia española óptima; provisional en el estado de variantes por falta de cotejo exhaustivo.
+
+### 11.10 Fuentes consultadas
+
+- “Genesis 1:3 — Biblical Hebrew for Linguists”, Institute for Biblical Content, análisis de formas y cláusulas basado en Westminster Leningrad Codex: https://gloss.ibc.oarc.science/en/3.html
+- Fouts, D. M. (2004). “Selected Lexical and Grammatical Studies in Genesis 1”. *Andrews University Seminary Studies, 42*(1), 79–90. Útil para el análisis de formas volitivas del capítulo; se tiene en cuenta su marco confesional y su enfoque particular: https://www.andrews.edu/library/car/cardigital/Periodicals/AUSS/2004-1/2004-1-03.pdf
+- Beckman, J. C. (2017). “Genesis 1:1–5”, notas gramaticales de apoyo para la distinción entre yiqtol volitivo y wayyiqtol narrativo: https://hebrewsyntax.org/rbh1/RBH_40_Genesis_1_1-5_annotated.pdf
+- “Genesis 1:3”, comparación digital de texto masorético, Pentateuco samaritano, Septuaginta, Targum Onkelos, Peshitta y otras versiones. Se utiliza como localizador de lecturas, no como aparato crítico definitivo: https://tanakh.info/gn1-3
+- Holmstedt, R. D. (2022). “The Syntax of Genesis 1:1–3”. *Journal for Semitics*. DOI: https://doi.org/10.25159/2663-6573/11647. Relevante para el análisis conjunto de 1:1–3.
+
+## 12. Estado editorial actualizado
+
+**Investigación documental preliminar de Génesis 1:1–3.** Los tres primeros versículos cuentan con expedientes iniciales de sintaxis, morfología y cuestiones semánticas. Aún no hay traducción española aprobada ni aparato crítico completo. El siguiente paso será estudiar Génesis 1:4, con atención a כִּי־טוֹב, וַיַּבְדֵּל y la relación entre luz y oscuridad, y después revisar la coherencia de la unidad 1:1–5.
