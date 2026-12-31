@@ -6,6 +6,7 @@
 <meta name="description" content="Génesis 1: borrador público de traducción independiente desde el hebreo, con notas textuales y lingüísticas.">
 <title>Génesis 1 — Biblia de los Textos Antiguos</title>
 <style>
+.chapter-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 16px;border-bottom:1px solid var(--line)}.chapter-tab{border:0;background:transparent;color:var(--muted);padding:12px 15px;font:600 14px system-ui,sans-serif;cursor:pointer;border-bottom:3px solid transparent}.chapter-tab.active{color:var(--navy);border-color:var(--gold)}.chapter-panel{display:none}.chapter-panel.active{display:block}.research-panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;font:15px/1.7 system-ui,sans-serif}.research-panel h2{font-family:Georgia,serif}.research-panel a{color:#9a7835;font-weight:700}.chapter-tab:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 :root{--navy:#14243a;--gold:#d5b46a;--paper:#f7f5f0;--ink:#202a35;--muted:#68717b;--card:#fff;--line:#e4e0d7}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 Georgia,serif}
 header{background:var(--navy);color:white;padding:18px max(5vw,22px);font:14px/1.5 system-ui,sans-serif}
@@ -31,7 +32,12 @@ footer{background:var(--navy);color:#dce1e8;padding:22px max(5vw,22px);font:13px
 <h1>El comienzo de la creación</h1>
 <p class="subtitle">Traducción de trabajo desde el hebreo · Revisión pública 0.1 · 30 de diciembre de 2026</p>
 <div class="status"><strong>Estado editorial: borrador público.</strong> Este capítulo se publica para lectura y revisión, no como traducción definitiva. Se ha redactado a partir del texto hebreo de referencia y de la investigación textual registrada por el proyecto. Las notas señalan decisiones abiertas y variantes conocidas. No se ha afirmado una revisión independiente por especialistas.</div>
-<section class="verses" aria-label="Génesis capítulo 1">
+<nav class="chapter-tabs" role="tablist" aria-label="Apartados de Génesis 1">
+<button class="chapter-tab active" id="tab-text" role="tab" aria-selected="true" aria-controls="panel-text" data-panel="panel-text">Texto bíblico</button>
+<button class="chapter-tab" id="tab-notes" role="tab" aria-selected="false" aria-controls="panel-notes" data-panel="panel-notes">Notas de traducción</button>
+<button class="chapter-tab" id="tab-research" role="tab" aria-selected="false" aria-controls="panel-research" data-panel="panel-research">Fuentes y estado</button>
+</nav>
+<div id="panel-text" class="chapter-panel active" role="tabpanel" aria-labelledby="tab-text"><section class="verses" aria-label="Génesis capítulo 1">
 <p class="verse"><sup class="n">1</sup>En el principio, Dios creó los cielos y la tierra.</p>
 <p class="verse"><sup class="n">2</sup>La tierra estaba desolada y vacía; la oscuridad cubría la superficie del abismo, y el espíritu de Dios se cernía sobre la superficie de las aguas.</p>
 <p class="verse"><sup class="n">3</sup>Dios dijo: «Que haya luz». Y hubo luz.</p>
@@ -63,8 +69,8 @@ footer{background:var(--navy);color:#dce1e8;padding:22px max(5vw,22px);font:13px
 <p class="verse"><sup class="n">29</sup>Dios dijo: «Miren: les he dado toda planta que produce semilla sobre la superficie de toda la tierra, y todo árbol que tiene fruto con semilla; esto les servirá de alimento.</p>
 <p class="verse"><sup class="n">30</sup>Y a todo animal de la tierra, a toda ave de los cielos y a todo lo que se mueve sobre la tierra y tiene aliento de vida, les doy toda planta verde como alimento». Y así sucedió.</p>
 <p class="verse"><sup class="n">31</sup>Dios vio todo lo que había hecho, y era muy bueno. Hubo tarde y hubo mañana: sexto día.</p>
-</section>
-<section class="notes">
+</section></div>
+<div id="panel-notes" class="chapter-panel" role="tabpanel" aria-labelledby="tab-notes"><section class="notes"><h2>Notas lingüísticas y textuales</h2>
 <h2>Notas de traducción y texto</h2>
 <ol>
 <li><strong>1:1 — «En el principio».</strong> La forma hebrea <span lang="he" dir="rtl">בְּרֵאשִׁית</span> permite debate sobre su relación sintáctica con el versículo 2. Se conserva aquí la lectura tradicional como oración independiente para esta versión de trabajo; la alternativa temporal subordinada permanece abierta.</li>
@@ -81,8 +87,22 @@ footer{background:var(--navy);color:#dce1e8;padding:22px max(5vw,22px);font:13px
 <p class="source"><strong>Base textual:</strong> texto hebreo de referencia WLC/Leningradensis. La WLC es una representación digital de un testigo masorético medieval, no el autógrafo ni una edición crítica ecléctica. La traducción española de esta página es redacción propia de BTA y no toma otra versión española como texto base.</p>
 <p class="source"><strong>Fuentes para el aparato:</strong> WLC; Septuaginta de Swete para los loci indicados; edición crítica del Pentateuco samaritano, *Genesis* (ed. Stefan Schorch, 2021); Hendel, *The Text of Genesis 1–11* (1998); fragmento de Qumrán IAA Plate 275, Fragment 1, para Génesis 1:9. Véase el <a href="research/GENESIS-1.md">expediente de investigación completo</a>.</p>
 <p class="source"><strong>Estado de revisión:</strong> borrador público 0.1. Pendiente de revisión lingüística independiente, colación crítica exhaustiva y revisión de las decisiones señaladas arriba. Fecha: 30-12-2026.</p>
-</section>
+</section></div>
+<div id="panel-research" class="chapter-panel research-panel" role="tabpanel" aria-labelledby="tab-research">
+<h2>Fuentes y estado editorial</h2>
+<p><strong>Base textual:</strong> texto hebreo de referencia WLC/Leningradensis. La WLC es una representación digital de un testigo masorético medieval, no el autógrafo ni una edición crítica ecléctica. La traducción española es redacción propia de BTA y no toma otra versión española como texto base.</p>
+<p><strong>Fuentes para el aparato:</strong> WLC; Septuaginta de Swete para los loci indicados; edición crítica del Pentateuco samaritano, <em>Genesis</em> (ed. Stefan Schorch, 2021); Hendel, <em>The Text of Genesis 1–11</em> (1998); fragmento de Qumrán IAA Plate 275, Fragment 1, para Génesis 1:9.</p>
+<p>El expediente de investigación completo, con el registro de variantes y sus limitaciones, está disponible por separado.</p>
+<p><strong>Estado de revisión:</strong> borrador público 0.1. Pendiente de revisión lingüística independiente, colación crítica exhaustiva y revisión de las decisiones señaladas en las notas. Fecha: 30-12-2026.</p>
+<p><a href="research/GENESIS-1.md">Abrir el expediente completo de investigación textual →</a></p>
+</div>
 <div class="actions"><a href="index.html">← Volver a la biblioteca</a><a href="research/GENESIS-1.md">Consultar investigación textual</a></div>
 </main>
 <footer>BTA · Biblia de los Textos Antiguos · Traducción de trabajo independiente</footer>
+<script>
+document.querySelectorAll(".chapter-tab").forEach(tab=>tab.addEventListener("click",()=>{
+ document.querySelectorAll(".chapter-tab").forEach(t=>{const active=t===tab;t.classList.toggle("active",active);t.setAttribute("aria-selected",String(active));});
+ document.querySelectorAll(".chapter-panel").forEach(panel=>panel.classList.toggle("active",panel.id===tab.dataset.panel));
+}));
+</script>
 </body></html>
