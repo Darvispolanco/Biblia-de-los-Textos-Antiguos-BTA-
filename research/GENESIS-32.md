@@ -1,8 +1,8 @@
 # Investigación textual y lingüística — Génesis 32
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Versión:** borrador de trabajo 0.1  
-**Estado:** provisional; colación crítica completa y revisión externa independiente pendientes.
+**Versión:** primera edición publicada 1.0  
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance y método
 Traducción de trabajo desde el hebreo. No se emplean traducciones españolas como fuente, base, autoridad ni comparador. El WLC sirve como testigo digital de consulta; representa una tradición manuscrita medieval y no sustituye el examen de otros testigos. Se mantiene la división común de versículos, explicando la discrepancia de numeración que aparece en algunas plataformas WLC.
