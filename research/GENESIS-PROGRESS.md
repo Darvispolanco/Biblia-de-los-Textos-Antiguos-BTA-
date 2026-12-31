@@ -72,6 +72,6 @@ La base masorética representada por WLC es una referencia provisional de trabaj
 ## Resumen
 
 - Capítulos con página de trabajo publicada: 45 de 50 (90 %).
-- Capítulos pendientes: 10.
+- Capítulos pendientes: 5.
 - Los capítulos 1–17 se registran como borradores públicos; 18–45 como borradores de trabajo.
 - La revisión crítica completa y la revisión externa independiente siguen pendientes para todos los capítulos.
