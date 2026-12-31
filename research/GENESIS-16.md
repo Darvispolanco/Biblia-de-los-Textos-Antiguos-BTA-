@@ -1,0 +1,52 @@
+# Investigación textual y lingüística — Génesis 16
+
+**Proyecto:** Biblia de los Textos Antiguos (BTA)  
+**Versión:** expediente y traducción de trabajo 0.1  
+**Fecha:** 30 de diciembre de 2026  
+**Estado:** borrador público; colación crítica completa pendiente.
+
+## 1. Alcance
+
+Traducción de trabajo desde el hebreo bíblico. El texto principal sigue provisionalmente la forma masorética representada por WLC. No se usa ninguna traducción española como fuente, autoridad ni comparador. WLC representa un códice medieval, no un manuscrito antiguo ni una edición crítica.
+
+## 2. Estructura narrativa
+
+- 16:1–6: Saray entrega a Agar a Abram y surge el conflicto.
+- 16:7–12: El mensajero de YHWH encuentra a Agar.
+- 16:13–16: Agar nombra a Dios y nace Ismael.
+
+## 3. Decisiones lingüísticas y cuestiones abiertas
+
+- 16:1 — שִׁפְחָה. «Sierva» designa la posición doméstica y social de Agar; no se sustituye por una categoría moderna sin matices.
+- 16:2 — בָּנָה מִמֶּנָּה. Literalmente «ser edificada por medio de ella»; es una expresión idiomática relacionada con obtener descendencia. Se traduce «tener hijos por medio de ella».
+- 16:2 — שָׁמַע לְקוֹל שָׂרַי. «Escuchó la voz de Saray» es una fórmula de obediencia/atención; se conserva el giro.
+- 16:3 — מִקֵּץ עֶשֶׂר שָׁנִים. El dato cronológico se mantiene; enlaza la promesa anterior con el intento de obtener descendencia por Agar.
+- 16:4 — וַתֵּקַל גְּבִרְתָּהּ בְּעֵינֶיהָ. La expresión significa que su señora quedó menospreciada ante sus ojos. No se reduce el conflicto a celos sin base textual.
+- 16:5 — חֲמָסִי עָלֶיךָ. Saray atribuye a Abram la responsabilidad por la afrenta. La frase es breve y admite matices; se mantiene su fuerza acusatoria.
+- 16:6 — וַתְּעַנֶּהָ. La raíz ענה en Piel significa afligir o tratar duramente. Se evita suavizar el trato recibido por Agar.
+- 16:7 — מַלְאַךְ יְהוָה. «Mensajero de YHWH» traduce la expresión sin decidir por adelantado su naturaleza ontológica.
+- 16:7 — עֵין הַמַּיִם. Fuente/manantial de agua. Se distingue del pozo nombrado en 16:14.
+- 16:9 — הִתְעַנִּי תַּחַת יָדֶיהָ. La orden puede sonar dura en la narración; se traduce «sométete bajo su autoridad» y se registra el contexto de vulnerabilidad de Agar. No se presenta como norma universal para justificar abuso.
+- 16:10 — הַרְבָּה אַרְבֶּה. Infinitivo absoluto más verbo finito intensifica la promesa: «multiplicaré tanto».
+- 16:11 — יִשְׁמָעֵאל. El nombre se relaciona con «Dios escucha»; el juego verbal se explica con la aflicción de Agar.
+- 16:12 — פֶּרֶא אָדָם. «Asno salvaje entre los seres humanos» es imagen de independencia y vida no domesticada; la descripción no debe convertirse en insulto étnico.
+- 16:12 — יָדוֹ בַכֹּל וְיַד כֹּל בּוֹ. La expresión describe conflicto recíproco. «Vivirá enfrentado a todos sus hermanos» traduce la última cláusula de forma contextual.
+- 16:13 — אֵל רֳאִי. Puede entenderse como «Dios que me ve» o «Dios de la visión». La traducción conserva el nombre transliterado y explica las opciones.
+- 16:13 — הֲגַם הֲלֹם רָאִיתִי. La frase es sintácticamente difícil; «¿Acaso he visto aquí al que me ve y he seguido con vida?» es una propuesta provisional.
+- 16:14 — בְּאֵר לַחַי רֹאִי. El nombre del pozo contiene un juego relacionado con vida y visión. Se translitera para no imponer una etimología única.
+- 16:15–16 — La narración distingue la promesa del nacimiento y el cumplimiento del nacimiento. Abram tiene ochenta y seis años; se conserva la cifra masorética.
+
+## 4. Fuentes y límites
+
+- Westminster Leningrad Codex, Génesis 16: https://www.blueletterbible.org/wlc/gen/16/
+- Ronald S. Hendel, *The Text of Genesis 1–11: Textual Studies and Critical Edition* (Oxford University Press, 1998): https://doi.org/10.1093/oso/9780195119619.001.0001
+- Pendiente cotejo con ediciones críticas de LXX y SP y verificación de fragmentos de Qumrán.
+- La terminología de estatus social, nombres y expresiones difíciles se mantiene abierta a revisión léxica.
+- Sin revisión externa independiente.
+
+## 5. Estado editorial
+
+- Texto completo: 16 versículos.
+- Secciones narrativas: 3.
+- Notas de traducción: 18.
+- Borrador público 0.1; no es edición crítica final ni traducción certificada.
