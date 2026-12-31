@@ -148,7 +148,8 @@ for (const [chapter, expected] of Object.entries(laterGenesis)) {
 const finalBatch = {
   14: { verses: 24, sections: 4 },
   15: { verses: 21, sections: 4 },
-  16: { verses: 16, sections: 3 }
+  16: { verses: 16, sections: 3 },
+  17: { verses: 27, sections: 4 }
 };
 for (const [chapter, expected] of Object.entries(finalBatch)) {
   const page = readFileSync(`genesis-${chapter}.html`, "utf8");
@@ -158,7 +159,7 @@ for (const [chapter, expected] of Object.entries(finalBatch)) {
   assert.ok(page.includes(`research/GENESIS-${chapter}.md`), `Génesis ${chapter}: falta expediente`);
 }
 
-for (let chapter = 1; chapter <= 16; chapter++) {
+for (let chapter = 1; chapter <= 17; chapter++) {
   const page = readFileSync(`genesis-${chapter}.html`, "utf8");
   assert.ok(page.includes('class="chapter-navigation"'), `Génesis ${chapter}: falta navegación de capítulos`);
   if (chapter > 1) assert.ok(page.includes(`href="genesis-${chapter-1}.html"`), `Génesis ${chapter}: falta enlace al capítulo anterior`);
