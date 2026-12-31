@@ -66,7 +66,7 @@ console.log("Validación correcta: Génesis 3 publicado con 24 versículos, tres
 const genesis4 = readFileSync("genesis-4.html", "utf8");
 assert.match(genesis4, /GÉNESIS · CAPÍTULO 4/, "No se encuentra la página de Génesis 4");
 assert.equal((genesis4.match(/class="verse"/g) || []).length, 26, "Génesis 4 debe contener 26 versículos");
-assert.match(app, /window\\.location\\.href="genesis-4\\.html"/, "El capítulo 4 de Génesis no está conectado al lector");
+assert.ok(app.includes('window.location.href="genesis-4.html"'), "El capítulo 4 de Génesis no está conectado al lector");
 assert.ok(genesis4.includes('data-panel="panel-text"') && genesis4.includes('data-panel="panel-notes"') && genesis4.includes('data-panel="panel-research"'), "Génesis 4 debe separar texto, notas y fuentes");
 assert.equal((genesis4.match(/class="chapter-panel/g) || []).length, 3, "Génesis 4 debe tener tres paneles independientes");
 assert.ok(genesis4.includes("Por eso, cualquiera que mate a Caín"), "Génesis 4:15 debe seguir la lectura masorética");
