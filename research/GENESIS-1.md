@@ -1119,3 +1119,46 @@ El MT vocalizado/WLC se mantiene como texto de referencia inicial para organizar
 **La revisión ha identificado loci concretos que requieren aparato y ha corregido el lenguaje metodológico demasiado concluyente de la fase preliminar.** El hallazgo más claro en el tramo revisado es la diferencia de Génesis 1:9 entre MT/Samaritano («lugar») y el fragmento de Qumrán/LXX («reunión»). También se registran diferencias versionales en 1:6–8, 1:14–15, 1:20, 1:27 y 1:28, sin reconstruir automáticamente un texto hebreo alternativo.
 
 La revisión no declara cerrado el capítulo. El siguiente paso es convertir este registro en un aparato crítico formal, verificar directamente cada lectura en ediciones y manuscritos publicados y después revisar las fichas lingüísticas versículo por versículo. Hasta entonces, Génesis 1 sigue siendo un expediente de investigación preliminar, no una traducción aprobada.
+
+
+## 30. Aparato textual preliminar para la publicación de Génesis 1
+
+### 30.1 Convenciones
+- **MT/WLC:** lectura de la tradición masorética representada en la edición digital Westminster Leningrad Codex.
+- **SP:** Pentateuco Samaritano; debe citarse con la edición y el testigo consultado.
+- **LXX:** Septuaginta; testigo indirecto de una forma hebrea subyacente y también texto griego transmitido.
+- **DSS:** manuscritos del desierto de Judea; cada afirmación se limita a las letras conservadas y a la identificación publicada.
+- «No registrado» significa que no se ha confirmado una variante en las fuentes consultadas; no significa que no exista.
+
+### 30.2 Loci principales
+
+| Locus | Lectura de referencia | Evidencia alternativa | Evaluación actual | Decisión del borrador |
+|---|---|---|---|---|
+| 1:1 | בְּרֵאשִׁית בָּרָא... | Debate sintáctico sobre בְּרֵאשִׁית; no es por sí mismo una variante consonántica demostrada. | La relación con 1:2 admite análisis como frase temporal dependiente o como comienzo de oración independiente. | «En el principio»; nota explícita de que la decisión es provisional. |
+| 1:2 | רוּחַ אֱלֹהִים | Posibilidades semánticas de רוּחַ: espíritu, viento o aliento; la construcción con אֱלֹהִים requiere evaluación contextual. | Problema léxico-semántico, no variante manuscrita demostrada en este registro. | «El espíritu de Dios», con alternativa registrada en nota. |
+| 1:6–8 | Orden y cumplimiento según MT | La LXX coloca καὶ ἐγένετο οὕτως al final de 1:6 y añade evaluación al final de 1:8; SP coincide con MT en esos puntos según la colación publicada consultada. | Diferencia versional susceptible de nivelación formularia; no demuestra automáticamente otra Vorlage. | Mantener orden MT en el borrador; conservar la diferencia en aparato. |
+| 1:9 | אֶל־מָקוֹם אֶחָד | Fragmento de Qumrán IAA Plate 275, Frag. 1: מקוה; LXX: εἰς συναγωγὴν μίαν. SP coincide con MT: מקום. | Variante hebrea real en un fragmento y correspondencia griega; Hendel considera posible que מקוה sea anterior, pero la elección no es concluyente. El fragmento es pequeño y el sentido de ambas lecturas está próximo. | «En un solo lugar»; nota de variante y decisión abierta. |
+| 1:14–15 | MT ubica la cláusula sobre lumbreras y señales en 1:14–15 | LXX presenta εἰς φαῦσιν τῆς γῆς en 1:14; SP tiene להאיר על הארץ en 1:15. | Puede tratarse de desplazamiento, armonización o diferencia de Vorlage; no está resuelto. | Mantener la distribución del MT en el borrador; registrar el locus. |
+| 1:20 | MT no incluye καὶ ἐγένετο οὕτως en el cierre de la orden | LXX añade la fórmula. | Posible armonización con el patrón de cumplimiento del capítulo. | No añadir al texto español; aparato pendiente de cotejo crítico completo. |
+| 1:27 | MT repite בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים | LXX ofrece κατ’ εἰκόνα θεοῦ, sin reproducir toda la repetición. | Puede ser condensación del traductor o reflejar otra Vorlage; no hay prueba suficiente para reconstruir un hebreo más corto. | Conservar la repetición del MT. |
+| 1:28 | MT: וַיֹּאמֶר לָהֶם אֱלֹהִים | LXX: λέγων y material adicional en la frase. | Diferencia versional; no se debe retrovertir automáticamente el griego al hebreo. | Mantener el discurso directo del MT. |
+
+### 30.3 Fuentes y límites de verificación
+1. La WLC se identifica como texto del Códice de Leningrado en formato digital y de dominio público; no es un testigo independiente del códice ni una edición ecléctica.
+2. La edición de Schorch y colaboradores, *Genesis* (2021), ofrece una edición diplomática del Pentateuco Samaritano basada en manuscritos antiguos y compara treinta manuscritos con otros testigos. Esta obra es prioritaria para futuras colaciones.
+3. Para Génesis 1:9, el índice comparativo consultado remite a IAA Plate 275, Fragment 1, imágenes B-473228 (infrarroja) y B-473227 (color), y al volumen XII de *Discoveries in the Judaean Desert*. La identificación y lectura aquí se consignan como datos de la fuente publicada consultada; la inspección paleográfica independiente queda pendiente.
+4. La Septuaginta se ha contrastado provisionalmente con Swete, vol. 1, pp. 1–3. Esto no equivale a colacionar todos los manuscritos griegos ni sustituye una edición crítica moderna.
+5. Hendel, *The Text of Genesis 1–11* (1998), pp. 24–26, discute la lectura de Génesis 1:9 y las alternativas del fragmento; su evaluación no debe convertirse en certeza editorial automática.
+
+### 30.4 Decisiones visibles en el texto publicado
+- Se conserva la secuencia del MT como base provisional de lectura.
+- Se registra la variante de 1:9 sin ocultarla ni sustituirla por preferencia.
+- Se mantiene la repetición de 1:27 y la distribución del discurso en 1:28 del MT.
+- Se señalan como provisionales las decisiones de 1:1, 1:2, 1:6–8, 1:14–15 y 1:30.
+- No se afirma que todos los loci hayan sido cotejados contra la totalidad de los manuscritos disponibles.
+
+## 31. Publicación de Génesis 1 — versión de trabajo 0.1
+
+El capítulo se incorpora a la web como página independiente `genesis-1.html`, accesible desde el botón «Génesis → capítulo 1» del lector de libros. La página contiene 31 versículos, notas lingüísticas y textuales, fuentes de consulta y un aviso visible de estado editorial.
+
+**Estado:** borrador público para lectura y revisión; no es traducción definitiva ni edición crítica cerrada. La publicación no elimina los asuntos pendientes de las secciones 28–30. La revisión independiente, la colación completa de testigos y la aprobación editorial siguen pendientes.
