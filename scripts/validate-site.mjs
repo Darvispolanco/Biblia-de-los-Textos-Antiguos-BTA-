@@ -178,5 +178,22 @@ for (const [chapter, expected] of Object.entries(batch18to20)) {
   assert.ok(page.includes(`href="genesis-${Number(chapter)-1}.html"`), `Génesis ${chapter}: falta capítulo anterior`);
   if (Number(chapter) < 20) assert.ok(page.includes(`href="genesis-${Number(chapter)+1}.html"`), `Génesis ${chapter}: falta capítulo siguiente`);
 }
-assert.ok(app.includes("publishedGenesis") && app.includes("Array.from({length:20"), "La biblioteca debe conectar Génesis 1–20");
+assert.ok(app.includes("publishedGenesis") && app.includes("Array.from({length:23"), "La biblioteca debe conectar Génesis 1–23");
 console.log("Validación correcta: Génesis 18–20 completos en estructura, con 89 versículos, notas, expedientes y navegación.");
+
+
+const batch21to23 = { 21: { verses: 34, sections: 4 }, 22: { verses: 24, sections: 4 }, 23: { verses: 20, sections: 4 } };
+for (const [chapter, expected] of Object.entries(batch21to23)) {
+  const page = readFileSync(`genesis-${chapter}.html`, "utf8");
+  const verses = [...page.matchAll(/class="verse"><sup class="n">(\d+)<\/sup>/g)].map(match => Number(match[1]));
+  assert.equal(verses.length, expected.verses, `Génesis ${chapter}: número de versículos incorrecto`);
+  assert.ok(verses.every((verse, index) => verse === index + 1), `Génesis ${chapter}: numeración de versículos discontinua`);
+  assert.equal((page.match(/class="event-heading"/g) || []).length, expected.sections, `Génesis ${chapter}: secciones incorrectas`);
+  assert.equal((page.match(/class="chapter-panel/g) || []).length, 3, `Génesis ${chapter}: deben existir tres apartados`);
+  assert.ok(page.includes(`research/GENESIS-${chapter}.md`), `Génesis ${chapter}: falta expediente`);
+  assert.ok(page.includes(`href="genesis-${Number(chapter)-1}.html"`), `Génesis ${chapter}: falta capítulo anterior`);
+  if (Number(chapter) < 23) assert.ok(page.includes(`href="genesis-${Number(chapter)+1}.html"`), `Génesis ${chapter}: falta capítulo siguiente`);
+  assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), `Génesis ${chapter}: los títulos deben preceder al texto`);
+}
+assert.ok(app.includes("Array.from({length:23"), "La biblioteca debe conectar Génesis 1–23");
+console.log("Validación correcta: Génesis 21–23, 78 versículos, apartados, notas, expedientes y navegación.");
