@@ -1,0 +1,53 @@
+# Investigación textual y lingüística — Génesis 18
+
+**Proyecto:** Biblia de los Textos Antiguos (BTA)  
+**Versión:** expediente y traducción de trabajo 0.1  
+**Fecha:** 30 de diciembre de 2026  
+**Estado:** borrador de trabajo; colación crítica completa pendiente.
+
+## 1. Alcance y base textual
+
+Traducción de trabajo elaborada desde el texto hebreo. La forma masorética representada por WLC se usa como punto de partida provisional, no como único testigo ni como autoridad incuestionable. WLC representa un códice medieval, no un manuscrito antiguo ni una edición crítica completa. No se emplean traducciones españolas como fuente, autoridad o comparador.
+
+## 2. Estructura narrativa
+
+- 1–8: La visita de YHWH y la hospitalidad de Abraham.
+- 9–15: La promesa del nacimiento de Isaac y la risa de Sara.
+- 16–21: La decisión de YHWH acerca de Sodoma.
+- 22–33: Abraham intercede por los justos.
+
+## 3. Decisiones lingüísticas y cuestiones abiertas
+
+- 18:1 — וַיֵּרָא אֵלָיו יְהוָה. «YHWH se apareció a él». El narrador identifica la aparición con YHWH y luego describe a tres hombres; la relación entre ambas expresiones se deja abierta en el texto.
+- 18:2 — שְׁלֹשָׁה אֲנָשִׁים. «Tres hombres». El sustantivo es humano en su forma; no se sustituye por una identificación teológica no expresada en el versículo.
+- 18:3 — אֲדֹנָי. La vocalización masorética presenta una forma que puede leerse como «mi Señor»; la cuestión de si Abraham se dirige a uno o a los visitantes se mantiene contextual.
+- 18:4–8 — רַחֲצוּ / חֶמְאָה וְחָלָב. Lavar los pies y ofrecer cuajada y leche corresponden al marco de hospitalidad del relato. חֶמְאָה puede designar cuajada o mantequilla; se elige «cuajada» como opción provisional.
+- 18:6 — שְׁלֹשׁ סְאִים. Medida antigua de capacidad. Se conserva como «tres medidas» sin convertirla en litros modernos sin certeza metrológica.
+- 18:10 — כָּעֵת חַיָּה. Expresión temporal difícil, asociada a un plazo de vida o tiempo señalado. Se traduce «cuando llegue el tiempo señalado» y se registra la alternativa temporal.
+- 18:12 — עֶדְנָה. Término poco frecuente, relacionado con placer, frescura o rejuvenecimiento según análisis. La frase de Sara conserva su ambigüedad sin añadir una explicación fisiológica.
+- 18:14 — הֲיִפָּלֵא מֵיְהוָה דָּבָר. Pregunta retórica: «¿Hay algo demasiado difícil para YHWH?». El verbo פלא expresa lo extraordinario o difícil.
+- 18:15 — כִּי יָרֵאָה. El texto atribuye la negación de Sara al miedo. No se elimina este motivo ni se transforma en una evaluación moral.
+- 18:17–19 — יְדַעְתִּיו. Puede expresar conocer, escoger o reconocer. La nota mantiene la relación entre elección, instrucción doméstica y práctica de justicia.
+- 18:19 — צְדָקָה וּמִשְׁפָּט. «Justicia y derecho»; dos términos relacionados pero no idénticos, que abarcan conducta recta y ejercicio de juicio.
+- 18:20–21 — זַעֲקָה. «Clamor» puede referirse al grito de quienes sufren injusticia. El pasaje no identifica aquí a los denunciantes.
+- 18:21 — אֵרְדָה־נָּא וְאֶרְאֶה. Lenguaje narrativo de descenso y comprobación. No debe convertirse en una afirmación sistemática sobre limitación del conocimiento divino.
+- 18:23 — הַאַף תִּסְפֶּה צַדִּיק עִם־רָשָׁע. La pregunta central contrapone al justo y al malvado y plantea el problema de juicio colectivo.
+- 18:25 — הֲשֹׁפֵט כָּל־הָאָרֶץ. «El juez de toda la tierra». La pregunta se formula como apelación a la justicia del juez, no como negación de su autoridad.
+- 18:27 — עָפָר וָאֵפֶר. «Polvo y ceniza» es una expresión de pequeñez y fragilidad humana.
+- 18:32 — עֲשָׂרָה. La negociación concluye en diez; el texto no explica por qué ese número es el límite.
+- 18:33 — וַיֵּלֶךְ יְהוָה. El relato termina la conversación con la partida de YHWH y el regreso de Abraham. No se añade una explicación narrativa ausente.
+
+## 4. Fuentes y límites
+
+- Texto hebreo y alineación de testigos: https://textorah.org/genesis/18/
+- Westminster Leningrad Codex, Génesis 18: https://www.blueletterbible.org/wlc/gen/18/
+- La interfaz de alineación de Textorah permite revisar el texto masorético, la Septuaginta y el Pentateuco Samaritano donde hay datos. Cada variante debe verificarse en su contexto y no inferirse solo por la disponibilidad de una columna.
+- No se atribuyen lecturas a manuscritos de Qumrán sin comprobar la signatura y el tramo conservado.
+- Pendiente de cotejo crítico verso por verso, evaluación de variantes y revisión externa independiente.
+
+## 5. Estado editorial
+
+- Texto de trabajo: 33 versículos.
+- Secciones narrativas: 4.
+- Notas: 18.
+- Borrador 0.1; no es edición crítica final ni traducción certificada.
