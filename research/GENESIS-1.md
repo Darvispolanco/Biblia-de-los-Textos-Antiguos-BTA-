@@ -365,3 +365,113 @@ Pendiente:
 ## 12. Estado editorial actualizado
 
 **Investigación documental preliminar de Génesis 1:1–3.** Los tres primeros versículos cuentan con expedientes iniciales de sintaxis, morfología y cuestiones semánticas. Aún no hay traducción española aprobada ni aparato crítico completo. El siguiente paso será estudiar Génesis 1:4, con atención a כִּי־טוֹב, וַיַּבְדֵּל y la relación entre luz y oscuridad, y después revisar la coherencia de la unidad 1:1–5.
+
+
+## 13. Expediente textual — Génesis 1:4
+
+### 13.1 Texto hebreo
+
+**Consonántico:** וירא אלהים את האור כי טוב ויבדל אלהים בין האור ובין החשך
+
+**Vocalizado (WLC):** וַיַּרְא אֱלֹהִים אֶת־הָאוֹר כִּי־טוֹב וַיַּבְדֵּל אֱלֹהִים בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ
+
+**Transliteración de trabajo:** *Wayyar Elohim et-ha'or ki-tov; wayavdel Elohim bein ha'or u-vein ha-hoshekh.*
+
+### 13.2 Análisis morfológico
+
+| Forma | Análisis | Observación |
+|---|---|---|
+| וַיַּרְא | ראה, Qal wayyiqtol, 3.ª masc. sing. | «Y vio»; forma narrativa. |
+| אֱלֹהִים | Sustantivo masculino de forma morfológica plural | Sujeto singular en este contexto, como muestra la concordancia verbal. |
+| אֶת־ | Marcador del objeto directo definido | No tiene equivalente léxico independiente en español. |
+| הָאוֹר | Artículo + sustantivo masculino singular | «La luz». |
+| כִּי | Conjunción | Aquí introduce el contenido o la razón de la valoración: «que/porque». |
+| טוֹב | Adjetivo masculino singular | «Bueno», «adecuado» o «beneficioso», según contexto. |
+| וַיַּבְדֵּל | בדל, Hiphil wayyiqtol, 3.ª masc. sing. | «Y separó/hizo distinción»; forma causativa. |
+| אֱלֹהִים | Sustantivo masculino de forma morfológica plural | Repite explícitamente el sujeto. |
+| בֵּין | Preposición | «Entre». |
+| הָאוֹר | Artículo + sustantivo masculino singular | «La luz». |
+| וּבֵין | Conjunción + preposición | «Y entre»; repetición propia de la construcción hebrea. |
+| הַחֹשֶׁךְ | Artículo + sustantivo masculino singular | «La oscuridad». |
+
+### 13.3 וַיַּרְא אֱלֹהִים — «y vio Dios»
+
+וַיַּרְא procede de ראה, «ver». Es una forma wayyiqtol que continúa la cadena narrativa. El verbo puede expresar percepción visual y, en contextos de evaluación, reconocimiento o valoración. No se debe deducir de «vio» sorpresa, descubrimiento imprevisto ni limitación cognitiva; esas ideas no están contenidas en la morfología.
+
+### 13.4 כִּי־טוֹב — «que era bueno»
+
+כִּי posee varios usos en hebreo bíblico, entre ellos causal («porque») y completivo/explicativo («que»). En esta construcción, las traducciones suelen expresar el contenido de la evaluación: «vio la luz, que era buena». También puede representarse causalmente: «vio la luz porque era buena». La decisión debe considerar la sintaxis de ראה y los usos comparables de כִּי.
+
+טוֹב es un adjetivo cuyo campo semántico incluye «bueno», «agradable», «beneficioso» o «adecuado». En Génesis 1, la fórmula וַיַּרְא אֱלֹהִים כִּי־טוֹב funciona como valoración positiva de lo descrito. No obliga a reducir el término a una categoría filosófica única ni a traducirlo automáticamente como «moralmente perfecto».
+
+En 1:4 el referente gramatical inmediato es הָאוֹר, «la luz». La valoración no debe ampliarse sin argumento a todo el universo ni limitarse a una teoría física específica.
+
+**Opciones de trabajo:** «que era buena», «que era buena/adecuada» o «porque era buena». La forma española se decidirá junto con la sintaxis y deberá mantener coherencia con las fórmulas de valoración posteriores.
+
+### 13.5 וַיַּבְדֵּל — «y separó»
+
+וַיַּבְדֵּל es Hiphil wayyiqtol de בדל. La raíz está relacionada con separación o distinción; el Hiphil presenta aquí la acción de establecer una separación entre dos elementos.
+
+El texto no dice que la luz sea destruida ni que la oscuridad desaparezca. La acción descrita es una diferenciación entre ambas. El versículo siguiente desarrolla la asignación de nombres: luz como «día» y oscuridad como «noche». Por tanto, «separar» no equivale a «eliminar» ni introduce por sí solo una teoría física sobre la oscuridad.
+
+### 13.6 בֵּין הָאוֹר וּבֵין הַחֹשֶׁךְ
+
+La construcción repite בֵּין antes de cada miembro: literalmente, «entre la luz y entre la oscuridad». Es una estructura hebrea normal; el español suele expresarla de forma compacta como «entre la luz y la oscuridad». La repetición no indica necesariamente dos separaciones distintas. Presenta los dos términos diferenciados.
+
+### 13.7 Relación literaria con Génesis 1:2–5
+
+La secuencia narrativa observable es:
+1. En 1:2 se describe oscuridad sobre la superficie del abismo.
+2. En 1:3 se introduce la luz.
+3. En 1:4 se evalúa la luz y se establece una distinción entre luz y oscuridad.
+4. En 1:5 se asignan nombres a ambos ámbitos.
+
+La secuencia permite hablar de diferenciación y orden narrativo. No basta para concluir que la oscuridad sea una sustancia creada, una entidad personal o una fuerza rival. Tales afirmaciones requieren argumentos distintos del vocabulario de este versículo.
+
+### 13.8 Comparación de versiones antiguas
+
+| Testigo o versión | Lectura representada | Observación |
+|---|---|---|
+| Texto masorético | וַיַּרְא ... כִּי־טוֹב וַיַּבְדֵּל ... בֵּין ... וּבֵין | Texto hebreo vocalizado de referencia. |
+| Septuaginta | καὶ εἶδεν ... ὅτι καλόν· καὶ διεχώρισεν ... ἀνὰ μέσον ... καὶ ἀνὰ μέσον | Conserva la evaluación y la construcción repetida de separación. |
+| Targum Onkelos | וַחֲזָא ... אֲרֵי טָב; וְאַפְרֵישׁ ... בֵּין ... וּבֵין | Expresa la valoración y usa un verbo arameo de separar/distinguir. |
+| Peshitta | ܘܚܙܐ ... ܕܫܦܝܪ ܘܦܪܫ ... | Usa vocabulario siriaco de ver, ser bueno y separar. |
+| Vulgata | *Et vidit Deus lucem quod esset bona: et divisit lucem a tenebris.* | Adapta la construcción hebrea con «separó la luz de las tinieblas». |
+
+La Septuaginta y el Targum conservan de forma más visible la estructura «entre ... y entre». La Vulgata emplea una construcción latina idiomática («de»). Esta diferencia es una decisión de traducción y no demuestra por sí sola una variante hebrea.
+
+### 13.9 Estado de las variantes textuales
+
+La comparación digital disponible presenta texto masorético, Septuaginta, Targum, Peshitta y Pentateuco samaritano. La transcripción samaritana consultada conserva la misma secuencia consonántica principal. La comparación no equivale a un aparato crítico completo.
+
+No se ha identificado en las fuentes consultadas una variante que cambie sustancialmente el contenido de Génesis 1:4. Esta conclusión es provisional y limitada a los testigos y transcripciones consultados; no declara unanimidad de todos los manuscritos.
+
+Pendiente:
+- Consultar el aparato crítico de una edición académica de la Biblia Hebraica.
+- Verificar la lectura samaritana en una edición crítica, no solo en una transcripción paralela.
+- Comprobar variantes griegas en una edición crítica de la Septuaginta.
+- Distinguir variantes manuscritas, diferencias de vocalización y decisiones de traducción.
+
+### 13.10 Resultado provisional
+
+- **Morfología:** וַיַּרְא es Qal wayyiqtol; וַיַּבְדֵּל es Hiphil wayyiqtol de בדל.
+- **Sintaxis:** la cláusula de evaluación precede a la cláusula de separación; כִּי introduce el contenido o la razón de la valoración.
+- **Léxico:** טוֹב expresa valoración positiva; בדל expresa separación o diferenciación.
+- **Construcción:** בֵּין ... וּבֵין presenta los dos términos diferenciados.
+- **Contexto:** el texto presenta diferenciación entre luz y oscuridad, no la eliminación de una de ellas.
+- **Versiones:** la Septuaginta y el Targum conservan «entre ... y entre»; la Vulgata adapta la construcción.
+- **Variantes:** no se ha identificado una variante sustantiva en la comparación limitada; falta cotejar aparatos críticos.
+- **Traducción española:** no aprobada.
+- **Confianza:** alta en el análisis morfológico general y la estructura; moderada en la decisión de traducir כִּי como «que» o «porque»; provisional en el estado de variantes.
+
+### 13.11 Fuentes consultadas
+
+- “Genesis 1:4 — Biblical Hebrew for Linguists”, análisis morfológico y sintáctico: https://gloss.ibc.oarc.science/en/4
+- Beckman, J. C. (2017). “Genesis 1:1–5”, notas de sintaxis hebrea; identifica וַיַּרְא como Qal wayyiqtol y וַיַּבְדֵּל como Hiphil wayyiqtol, y comenta בֵּין ... וּבֵין: https://hebrewsyntax.org/rbh1/RBH_40_Genesis_1_1-5_annotated.pdf
+- *The SBL Commentary on the Septuagint*, comentario a Génesis 1:4: https://www.sbl-site.org/wp-content/uploads/2024/11/9780884142447_txt.pdf
+- “Genesis 1:4”, comparación digital de MT, Septuaginta, Targum, Vulgata y Peshitta: https://adfonteslibrary.org/genesis-1
+- *The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text*, edición y traducción paralela, Génesis 1: https://api-thoth-arch.lib.cam.ac.uk/server/api/core/bitstreams/dd991427-8e4c-4cda-9c1d-555b68046989/content
+
+## 14. Estado editorial actualizado
+
+**Investigación documental preliminar de Génesis 1:1–4.** Los cuatro primeros versículos cuentan con expedientes iniciales. Todavía no existe traducción española aprobada ni aparato crítico completo. La siguiente etapa será estudiar Génesis 1:5: וַיִּקְרָא, יוֹם, לָיְלָה, עֶרֶב, בֹּקֶר y יוֹם אֶחָד, incluyendo el valor de «un día» frente a «primer día» y la evidencia de las versiones antiguas.
