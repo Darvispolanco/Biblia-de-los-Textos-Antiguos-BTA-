@@ -3,7 +3,7 @@
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
 **Versión editorial:** expediente y traducción de trabajo 0.1  
 **Fecha:** 30 de diciembre de 2026  
-**Estado:** borrador público documentado; no equivale a una edición crítica definitiva ni a revisión independiente externa.
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance y método
 
