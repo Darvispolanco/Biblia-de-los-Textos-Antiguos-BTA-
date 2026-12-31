@@ -143,3 +143,124 @@ Referencia: Hendel, *The Text of Genesis 1–11: Textual Studies and Critical Ed
 ## 8. Estado editorial
 
 **Investigación documental preliminar.** No equivale a capítulo traducido, texto establecido ni revisión académica final. Las referencias y datos bibliográficos deben verificarse de nuevo al preparar el aparato crítico completo.
+
+
+## 9. Expediente textual — Génesis 1:2
+
+### 9.1 Texto hebreo de referencia
+
+**Texto consonántico:**
+
+והארץ היתה תהו ובהו וחשך על פני תהום ורוח אלהים מרחפת על פני המים
+
+**Texto vocalizado (WLC):**
+
+וְהָאָרֶץ הָיְתָה תֹהוּ וָבֹהוּ וְחֹשֶׁךְ עַל־פְּנֵי תְהוֹם וְרוּחַ אֱלֹהִים מְרַחֶפֶת עַל־פְּנֵי הַמָּיִם
+
+**Transliteración de trabajo:**
+
+*We-ha'arets hayetah tohu wa-bohu, we-hoshekh 'al-pene tehom, we-ruach Elohim merachefet 'al-pene ha-mayim.*
+
+La transliteración es auxiliar y no constituye una propuesta de traducción.
+
+### 9.2 Análisis morfológico
+
+| Forma | Análisis | Observación |
+|---|---|---|
+| וְהָאָרֶץ | conjunción + artículo + sustantivo femenino singular | «y la tierra»; el artículo es explícito. |
+| הָיְתָה | verbo היה, Qal perfecto, tercera femenina singular | Forma compatible con «era/estaba». La traducción «se había convertido» requiere justificar una lectura contextual; no está codificada automáticamente por esta forma. |
+| תֹהוּ | sustantivo masculino singular | Campo semántico relacionado con desolación, vacío, inutilidad o falta de orden, según contexto. |
+| וָבֹהוּ | conjunción + sustantivo | Segundo miembro de la expresión coordinada; aparece en muy pocos contextos bíblicos. |
+| וְחֹשֶׁךְ | conjunción + sustantivo masculino singular | «y oscuridad»; funciona como elemento de la descripción circunstancial. |
+| עַל־פְּנֵי | preposición + sustantivo plural en forma constructa | Locución espacial: «sobre la superficie/cara de». |
+| תְהוֹם | sustantivo femenino singular | «abismo», «profundidad» o masa de aguas profundas, según el contexto. |
+| וְרוּחַ | conjunción + sustantivo femenino singular | Puede significar viento, aliento o espíritu; el contexto determina la acepción. |
+| אֱלֹהִים | forma plural morfológica usada como designación divina singular en este contexto | La relación con רוּחַ se suele entender como genitiva: «de Dios». También se ha propuesto un uso intensivo, que debe evaluarse sin darlo por demostrado. |
+| מְרַחֶפֶת | participio Piel femenino singular de רחף | Concuerda en género y número con רוּחַ; expresa una acción en curso. |
+| עַל־פְּנֵי הַמָּיִם | preposición + «superficie» + artículo + «aguas» | La frase delimita el espacio sobre el que ocurre la acción. |
+
+### 9.3 תֹהוּ וָבֹהוּ — *tohu wa-bohu*
+
+La expresión está formada por dos sustantivos unidos por la conjunción וְ, con una forma fonética adaptada de la conjunción antes de בֹהוּ. Su repetición sonora es parte de su forma literaria, pero la aliteración no determina por sí sola el significado.
+
+El campo semántico de תֹהוּ en otros pasajes incluye desolación, inutilidad, vacío o territorio sin condiciones de habitabilidad. En Jeremías 4:23 aparece la expresión תֹהוּ וָבֹהוּ en una descripción de devastación, lo que constituye un paralelo relevante, aunque no autoriza a trasladar mecánicamente todos los matices de ese pasaje a Génesis.
+
+בֹהוּ aparece en un número muy reducido de contextos bíblicos, por lo que su significado independiente es más difícil de establecer. Debe estudiarse principalmente por su asociación con תֹהוּ y por sus contextos, sin inventar una definición léxica precisa que la evidencia no permite.
+
+La Septuaginta traduce la pareja mediante dos adjetivos griegos que expresan una condición no visible/no formada y no preparada. Esa versión es un testimonio antiguo de interpretación, no una equivalencia palabra por palabra que resuelva por sí sola el hebreo.
+
+**Alternativas semánticas que deben permanecer abiertas:** «desolada y vacía», «sin forma y deshabitada», «desordenada e inhabitable» u otra formulación que el análisis contextual y sintáctico justifique. Ninguna se adopta todavía como traducción final.
+
+Referencias de orientación:
+- T. Desmond Alexander y David W. Baker (eds.), *Dictionary of the Old Testament: Pentateuch*, entrada sobre cosmología y discusión de תֹהוּ וָבֹהוּ.
+- William P. Brown, *A Handbook to Old Testament Exegesis*, discusión de la expresión y de su uso contextual.
+- Olga Nesterova, “Tohu wa-bohu. Translating and commenting on Genesis 1:2a in European tradition” (2019), DOI: https://doi.org/10.15382/sturIII201958.61-88.
+- Robin Routledge, “Did God Create Chaos? Unresolved Tension in Genesis 1:1–2”, *Tyndale Bulletin* 61.1 (2010), pp. 69–87, DOI: https://doi.org/10.53751/001c.29296.
+
+### 9.4 תְּהוֹם — *tehom*
+
+El sustantivo designa una profundidad o abismo acuático. En Génesis 1:2 aparece en una construcción espacial introducida por עַל־פְּנֵי, literalmente «sobre la superficie de». La palabra no debe traducirse automáticamente como «infierno», ni su presencia implica por sí sola una entidad personal o una fuerza divina rival.
+
+La relación histórica con términos de otras lenguas del antiguo Cercano Oriente requiere un estudio comparativo especializado. Una semejanza fonética no demuestra por sí sola préstamo, dependencia literaria ni identidad teológica. No se adoptará una explicación etimológica definitiva sin bibliografía lingüística primaria y análisis fonológico.
+
+### 9.5 רוּחַ אֱלֹהִים — *ruach Elohim*
+
+רוּחַ tiene un campo semántico amplio: viento, aliento y espíritu. En esta frase está seguida por אֱלֹהִים y por el participio femenino מְרַחֶפֶת, que concuerda con רוּחַ. La concordancia confirma que el sujeto gramatical de la acción es el sustantivo רוּחַ, pero no decide por sí sola cuál de sus acepciones debe elegirse.
+
+Se registran tres propuestas interpretativas:
+
+1. **«Espíritu de Dios»:** entiende רוּחַ en sentido espiritual y אֱלֹהִים como complemento genitivo.
+2. **«Viento de Dios»:** entiende רוּחַ como fenómeno de viento y mantiene la relación genitiva.
+3. **«Viento poderoso/extraordinario»:** interpreta אֱלֹהִים como intensificador o genitivo de excelencia. Es una propuesta que requiere demostrar que ese uso es viable en este contexto y no debe tratarse como consenso automático.
+
+La Septuaginta emplea πνεῦμα θεοῦ, una expresión griega que refleja la lectura «espíritu/aliento de Dios». Es un testimonio antiguo importante de cómo se entendió la frase, pero no elimina la polisemia del término hebreo ni reemplaza el análisis del texto hebreo.
+
+**Decisión editorial:** mantener las tres propuestas en el aparato de investigación. La traducción definitiva dependerá del análisis sintáctico de 1:1–3, del uso de רוּחַ en contextos comparables y de la evaluación de las versiones antiguas.
+
+### 9.6 מְרַחֶפֶת — *merachefet*
+
+La forma es un participio Piel femenino singular del verbo רחף. El paralelo más útil es Deuteronomio 32:11, donde el verbo describe el movimiento de un ave sobre sus crías. Brown–Driver–Briggs registra para este uso la idea de «cernirse» o «sobrevolar»; también menciona una interpretación más amplia como «empollar», pero esta última no debe introducirse como significado seguro.
+
+Jeremías 23:9 presenta una forma de la misma raíz en otro sentido y conjugación, lo que advierte contra asignar a la raíz una única glosa fija sin atender a la forma verbal y al contexto.
+
+En Génesis 1:2 el participio describe una acción en curso. «Se cernía» o «sobrevolaba» son opciones de trabajo razonables; «incubaba» añade una imagen interpretativa que necesitaría una justificación adicional.
+
+Referencia léxica de consulta: Brown–Driver–Briggs, raíz רחף, consultada en la entrada digital de Blue Letter Bible: https://www.blueletterbible.org/lexicon/h7363/kjv/wlc/.
+
+### 9.7 Sintaxis y relación con Génesis 1:1
+
+El versículo 2 contiene una secuencia descriptiva: la tierra, su condición, la oscuridad sobre la profundidad y la acción de רוּחַ sobre las aguas. La relación sintáctica de esta descripción con la oración de 1:1 forma parte del debate sobre la estructura de 1:1–3.
+
+No se debe concluir únicamente a partir de הָיְתָה que la tierra «se volvió» desordenada, ni concluir únicamente por la traducción tradicional que la descripción es necesariamente una cláusula independiente. Ambas decisiones dependen de la sintaxis y del discurso completo.
+
+El estudio de Robert D. Holmstedt sobre la sintaxis de Génesis 1:1–3 advierte que hay más de un análisis lingüísticamente plausible. Por ello, el expediente de 1:2 no cerrará la decisión que debe tomarse al estudiar conjuntamente los tres primeros versículos.
+
+### 9.8 Testigos antiguos y estado de las variantes
+
+La Septuaginta ofrece una interpretación griega antigua de la descripción hebrea y de רוּחַ אֱלֹהִים. Debe compararse como testimonio indirecto de una forma hebrea anterior, no como manuscrito hebreo.
+
+En esta fase no se afirma que exista una variante consonántica sustantiva en 1:2 entre los testigos consultados. Tampoco se afirma que no exista ninguna variante: para sostenerlo se necesita cotejar los aparatos críticos y las ediciones de los manuscritos pertinentes, incluidos los fragmentos de Qumrán y la tradición samaritana. Las bases de datos digitales sirven como orientación, no sustituyen esas ediciones.
+
+### 9.9 Resultado provisional
+
+- **Morfología:** identificada en las formas principales; revisar con gramáticas académicas antes del cierre.
+- **תֹהוּ וָבֹהוּ:** expresión de desolación/condición no ordenada o no habitada; la equivalencia española exacta permanece abierta.
+- **תְּהוֹם:** profundidad o abismo acuático; no se adopta una explicación mitológica o etimológica sin evidencia adicional.
+- **רוּחַ אֱלֹהִים:** se mantienen las lecturas «Espíritu de Dios», «viento de Dios» y la propuesta intensiva para evaluación.
+- **מְרַחֶפֶת:** «cernirse/sobrevolar» es la opción léxica de trabajo; «incubar» no se adopta como dato.
+- **Variantes textuales:** sin conclusión definitiva hasta consultar aparatos críticos y ediciones de testigos.
+- **Traducción española:** no aprobada.
+- **Confianza:** alta en la identificación morfológica general; moderada en los matices semánticos de la expresión coordinada; abierta en la interpretación de רוּחַ אֱלֹהִים y en la relación sintáctica con 1:1.
+
+### 9.10 Fuentes consultadas para este expediente
+
+- Brown, W. P. *A Handbook to Old Testament Exegesis*. Sección sobre תֹהוּ וָבֹהוּ. https://www.amas.hk/pdf/shijianshenxue/6/334%29A%20Handbook%20to%20Old%20Testament%20Exegesis%20%28William%20P.%20Brown%20%5BBrown%2C%20William%20P.%5D%29%20.pdf
+- Alexander, T. D., y Baker, D. W. (eds.). *Dictionary of the Old Testament: Pentateuch*. Entrada sobre cosmología y discusión de תֹהוּ וָבֹהוּ.
+- Nesterova, O. (2019). “Tohu wa-bohu. Translating and commenting on Genesis 1:2a in European tradition”. DOI: https://doi.org/10.15382/sturIII201958.61-88.
+- Routledge, R. (2010). “Did God Create Chaos? Unresolved Tension in Genesis 1:1–2”. *Tyndale Bulletin, 61*(1), 69–87. DOI: https://doi.org/10.53751/001c.29296.
+- Brown–Driver–Briggs. Entrada de רחף. https://www.blueletterbible.org/lexicon/h7363/kjv/wlc/
+- Holmstedt, R. D. (2022). “The Syntax of Genesis 1:1–3”. *Journal for Semitics*. DOI: https://doi.org/10.25159/2663-6573/11647.
+
+## 10. Estado editorial actualizado
+
+**Investigación documental preliminar de Génesis 1:1–2.** Se han documentado las principales cuestiones léxicas y sintácticas, pero todavía no existe una traducción española aprobada ni un aparato crítico completo. La siguiente etapa es estudiar Génesis 1:3 y después revisar la coherencia sintáctica del conjunto 1:1–3, sin alterar el texto fuente ni convertir interpretaciones teológicas en datos lingüísticos.
