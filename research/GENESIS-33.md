@@ -1,8 +1,8 @@
 # Investigación textual y lingüística — Génesis 33
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Versión:** borrador de trabajo 0.1  
-**Estado:** provisional; colación crítica completa y revisión externa independiente pendientes.
+**Versión:** primera edición publicada 1.0  
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance y método
 Traducción de trabajo desde el hebreo. No se emplean traducciones españolas como fuente, base, autoridad ni comparador. El WLC se usa como representación digital de un testigo medieval. Los recursos interlineales se emplean solo como ayuda de segmentación y morfología, no como autoridad textual.
