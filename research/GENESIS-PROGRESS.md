@@ -28,7 +28,10 @@
 | 18 | Borrador de trabajo 0.1 | [Génesis 18](../genesis-18.html) |
 | 19 | Borrador de trabajo 0.1 | [Génesis 19](../genesis-19.html) |
 | 20 | Borrador de trabajo 0.1 | [Génesis 20](../genesis-20.html) |
-| 21–50 | Pendiente de investigación y traducción | — |
+| 21 | Borrador de trabajo 0.1 | [Génesis 21](../genesis-21.html) |
+| 22 | Borrador de trabajo 0.1 | [Génesis 22](../genesis-22.html) |
+| 23 | Borrador de trabajo 0.1 | [Génesis 23](../genesis-23.html) |
+| 24–50 | Pendiente de investigación y traducción | — |
 
 ## Criterios para marcar un capítulo como borrador público
 
@@ -46,6 +49,6 @@ La base masorética representada por WLC es una referencia provisional de trabaj
 
 ## Resumen
 
-- Capítulos con página de trabajo publicada: 20 de 50.
-- Capítulos pendientes: 30.
+- Capítulos con página de trabajo publicada: 23 de 50.
+- Capítulos pendientes: 27.
 - La revisión crítica completa y la revisión externa independiente siguen pendientes para todos los capítulos.
