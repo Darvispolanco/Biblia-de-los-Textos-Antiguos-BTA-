@@ -340,3 +340,51 @@ for (const [chapter, expected] of Object.entries(batch46to50)) {
 }
 assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
 console.log("Validación correcta: Génesis 46–50, 146 versículos, 22 secciones, expedientes y navegación.");
+
+
+// Auditoría consolidada de los 50 capítulos de Génesis.
+const genesisVerseCounts = [
+  31,25,24,26,32,22,24,22,29,32,
+  32,20,18,24,21,16,27,33,38,18,
+  34,24,20,67,34,35,46,22,35,43,
+  55,32,20,31,29,43,36,30,23,23,
+  57,38,34,34,28,34,31,22,33,26
+];
+let genesisTotalVerses = 0;
+let genesisTotalSections = 0;
+for (let chapter = 1; chapter <= 50; chapter++) {
+  const page = readFileSync(`genesis-${chapter}.html`, "utf8");
+  const dossier = readFileSync(`research/GENESIS-${chapter}.md`, "utf8");
+  const expectedVerses = genesisVerseCounts[chapter - 1];
+  const verseNumbers = [...page.matchAll(/class="verse"><sup class="n">(\\d+)<\\/sup>/g)]
+    .map(match => Number(match[1]));
+  const headings = [...page.matchAll(/class="event-heading"[\\s\\S]*?<span>Versículos\\s+(\\d+)\\s*[–-]\\s*(\\d+)<\\/span>/g)]
+    .map(match => [Number(match[1]), Number(match[2])]);
+
+  assert.equal(verseNumbers.length, expectedVerses, `Génesis ${chapter}: cantidad de versículos incorrecta`);
+  assert.ok(verseNumbers.every((number, index) => number === index + 1), `Génesis ${chapter}: numeración incompleta o repetida`);
+  assert.ok(headings.length > 0, `Génesis ${chapter}: faltan títulos de acontecimientos con rangos`);
+  let expectedStart = 1;
+  for (const [start, end] of headings) {
+    assert.equal(start, expectedStart, `Génesis ${chapter}: hay un salto o solapamiento entre secciones`);
+    assert.ok(end >= start, `Génesis ${chapter}: rango narrativo invertido`);
+    expectedStart = end + 1;
+  }
+  assert.equal(expectedStart - 1, expectedVerses, `Génesis ${chapter}: los rangos narrativos no cubren todo el capítulo`);
+  assert.equal((page.match(/class="chapter-panel/g) || []).length, 3, `Génesis ${chapter}: deben existir exactamente tres apartados`);
+  for (const panel of ["panel-text", "panel-notes", "panel-research"]) {
+    assert.ok(page.includes(`id="${panel}"`), `Génesis ${chapter}: falta ${panel}`);
+  }
+  assert.ok(page.includes("Texto bíblico") && page.includes("Notas de traducción") && page.includes("Fuentes y estado"), `Génesis ${chapter}: pestañas incompletas`);
+  assert.ok(page.includes(`research/GENESIS-${chapter}.md`), `Génesis ${chapter}: falta enlace al expediente`);
+  assert.ok(dossier.trim().length >= 100, `Génesis ${chapter}: expediente vacío o demasiado breve`);
+  assert.ok(page.includes('class="chapter-navigation"'), `Génesis ${chapter}: falta navegación`);
+  if (chapter > 1) assert.ok(page.includes(`href="genesis-${chapter - 1}.html"`), `Génesis ${chapter}: falta capítulo anterior`);
+  if (chapter < 50) assert.ok(page.includes(`href="genesis-${chapter + 1}.html"`), `Génesis ${chapter}: falta capítulo siguiente`);
+  else assert.ok(page.includes('aria-disabled="true"'), "Génesis 50: el botón siguiente debe estar deshabilitado");
+  genesisTotalVerses += verseNumbers.length;
+  genesisTotalSections += headings.length;
+}
+assert.equal(genesisVerseCounts.length, 50, "La tabla de control debe cubrir los 50 capítulos");
+assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe exponer los 50 capítulos");
+console.log(`Auditoría integral correcta: 50 capítulos, ${genesisTotalVerses} versículos, ${genesisTotalSections} secciones narrativas, numeración continua, rangos completos, tres paneles, expedientes y navegación.`);
