@@ -34,7 +34,7 @@ console.log("Validación correcta: 66 libros, 66 cantidades de capítulos y cont
 const genesis = readFileSync("genesis-1.html", "utf8");
 assert.match(genesis, /GÉNESIS · CAPÍTULO 1/, "No se encuentra la página de Génesis 1");
 assert.equal((genesis.match(/class="verse"/g) || []).length, 31, "Génesis 1 debe contener 31 versículos");
-assert.match(app, /window\.location\.href="genesis-1\.html"/, "El capítulo 1 de Génesis no está conectado al lector");
+assert.ok(app.includes("publishedGenesis.has(number)") && app.includes('window.location.href="genesis-"+number+".html"'), "Los capítulos publicados de Génesis deben estar conectados dinámicamente al lector");
 console.log("Validación correcta: Génesis 1 publicado con 31 versículos y acceso desde la biblioteca.");
 
 assert.ok(app.includes("grid.hidden=true"), "El lector debe reemplazar la biblioteca sin desplazar la página");
@@ -47,7 +47,7 @@ console.log("Validación correcta: lector en el mismo lugar y apartados independ
 const genesis2 = readFileSync("genesis-2.html", "utf8");
 assert.match(genesis2, /GÉNESIS · CAPÍTULO 2/, "No se encuentra la página de Génesis 2");
 assert.equal((genesis2.match(/class="verse"/g) || []).length, 25, "Génesis 2 debe contener 25 versículos");
-assert.match(app, /window\.location\.href="genesis-2\.html"/, "El capítulo 2 de Génesis no está conectado al lector");
+assert.ok(app.includes("publishedGenesis.has(number)") && app.includes('window.location.href="genesis-"+number+".html"'), "Los capítulos publicados de Génesis deben estar conectados dinámicamente al lector");
 assert.ok(genesis2.includes('data-panel="panel-text"') && genesis2.includes('data-panel="panel-notes"') && genesis2.includes('data-panel="panel-research"'), "Génesis 2 debe separar texto, notas y fuentes");
 assert.equal((genesis2.match(/class="chapter-panel/g) || []).length, 3, "Génesis 2 debe tener tres paneles independientes");
 console.log("Validación correcta: Génesis 2 publicado con 25 versículos, tres apartados y acceso desde la biblioteca.");
@@ -56,7 +56,7 @@ console.log("Validación correcta: Génesis 2 publicado con 25 versículos, tres
 const genesis3 = readFileSync("genesis-3.html", "utf8");
 assert.match(genesis3, /GÉNESIS · CAPÍTULO 3/, "No se encuentra la página de Génesis 3");
 assert.equal((genesis3.match(/class="verse"/g) || []).length, 24, "Génesis 3 debe contener 24 versículos");
-assert.match(app, /window\.location\.href="genesis-3\.html"/, "El capítulo 3 de Génesis no está conectado al lector");
+assert.ok(app.includes("publishedGenesis.has(number)") && app.includes('window.location.href="genesis-"+number+".html"'), "Los capítulos publicados de Génesis deben estar conectados dinámicamente al lector");
 assert.ok(genesis3.includes('data-panel="panel-text"') && genesis3.includes('data-panel="panel-notes"') && genesis3.includes('data-panel="panel-research"'), "Génesis 3 debe separar texto, notas y fuentes");
 assert.equal((genesis3.match(/class="chapter-panel/g) || []).length, 3, "Génesis 3 debe tener tres paneles independientes");
 assert.ok(genesis3.includes("La descendencia de ella te herirá"), "Génesis 3:15 debe aclarar el referente colectivo de descendencia");
