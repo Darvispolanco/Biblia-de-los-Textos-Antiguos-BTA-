@@ -24,7 +24,8 @@
 | 14 | Borrador público 0.1 | [Génesis 14](../genesis-14.html) |
 | 15 | Borrador público 0.1 | [Génesis 15](../genesis-15.html) |
 | 16 | Borrador público 0.1 | [Génesis 16](../genesis-16.html) |
-| 17–50 | Pendiente de investigación y traducción | — |
+| 17 | Borrador público 0.1 | [Génesis 17](../genesis-17.html) |
+| 18–50 | Pendiente de investigación y traducción | — |
 
 ## Criterios para marcar un capítulo como borrador público
 
@@ -42,6 +43,6 @@ La base masorética representada por WLC es una referencia provisional de trabaj
 
 ## Resumen
 
-- Capítulos con borrador público: 16 de 50.
-- Capítulos pendientes: 34.
+- Capítulos con borrador público: 17 de 50.
+- Capítulos pendientes: 33.
 - La revisión crítica completa y la revisión externa independiente siguen pendientes para todos los capítulos.
