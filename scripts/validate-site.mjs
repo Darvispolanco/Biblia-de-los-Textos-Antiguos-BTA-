@@ -30,3 +30,9 @@ for (const id of ["bookGrid", "emptyState", "bookReader", "readerTitle", "reader
 assert.ok(app.includes('showBook(btn.dataset.book)'), "La selección de libros no abre el lector");
 assert.ok(app.includes('data-chapter'), "No se generan botones de capítulos");
 console.log("Validación correcta: 66 libros, 66 cantidades de capítulos y controles del lector presentes.");
+
+const genesis = readFileSync("genesis-1.html", "utf8");
+assert.match(genesis, /GÉNESIS · CAPÍTULO 1/, "No se encuentra la página de Génesis 1");
+assert.equal((genesis.match(/class="verse"/g) || []).length, 31, "Génesis 1 debe contener 31 versículos");
+assert.match(app, /window\.location\.href="genesis-1\.html"/, "El capítulo 1 de Génesis no está conectado al lector");
+console.log("Validación correcta: Génesis 1 publicado con 31 versículos y acceso desde la biblioteca.");
