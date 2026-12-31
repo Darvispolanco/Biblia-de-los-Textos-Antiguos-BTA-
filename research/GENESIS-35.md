@@ -1,8 +1,8 @@
 # Investigación textual y lingüística — Génesis 35
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Versión:** borrador de trabajo 0.1  
-**Estado:** provisional; colación crítica completa y revisión externa independiente pendientes.
+**Versión:** primera edición publicada 1.0  
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance y método
 Traducción de trabajo desde el hebreo. No se emplean traducciones españolas como fuente, base, autoridad ni comparador. El WLC se consulta como testigo digital medieval, no como autógrafo ni como único testigo. Las etimologías inciertas se conservan abiertas y no se convierten en afirmaciones definitivas.
