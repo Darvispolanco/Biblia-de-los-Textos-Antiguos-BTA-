@@ -43,3 +43,11 @@ assert.ok(genesis.includes('data-panel="panel-text"') && genesis.includes('data-
 assert.equal((genesis.match(/class="chapter-panel/g) || []).length, 3, "Génesis 1 debe tener tres paneles independientes");
 console.log("Validación correcta: lector en el mismo lugar y apartados independientes para texto, notas y fuentes.");
 
+
+const genesis2 = readFileSync("genesis-2.html", "utf8");
+assert.match(genesis2, /GÉNESIS · CAPÍTULO 2/, "No se encuentra la página de Génesis 2");
+assert.equal((genesis2.match(/class="verse"/g) || []).length, 25, "Génesis 2 debe contener 25 versículos");
+assert.match(app, /window\\.location\\.href="genesis-2\\.html"/, "El capítulo 2 de Génesis no está conectado al lector");
+assert.ok(genesis2.includes('data-panel="panel-text"') && genesis2.includes('data-panel="panel-notes"') && genesis2.includes('data-panel="panel-research"'), "Génesis 2 debe separar texto, notas y fuentes");
+assert.equal((genesis2.match(/class="chapter-panel/g) || []).length, 3, "Génesis 2 debe tener tres paneles independientes");
+console.log("Validación correcta: Génesis 2 publicado con 25 versículos, tres apartados y acceso desde la biblioteca.");
