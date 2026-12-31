@@ -16,7 +16,7 @@ function showBook(book){
  reader.hidden=false;readerTitle.textContent=book;
  readerStatus.textContent="Texto en investigación. No hay capítulos traducidos publicados todavía.";
  chapterGrid.innerHTML=Array.from({length:chapters[book]},(_,i)=>'<button type="button" class="chapter" data-chapter="'+(i+1)+'" aria-label="Capítulo '+(i+1)+'">'+(i+1)+'</button>').join("");
- chapterGrid.querySelectorAll("[data-chapter]").forEach(btn=>btn.addEventListener("click",()=>{readerStatus.textContent=book+" "+btn.dataset.chapter+": pendiente de investigación textual y revisión lingüística. No se mostrará un texto provisional como traducción final.";chapterGrid.querySelectorAll(".chapter").forEach(c=>c.classList.toggle("selected",c===btn));}));
+ chapterGrid.querySelectorAll("[data-chapter]").forEach(btn=>btn.addEventListener("click",()=>{if(book==="Génesis" && btn.dataset.chapter==="1"){window.location.href="genesis-1.html";return;} readerStatus.textContent=book+" "+btn.dataset.chapter+": pendiente de investigación textual y revisión lingüística.";chapterGrid.querySelectorAll(".chapter").forEach(c=>c.classList.toggle("selected",c===btn));}));
  reader.scrollIntoView({behavior:"smooth",block:"start"});
 }
 document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{testament=btn.dataset.testament;document.querySelectorAll(".tab").forEach(t=>{const active=t===btn;t.classList.toggle("active",active);t.setAttribute("aria-selected",String(active));});reader.hidden=true;render();}));
