@@ -1,8 +1,8 @@
 # Investigación textual y lingüística — Génesis 25
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Versión:** borrador de trabajo 0.1  
-**Estado:** borrador; colación crítica completa pendiente.
+**Versión:** primera edición publicada 1.0  
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance
 Traducción provisional desde el hebreo. No se emplean traducciones españolas como fuente, base, autoridad o comparador. La forma masorética digital es punto de partida, no único testigo.
