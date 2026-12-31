@@ -1,8 +1,8 @@
 # Investigación textual y lingüística — Génesis 24
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Versión:** borrador de trabajo 0.1  
-**Estado:** borrador; colación crítica completa pendiente.
+**Versión:** primera edición publicada 1.0  
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance y base
 Traducción provisional desde el hebreo. La representación digital del Texto Masorético en WLC sirve como punto de partida, no como único testigo ni como autoridad incuestionable. No se emplean traducciones españolas como fuente, base, autoridad o comparador. No se afirma acceso a autógrafos.
