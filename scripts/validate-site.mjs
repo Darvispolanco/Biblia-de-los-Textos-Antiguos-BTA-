@@ -101,3 +101,15 @@ assert.ok(genesis7.includes('data-panel="panel-text"') && genesis7.includes('dat
 assert.equal((genesis7.match(/class="chapter-panel/g) || []).length, 3, "Génesis 7 debe tener tres paneles independientes");
 assert.ok(genesis7.includes("ciento cincuenta días"), "Génesis 7 debe conservar la duración de 150 días");
 console.log("Validación correcta: Génesis 7 publicado con 24 versículos, tres apartados y acceso desde la biblioteca.");
+
+
+const eventSections = {
+  1: 6, 2: 4, 3: 4, 4: 5, 5: 4, 6: 4, 7: 4
+};
+for (const [chapter, expected] of Object.entries(eventSections)) {
+  const html = readFileSync(`genesis-${chapter}.html`, "utf8");
+  const headings = html.match(/class="event-heading"/g) || [];
+  assert.equal(headings.length, expected, `Génesis ${chapter} debe separar sus acontecimientos con ${expected} títulos`);
+  assert.ok(html.includes("Versículos "), `Génesis ${chapter} debe mostrar los rangos de versículos de cada acontecimiento`);
+}
+console.log("Validación correcta: los capítulos 1–7 incluyen títulos de acontecimientos y rangos de versículos.");
