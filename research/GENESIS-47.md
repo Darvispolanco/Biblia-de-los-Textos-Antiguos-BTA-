@@ -1,8 +1,8 @@
 # Investigación textual y lingüística — Génesis 47
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Versión:** borrador de trabajo 0.1  
-**Estado:** provisional; colación crítica completa y revisión externa independiente pendientes.
+**Versión:** primera edición publicada 1.0  
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance y método
 
@@ -29,4 +29,4 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites del expediente
 
-Este documento registra decisiones provisionales y problemas abiertos; no equivale a una colación completa de manuscritos ni a una edición crítica. Las identificaciones históricas, geográficas y las variantes deben seguir verificándose contra testigos antiguos pertinentes. La traducción se mantiene como borrador de trabajo 0.1.
+Este documento registra decisiones provisionales y problemas abiertos; no equivale a una colación completa de manuscritos ni a una edición crítica. Las identificaciones históricas, geográficas y las variantes deben seguir verificándose contra testigos antiguos pertinentes. La traducción se publica en primera edición 1.0.
