@@ -15,11 +15,11 @@ function render(){
 function showBook(book){
  grid.hidden=true;document.querySelector(".tabs").hidden=true;search.hidden=true;document.querySelector(".section-heading").classList.add("reader-mode");reader.hidden=false;readerTitle.textContent=book;
  const publishedGenesis=new Set(Array.from({length:50},(_,i)=>i+1));
- readerStatus.textContent=book==="Éxodo"?"Selecciona un capítulo publicado (1–15). Los demás están pendientes.":book==="Génesis"?"Selecciona un capítulo. Los capítulos publicados se abrirán como páginas de lectura; los demás permanecen en investigación.":"Texto en investigación. No hay capítulos traducidos publicados todavía.";
+ readerStatus.textContent=book==="Éxodo"?"Selecciona un capítulo publicado (1–18). Los demás están pendientes.":book==="Génesis"?"Selecciona un capítulo. Los capítulos publicados se abrirán como páginas de lectura; los demás permanecen en investigación.":"Texto en investigación. No hay capítulos traducidos publicados todavía.";
  chapterGrid.innerHTML=Array.from({length:chapters[book]},(_,i)=>'<button type="button" class="chapter" data-chapter="'+(i+1)+'" aria-label="Capítulo '+(i+1)+'">'+(i+1)+'</button>').join("");
  chapterGrid.querySelectorAll("[data-chapter]").forEach(btn=>btn.addEventListener("click",()=>{
    const number=Number(btn.dataset.chapter);
-   if(book==="Éxodo"&&number<=15){window.location.href="exodo-"+number+".html";return;}
+   if(book==="Éxodo"&&number<=18){window.location.href="exodo-"+number+".html";return;}
    if(book==="Génesis"&&publishedGenesis.has(number)){window.location.href="genesis-"+number+".html";return;}
    readerStatus.textContent=book+" "+number+": pendiente de investigación textual y revisión lingüística.";
    chapterGrid.querySelectorAll(".chapter").forEach(c=>c.classList.toggle("selected",c===btn));
