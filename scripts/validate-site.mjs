@@ -81,3 +81,13 @@ assert.ok(genesis5.includes('data-panel="panel-text"') && genesis5.includes('dat
 assert.equal((genesis5.match(/class="chapter-panel/g) || []).length, 3, "Génesis 5 debe tener tres paneles independientes");
 assert.ok(genesis5.includes("El total de los días de Enoc fue de trescientos sesenta y cinco años"), "Génesis 5 debe conservar el total de Enoc");
 console.log("Validación correcta: Génesis 5 publicado con 32 versículos, tres apartados y acceso desde la biblioteca.");
+
+
+const genesis6 = readFileSync("genesis-6.html", "utf8");
+assert.ok(genesis6.includes("GÉNESIS · CAPÍTULO 6"), "No se encuentra la página de Génesis 6");
+assert.equal((genesis6.match(/class="verse"/g) || []).length, 22, "Génesis 6 debe contener 22 versículos");
+assert.ok(app.includes('window.location.href="genesis-6.html"'), "El capítulo 6 de Génesis no está conectado al lector");
+assert.ok(genesis6.includes('data-panel="panel-text"') && genesis6.includes('data-panel="panel-notes"') && genesis6.includes('data-panel="panel-research"'), "Génesis 6 debe separar texto, notas y fuentes");
+assert.equal((genesis6.match(/class="chapter-panel/g) || []).length, 3, "Génesis 6 debe tener tres paneles independientes");
+assert.ok(genesis6.includes("hijos de Dios") && genesis6.includes("nefilim"), "Génesis 6 debe conservar las expresiones de debate");
+console.log("Validación correcta: Génesis 6 publicado con 22 versículos, tres apartados y acceso desde la biblioteca.");
