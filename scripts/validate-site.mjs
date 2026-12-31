@@ -202,7 +202,7 @@ console.log("Validación correcta: Génesis 21–23, 78 versículos, apartados, 
 const batch24to26 = { 24: { verses: 67, sections: 5 }, 25: { verses: 34, sections: 4 }, 26: { verses: 35, sections: 5 } };
 for (const [chapter, expected] of Object.entries(batch24to26)) {
   const page = readFileSync("genesis-" + chapter + ".html", "utf8");
-  const verses = [...page.matchAll(/class="verse"><sup class="n">(\\d+)<\\/sup>/g)].map(match => Number(match[1]));
+  const verses = [...page.matchAll(/class="verse"><sup class="n">(\d+)<\/sup>/g)].map(match => Number(match[1]));
   assert.equal(verses.length, expected.verses, "Génesis " + chapter + ": número de versículos incorrecto");
   assert.ok(verses.every((verse, index) => verse === index + 1), "Génesis " + chapter + ": numeración discontinua");
   assert.equal((page.match(/class="event-heading"/g) || []).length, expected.sections, "Génesis " + chapter + ": secciones incorrectas");
