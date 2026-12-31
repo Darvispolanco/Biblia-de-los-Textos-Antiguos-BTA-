@@ -166,3 +166,17 @@ for (let chapter = 1; chapter <= 17; chapter++) {
   if (chapter < 17) assert.ok(page.includes(`href="genesis-${chapter+1}.html"`), `Génesis ${chapter}: falta enlace al capítulo siguiente`);
   else assert.ok(page.includes("aria-disabled=\"true\""), "El último capítulo publicado debe deshabilitar el botón siguiente");
 }
+
+
+const batch18to20 = { 18: { verses: 33, sections: 4 }, 19: { verses: 38, sections: 5 }, 20: { verses: 18, sections: 3 } };
+for (const [chapter, expected] of Object.entries(batch18to20)) {
+  const page = readFileSync(`genesis-${chapter}.html`, "utf8");
+  assert.equal((page.match(/class="verse"/g) || []).length, expected.verses, `Génesis ${chapter}: número de versículos incorrecto`);
+  assert.equal((page.match(/class="event-heading"/g) || []).length, expected.sections, `Génesis ${chapter}: secciones incorrectas`);
+  assert.equal((page.match(/class="chapter-panel/g) || []).length, 3, `Génesis ${chapter}: deben existir tres apartados`);
+  assert.ok(page.includes(`research/GENESIS-${chapter}.md`), `Génesis ${chapter}: falta expediente`);
+  assert.ok(page.includes(`href="genesis-${Number(chapter)-1}.html"`), `Génesis ${chapter}: falta capítulo anterior`);
+  if (Number(chapter) < 20) assert.ok(page.includes(`href="genesis-${Number(chapter)+1}.html"`), `Génesis ${chapter}: falta capítulo siguiente`);
+}
+assert.ok(app.includes("publishedGenesis") && app.includes("Array.from({length:20"), "La biblioteca debe conectar Génesis 1–20");
+console.log("Validación correcta: Génesis 18–20 completos en estructura, con 89 versículos, notas, expedientes y navegación.");
