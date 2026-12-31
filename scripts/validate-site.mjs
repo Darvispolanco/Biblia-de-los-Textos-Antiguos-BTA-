@@ -51,3 +51,13 @@ assert.match(app, /window\.location\.href="genesis-2\.html"/, "El capítulo 2 de
 assert.ok(genesis2.includes('data-panel="panel-text"') && genesis2.includes('data-panel="panel-notes"') && genesis2.includes('data-panel="panel-research"'), "Génesis 2 debe separar texto, notas y fuentes");
 assert.equal((genesis2.match(/class="chapter-panel/g) || []).length, 3, "Génesis 2 debe tener tres paneles independientes");
 console.log("Validación correcta: Génesis 2 publicado con 25 versículos, tres apartados y acceso desde la biblioteca.");
+
+
+const genesis3 = readFileSync("genesis-3.html", "utf8");
+assert.match(genesis3, /GÉNESIS · CAPÍTULO 3/, "No se encuentra la página de Génesis 3");
+assert.equal((genesis3.match(/class="verse"/g) || []).length, 24, "Génesis 3 debe contener 24 versículos");
+assert.match(app, /window\\.location\\.href="genesis-3\\.html"/, "El capítulo 3 de Génesis no está conectado al lector");
+assert.ok(genesis3.includes('data-panel="panel-text"') && genesis3.includes('data-panel="panel-notes"') && genesis3.includes('data-panel="panel-research"'), "Génesis 3 debe separar texto, notas y fuentes");
+assert.equal((genesis3.match(/class="chapter-panel/g) || []).length, 3, "Génesis 3 debe tener tres paneles independientes");
+assert.ok(genesis3.includes("La descendencia de ella te herirá"), "Génesis 3:15 debe aclarar el referente colectivo de descendencia");
+console.log("Validación correcta: Génesis 3 publicado con 24 versículos, tres apartados y acceso desde la biblioteca.");
