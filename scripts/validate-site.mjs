@@ -157,3 +157,10 @@ for (const [chapter, expected] of Object.entries(finalBatch)) {
   assert.ok(page.includes("panel-notes") && page.includes("panel-research"), `Génesis ${chapter}: faltan pestañas`);
   assert.ok(page.includes(`research/GENESIS-${chapter}.md`), `Génesis ${chapter}: falta expediente`);
 }
+
+for (let chapter = 1; chapter <= 16; chapter++) {
+  const page = readFileSync(`genesis-${chapter}.html`, "utf8");
+  assert.ok(page.includes('class="chapter-navigation"'), `Génesis ${chapter}: falta navegación de capítulos`);
+  if (chapter > 1) assert.ok(page.includes(`href="genesis-${chapter-1}.html"`), `Génesis ${chapter}: falta enlace al capítulo anterior`);
+  if (chapter < 16) assert.ok(page.includes(`href="genesis-${chapter+1}.html"`), `Génesis ${chapter}: falta enlace al capítulo siguiente`);
+}
