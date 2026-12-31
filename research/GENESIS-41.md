@@ -1,8 +1,8 @@
 # Investigación textual y lingüística — Génesis 41
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Versión:** borrador de trabajo 0.1  
-**Estado:** provisional; colación crítica completa y revisión externa independiente pendientes.
+**Versión:** primera edición publicada 1.0  
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance y método
 
@@ -35,4 +35,4 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites
 
-Este documento registra decisiones de traducción y problemas abiertos; no equivale a una colación completa de manuscritos. Los nombres propios, medidas, cargos administrativos y términos de flora o productos comerciales pueden requerir revisión especializada. La traducción se mantiene como borrador de trabajo 0.1.
+Este documento registra decisiones de traducción y problemas abiertos; no equivale a una colación completa de manuscritos. Los nombres propios, medidas, cargos administrativos y términos de flora o productos comerciales pueden requerir revisión especializada. La traducción se publica en primera edición 1.0.
