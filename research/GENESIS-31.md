@@ -1,8 +1,8 @@
 # Investigación textual y lingüística — Génesis 31
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Versión:** borrador de trabajo 0.1  
-**Estado:** provisional; colación crítica completa y revisión externa independiente pendientes.
+**Versión:** primera edición publicada 1.0  
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance y método
 Traducción de trabajo desde el hebreo. No se emplean traducciones españolas como fuente, base, autoridad ni comparador. El WLC es una representación digital del Códice de Leningrado, un testigo medieval, y se usa como punto de consulta, no como autógrafo ni como único testigo. No se atribuyen lecturas concretas a la Septuaginta, al Pentateuco Samaritano o a Qumrán sin cotejo verificable.
