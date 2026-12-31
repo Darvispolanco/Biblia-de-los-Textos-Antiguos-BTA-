@@ -1,8 +1,8 @@
 # Investigación textual y lingüística — Génesis 38
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Versión:** borrador de trabajo 0.1  
-**Estado:** provisional; colación crítica completa y revisión externa independiente pendientes.
+**Versión:** primera edición publicada 1.0  
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance y método
 Traducción de trabajo desde el hebreo. No se emplean traducciones españolas como fuente, base, autoridad ni comparador. El WLC se trata como representación digital del Códice de Leningrado, no como autógrafo ni como único testigo. Cuando se mencionan otras tradiciones, se distingue la disponibilidad de un testimonio de la cobertura efectiva de cada versículo. No se armonizan diferencias de nombres, listas o relatos sin evidencia.
