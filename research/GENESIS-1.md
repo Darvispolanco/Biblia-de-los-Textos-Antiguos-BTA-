@@ -1162,3 +1162,8 @@ La revisión no declara cerrado el capítulo. El siguiente paso es convertir est
 El capítulo se incorpora a la web como página independiente `genesis-1.html`, accesible desde el botón «Génesis → capítulo 1» del lector de libros. La página contiene 31 versículos, notas lingüísticas y textuales, fuentes de consulta y un aviso visible de estado editorial.
 
 **Estado:** borrador público para lectura y revisión; no es traducción definitiva ni edición crítica cerrada. La publicación no elimina los asuntos pendientes de las secciones 28–30. La revisión independiente, la colación completa de testigos y la aprobación editorial siguen pendientes.
+
+
+## 32. Corrección lingüística posterior a la publicación
+
+En Génesis 1:29 se ajustó «les doy» a **«les he dado»** para conservar el aspecto perfecto de נָתַתִּי (Qal perfecto, primera persona singular). La corrección se incorporó al texto público y se añadió una nota para hacer visible el fundamento morfológico. Esta decisión no afecta la base textual, pero mejora la correspondencia formal con el hebreo.
