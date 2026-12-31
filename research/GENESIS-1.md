@@ -475,3 +475,560 @@ Pendiente:
 ## 14. Estado editorial actualizado
 
 **Investigación documental preliminar de Génesis 1:1–4.** Los cuatro primeros versículos cuentan con expedientes iniciales. Todavía no existe traducción española aprobada ni aparato crítico completo. La siguiente etapa será estudiar Génesis 1:5: וַיִּקְרָא, יוֹם, לָיְלָה, עֶרֶב, בֹּקֶר y יוֹם אֶחָד, incluyendo el valor de «un día» frente a «primer día» y la evidencia de las versiones antiguas.
+
+
+## 15. Génesis 1:5 — Nombramiento y fórmula del día
+
+### 15.1 Texto hebreo de trabajo
+
+- Consonántico: `ויקרא אלהים לאור יום ולחשך קרא לילה ויהי ערב ויהי בקר יום אחד`
+- Texto masorético vocalizado (WLC): `וַיִּקְרָא אֱלֹהִים לָאוֹר יוֹם וְלַחֹשֶׁךְ קָרָא לָיְלָה וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם אֶחָד`
+
+### 15.2 Morfología y sintaxis
+
+| Forma | Análisis | Observación |
+|---|---|---|
+| וַיִּקְרָא | Qal wayyiqtol, 3ms, קרא | Acción narrativa: llamar, convocar o dar nombre. |
+| אֱלֹהִים | Sustantivo de forma plural | Concuerda aquí con verbos singulares; sujeto singular en el contexto. |
+| לָאוֹר | לְ + artículo + אוֹר | «A la luz»; construcción de nombramiento. |
+| יוֹם | Sustantivo masculino singular | Puede designar período diurno o día como unidad temporal. |
+| וְלַחֹשֶׁךְ | וְ + לְ + artículo + חֹשֶׁךְ | «Y a la oscuridad». |
+| קָרָא | Qal perfecto, 3ms, קרא | Repetición del verbo de nombrar. |
+| לַיְלָה | Sustantivo | «Noche». |
+| וַיְהִי | Qal wayyiqtol, 3ms, היה | Fórmula narrativa «y llegó a ser/hubo». |
+| עֶרֶב | Sustantivo | «Tarde» o «anochecer», según contexto. |
+| בֹּקֶר | Sustantivo | «Mañana» o «amanecer». |
+| יוֹם אֶחָד | Sustantivo + numeral cardinal | Literalmente «un día»; se discute si funciona ordinalmente como «día primero». |
+
+La preposición לְ en «llamó a la luz día» forma parte de una construcción de denominación. El español puede expresarla naturalmente como «llamó Día a la luz», pero el orden y la función deben explicarse desde el hebreo, no desde una traducción heredada.
+
+### 15.3 יוֹם אֶחָד: «un día» o «primer día»
+
+אֶחָד es el numeral cardinal «uno». En Génesis 1:5 aparece יוֹם אֶחָד; en los cierres posteriores aparecen formas ordinales como יוֹם שֵׁנִי («día segundo»). La Septuaginta traduce ἡμέρα μία, expresión que conserva el numeral «uno» y no emplea el ordinal πρώτη.
+
+No debe cerrarse el asunto con una equivalencia automática. En hebreo, אחד puede funcionar como ordinal en determinados usos y fórmulas; por eso «primer día» es una interpretación gramatical posible defendida en la bibliografía. También existe el análisis de «un día», que conserva el valor cardinal y puede entender la frase como la primera unidad completa de tarde y mañana. La decisión requiere comparar usos hebreos de numerales en secuencias temporales y no solo contar qué dicen las traducciones modernas.
+
+**Criterio provisional BTA:** conservar en el expediente la lectura literal «un día» como dato formal, y registrar «primer día» como alternativa interpretativa. No fijar todavía la redacción española definitiva.
+
+### 15.4 Tarde y mañana
+
+עֶרֶב y בֹּקֶר son los términos ordinarios para tarde/anochecer y mañana/amanecer. La fórmula «hubo tarde y hubo mañana» marca el cierre de la unidad narrativa. No basta por sí sola para resolver todas las cuestiones modernas sobre medición del tiempo, calendario o duración física; esas inferencias pertenecen a una discusión contextual más amplia.
+
+El versículo también distingue dos usos de יוֹם: en la primera cláusula nombra la luz diurna frente a la noche; en la fórmula final designa la unidad que incluye la secuencia de tarde y mañana. La polisemia se debe conservar.
+
+### 15.5 Versiones antiguas y estado textual
+
+- **Septuaginta:** ἐκάλεσεν ... ἡμέραν ... νύκτα ... ἡμέρα μία. La expresión final apoya que el traductor griego entendió el numeral como «uno», aunque no determina por sí sola toda la sintaxis hebrea.
+- **Targum:** las paráfrasis targúmicas pueden ampliar el sentido funcional de día y noche; no deben retrovertirse como si fueran el texto hebreo.
+- **Samaritano:** debe cotejarse con una edición crítica completa para distinguir diferencias ortográficas de variantes sustantivas.
+- **Peshitta y Vulgata:** útiles como testigos de recepción y traducción; no sustituyen los testigos hebreos.
+
+No se declara aquí ausencia absoluta de variantes: falta completar la colación de aparatos críticos para este versículo.
+
+### 15.6 Fuentes y evaluación
+
+- Steinmann, A. E. (2002). «אחד As an Ordinal Number and the Meaning of Genesis 1:5». *Journal of the Evangelical Theological Society*, 45(4), 577–584. Estudia el valor cardinal/ordinal y los usos temporales: https://etsjets.org/wp-content/uploads/2010/06/files_JETS-PDFs_45_45-4_45-4-PP577-584_JETS.pdf
+- AISBT Reader, comentario y nota lingüística de Génesis 1:1–31; útil como punto de contraste, no como edición textual: https://aisbt.org/commentary/comm.Gen.1.1-Gen.1.31.exegete
+- Ad Fontes Library, comparación de versiones de Génesis 1: https://adfonteslibrary.org/genesis-1
+
+**Confianza:** alta para la morfología básica; media para la interpretación exacta de יוֹם אֶחָד; pendiente para el aparato completo de variantes.
+
+## 16. Génesis 1:6–8 — רָקִיעַ, separación de las aguas y denominación de los cielos
+
+### 16.1 Texto hebreo de trabajo
+
+- 1:6 consonántico: `ויאמר אלהים יהי רקיע בתוך המים ויהי מבדיל בין מים למים`
+- 1:7 consonántico: `ויעש אלהים את הרקיע ויבדל בין המים אשר מתחת לרקיע ובין המים אשר מעל לרקיע ויהי כן`
+- 1:8 consonántico: `ויקרא אלהים לרקיע שמים ויהי ערב ויהי בקר יום שני`
+
+WLC:
+- 1:6 `וַיֹּאמֶר אֱלֹהִים יְהִי רָקִיעַ בְּתוֹךְ הַמָּיִם וִיהִי מַבְדִּיל בֵּין מַיִם לָמָיִם`
+- 1:7 `וַיַּעַשׂ אֱלֹהִים אֶת־הָרָקִיעַ וַיַּבְדֵּל בֵּין הַמַּיִם אֲשֶׁר מִתַּחַת לָרָקִיעַ וּבֵין הַמַּיִם אֲשֶׁר מֵעַל לָרָקִיעַ וַיְהִי־כֵן`
+- 1:8 `וַיִּקְרָא אֱלֹהִים לָרָקִיעַ שָׁמָיִם וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם שֵׁנִי`
+
+### 16.2 Formas clave
+
+| Forma | Análisis | Consecuencia |
+|---|---|---|
+| יְהִי | היה, forma volitiva/yiqtol 3ms | «Sea/haya». |
+| רָקִיעַ | Sustantivo masculino | Término para la extensión/vaultura del cielo; no tiene equivalente español perfecto. |
+| בְּתוֹךְ | Preposición «en medio de/dentro de» | Sitúa el רָקִיעַ entre las aguas. |
+| מַבְדִּיל | Hiphil participio masculino singular de בדל | «Separando», «que separa». |
+| וַיַּעַשׂ | Qal wayyiqtol de עשה | «Hizo/dispuso». |
+| וַיַּבְדֵּל | Hiphil wayyiqtol de בדל | Causar separación o establecer distinción. |
+| מִתַּחַת / מֵעַל | «Debajo» / «encima» | Relaciones espaciales expresas en el relato. |
+| שָׁמָיִם | Sustantivo plural morfológico | «Cielos/cielo»; el contexto determina su traducción idiomática. |
+| יוֹם שֵׁנִי | «Día segundo» | Aquí sí aparece el ordinal שֵׁנִי. |
+
+### 16.3 El término רָקִיעַ
+
+רָקִיעַ está relacionado tradicionalmente con רָקַע, verbo que puede describir extender, desplegar o batir una superficie. La historia de traducción produjo el griego στερέωμα y el latín *firmamentum*, expresiones que pueden sugerir firmeza o solidez. Sin embargo, no es metodológicamente correcto decidir el significado del hebreo solo a partir de esas traducciones posteriores.
+
+La propuesta «expansión» comunica la idea de extensión, pero también puede introducir una lectura moderna que no agota el cuadro cosmológico del pasaje. La propuesta «bóveda» expresa mejor una estructura celeste delimitadora, aunque puede sonar más material de lo que la palabra aislada demuestra. El contexto describe una separación espacial entre aguas y denomina el resultado «cielos»; ese contexto debe gobernar la traducción.
+
+**Criterio provisional:** mantener רָקִיעַ como término técnico no resuelto, con «extensión celeste» y «bóveda» como opciones comentadas. No insertar «atmósfera» o «espacio exterior» como si fueran equivalentes léxicos directos.
+
+### 16.4 La repetición de «entre»
+
+En 1:6 aparece בֵּין מַיִם לָמָיִם, y en 1:7 la estructura se amplía con בֵּין ... וּבֵין. El texto representa la función del firmamento como separación de dos conjuntos de aguas: las de abajo y las de arriba. No debe eliminarse esa estructura conceptual al traducir.
+
+### 16.5 «Hizo» y «separó»
+
+En 1:6 la orden define la función del רָקִיעַ: separar. En 1:7 el narrador dice que Dios hizo el רָקִיעַ y separó las aguas. עָשָׂה no debe confundirse automáticamente con בָּרָא; el capítulo usa varios verbos de acción y no todos son sinónimos.
+
+### 16.6 Versiones y testigos
+
+La Septuaginta usa στερέωμα; la Vulgata, *firmamentum*. Estas formas son importantes para la historia de interpretación, pero su connotación de firmeza no puede imponerse sin examen al lexema hebreo. El Targum amplía a veces la descripción con explicaciones cosmológicas. La edición samaritana y los aparatos críticos deben cotejarse para identificar lecturas y ortografías específicas; no se registra una afirmación de unanimidad.
+
+### 16.7 Fuentes
+
+- Seleznev, M. G. (2021). Estudio sobre רָקִיעַ y su representación en la Septuaginta, *Journal of Septuagint and Cognate Studies*, 54, 95–109: https://publications.hse.ru/pubs/share/direct/810293296.pdf
+- Seely, P. H. (1991). «The Firmament and the Water Above, Part I: The Meaning of רָקִיעַ in Gen 1:6–8». *Westminster Theological Journal*, 53, 227–240: https://www.galaxie.com/article/wtj53-2-04
+- «Biblical Cosmology: The Implications for Bible Translation», discusión de la semántica y traducción de רָקִיעַ: https://siljot.org/jot/siljot2013_2_01/
+- Cambridge University Press, Bowker, «Genesis I», exposición del Targum y su expansión interpretativa: https://www.cambridge.org/core/books/abs/targums-and-rabbinic-literature/genesis-i/763F8F11D99305BE5AFFCB0003BAC347
+
+**Confianza:** alta para la estructura sintáctica y función de separación; media para el matiz léxico exacto de רָקִיעַ; pendiente para aparato textual completo.
+
+## 17. Génesis 1:9–13 — Concentración de las aguas, tierra seca y vegetación
+
+### 17.1 Texto y secuencia
+
+El bloque comprende tres actos narrativos:
+1. 1:9: las aguas se reúnen en un lugar y aparece lo seco.
+2. 1:10: Dios da nombre a lo seco y a la reunión de las aguas, y evalúa el resultado.
+3. 1:11–13: la tierra produce vegetación, plantas con semilla y árboles frutales; se cierra el tercer día.
+
+Formas consonánticas principales:
+- 1:9 `ויאמר אלהים יקוו המים מתחת השמים אל מקום אחד ותראה היבשה ויהי כן`
+- 1:10 `ויקרא אלהים ליבשה ארץ ולמקוה המים קרא ימים וירא אלהים כי טוב`
+- 1:11 `ויאמר אלהים תדשא הארץ דשא עשב מזריע זרע עץ פרי עשה פרי למינו אשר זרעו בו על הארץ ויהי כן`
+- 1:12 `ותוצא הארץ דשא עשב מזריע זרע למינהו ועץ עשה פרי אשר זרעו בו למינהו וירא אלהים כי טוב`
+- 1:13 `ויהי ערב ויהי בקר יום שלישי`
+
+### 17.2 Morfología y léxico
+
+| Forma | Análisis / campo semántico | Nota |
+|---|---|---|
+| יִקָּווּ | Nifal yiqtol, 3mp, קוה | «Que se reúnan/concentren». La forma expresa el resultado de agrupar aguas. |
+| מָקוֹם אֶחָד | «Un lugar» | אֶחָד vuelve a ser cardinal; no debe confundirse con un ordinal. |
+| תֵּרָאֶה | Nifal yiqtol, 3fs, ראה | «Que aparezca/se deje ver». |
+| יַבָּשָׁה | Adjetivo/sustantivo femenino | Lo seco, tierra seca. |
+| אֶרֶץ | Sustantivo | Tierra, territorio o suelo, según contexto. |
+| מִקְוֵה הַמַּיִם | «Reunión/acumulación de las aguas» | מִקְוֶה puede designar una acumulación o lugar de reunión. |
+| יַמִּים | Plural de יָם | «Mares». |
+| תַּדְשֵׁא | Hiphil yiqtol, 3fs, דשא | «Que la tierra haga brotar/prodigue vegetación». |
+| דֶּשֶׁא | Vegetación verde | Término colectivo, no una especie botánica precisa. |
+| עֵשֶׂב | Planta/vegetación herbácea | La clasificación moderna de especies no está codificada en el sustantivo. |
+| מַזְרִיעַ זֶרַע | Participio de זרע + «semilla» | «Que produce/da semilla». |
+| עֵץ פְּרִי | «Árbol frutal» | La construcción caracteriza el árbol por su fruto. |
+| לְמִינוֹ / לְמִינֵהוּ | «Según su clase/tipo» | No debe equipararse sin más a categorías taxonómicas modernas. |
+| תּוֹצֵא | Hiphil wayyiqtol, 3fs, יצא | La tierra «produjo/hizo brotar». |
+
+### 17.3 Tierra seca y mares
+
+יַבָּשָׁה designa lo seco que queda visible; אֶרֶץ es el nombre dado a esa zona; יַמִּים es plural. El plural «mares» es textual y no debe cambiarse por «mar» singular por razones doctrinales o geográficas. La frase מִקְוֵה הַמַּיִם enfoca las aguas reunidas como una masa o lugar de acumulación.
+
+### 17.4 Vegetación, semilla y fruto
+
+El texto distingue:
+- דֶּשֶׁא: vegetación o verdor colectivo;
+- עֵשֶׂב מַזְרִיעַ זֶרַע: plantas que producen semilla;
+- עֵץ פְּרִי: árbol frutal cuyo fruto contiene o porta su semilla.
+
+La expresión לְמִינוֹ indica reproducción o clasificación «según su tipo». No autoriza por sí sola a mapear cada clase bíblica sobre una especie, género o familia de la taxonomía biológica moderna. Tampoco debe introducirse una teoría científica contemporánea en el cuerpo de la traducción.
+
+En 1:11 la orden está dirigida a la tierra; en 1:12 la tierra aparece como agente narrativo que produce. Esa diferencia gramatical merece conservarse.
+
+### 17.5 «Y vio que era bueno»
+
+La fórmula כִּי טוֹב reaparece. Mantiene las alternativas ya documentadas en 1:4: «que era bueno» como evaluación, o una lectura causal en ciertos contextos. En este pasaje, la lectura evaluativa encaja naturalmente con el patrón repetido, pero la nota debe dejar visible el valor de כִּי.
+
+### 17.6 Versiones y variantes
+
+Las versiones antiguas reflejan de distintas maneras los términos de vegetación y la expresión «según su clase». Sus equivalencias no son idénticas en precisión botánica. Se requiere colación de la Septuaginta crítica, Pentateuco samaritano, Peshitta y Targum para cada forma; las comparaciones digitales son una guía y no sustituyen los aparatos.
+
+**Estado:** no se declara que el bloque carezca de variantes. No se ha cerrado el aparato crítico.
+
+### 17.7 Fuentes y confianza
+
+- Texto masorético de trabajo: WLC, con necesidad de cotejo final contra una edición crítica impresa.
+- Comparación de versiones: https://adfonteslibrary.org/genesis-1
+- Edición paralela del Pentateuco samaritano, Génesis 1: https://api-thoth-arch.lib.cam.ac.uk/server/api/core/bitstreams/dd991427-8e4c-4cda-9c1d-555b68046989/content
+
+**Confianza:** alta para la estructura verbal y las distinciones léxicas generales; media para equivalentes botánicos españoles; pendiente para variantes puntuales.
+
+## 18. Génesis 1:14–19 — Lumbreras, señales, tiempos y calendario
+
+### 18.1 Texto y estructura
+
+El bloque introduce las lumbreras en la extensión de los cielos. Su función se describe mediante cuatro expresiones:
+- separar el día de la noche;
+- servir como señales;
+- marcar tiempos señalados, días y años;
+- alumbrar la tierra.
+
+En 1:16 se nombran «la lumbrera grande» y «la lumbrera pequeña», además de las estrellas. La narración describe su función y posición; no ofrece nombres astronómicos modernos.
+
+### 18.2 Formas hebreas relevantes
+
+| Forma | Análisis | Observación |
+|---|---|---|
+| מְאֹרֹת | Plural de מָאוֹר | «Lumbreras/fuentes de luz»; no es el mismo sustantivo que אוֹר («luz»). |
+| לְהַבְדִּיל | לְ + Hiphil infinitivo constructo de בדל | «Para separar». |
+| אֹתֹת | Plural de אוֹת | Señales o signos. |
+| מוֹעֲדִים | Plural de מוֹעֵד | Tiempos señalados, citas o festividades según contexto. |
+| יָמִים וְשָׁנִים | «Días y años» | Unidades temporales explícitas. |
+| לְמֶמְשֶׁלֶת | לְ + sustantivo מֶמְשָׁלָה | «Para el dominio/gobierno». |
+| הַמָּאוֹר הַגָּדֹל / הַקָּטֹן | «La lumbrera grande/pequeña» | Descripciones relativas, no nombres propios. |
+| כוֹכָבִים | Plural de כּוֹכָב | «Estrellas». |
+| וַיִּתֵּן | Qal wayyiqtol de נתן | «Puso/colocó». |
+
+### 18.3 מְאֹרֹת frente a אוֹר
+
+El texto no dice que las lumbreras sean idénticas al concepto de luz de 1:3. Usa מְאֹרֹת, que designa luminarias o portadores de luz, y describe su función de alumbrar. La distinción léxica entre אוֹר y מָאוֹר debe preservarse en el análisis.
+
+### 18.4 מוֹעֲדִים: tiempos señalados
+
+מוֹעֵד puede designar un tiempo fijado, una cita o una celebración establecida. Traducirlo siempre como «fiestas» estrecha el campo semántico; traducirlo siempre como «estaciones» puede llevar al lector moderno a pensar exclusivamente en estaciones climáticas. La secuencia «señales, tiempos señalados, días y años» debe evaluarse como conjunto.
+
+**Criterio provisional:** «tiempos señalados» conserva mejor la amplitud del término en este contexto. «Estaciones» queda como opción contextual, no como equivalencia única.
+
+### 18.5 «Las dos grandes lumbreras»
+
+El hebreo emplea descripciones comparativas: la lumbrera mayor y la menor. La identificación usual con el sol y la luna es una inferencia contextual sólida por sus funciones de día y noche, pero el texto no emplea aquí los nombres שֶׁמֶשׁ y יָרֵחַ. Una traducción crítica debe evitar añadir esos nombres dentro del texto si no aparecen en el testigo.
+
+### 18.6 Orden y cronología
+
+El relato coloca las lumbreras en el cuarto día, después de la aparición de la luz y de la separación día/noche en el primer día. La relación entre la luz inicial y las lumbreras es una cuestión literaria y teológica del relato; no se resuelve cambiando el significado de מְאֹרֹת ni insertando explicaciones cosmológicas en la traducción.
+
+### 18.7 Versiones y estado textual
+
+La Septuaginta usa términos griegos para luminarias, señales y tiempos. El Targum puede explicitar funciones. La Vulgata y las versiones posteriores tienden a usar «luminaria» o «lumbrera». Se deben separar las variantes reales del hebreo de las decisiones interpretativas de cada traductor. No se declara aparato completo para 1:14–19.
+
+**Confianza:** alta para morfología y distinción אוֹר/מָאוֹר; media para מוֹעֲדִים; pendiente para colación crítica completa.
+
+## 19. Génesis 1:20–23 — Animales acuáticos y aves
+
+### 19.1 Texto y secuencia
+
+La orden de 1:20 pide que las aguas pululen de seres vivientes y que las aves vuelen sobre la tierra, frente a la extensión de los cielos. En 1:21 se describe la creación de los grandes תַּנִּינִם, los seres vivientes acuáticos y los seres alados. En 1:22 aparece la bendición para multiplicarse y llenar las aguas y la tierra. 1:23 cierra el quinto día.
+
+### 19.2 Formas clave
+
+| Forma | Análisis | Nota |
+|---|---|---|
+| יִשְׁרְצוּ | Qal yiqtol, 3mp, שרץ | «Que pululen/abunden». Describe multiplicidad y movimiento. |
+| שֶׁרֶץ | Colectivo relacionado | Grupo de seres que se mueven/abundan; no es una taxonomía moderna. |
+| נֶפֶשׁ חַיָּה | «Ser viviente» | Expresión para vida animada; no debe cargarse automáticamente con todas las acepciones filosóficas modernas de «alma». |
+| עוֹף | Nombre colectivo | Aves o seres voladores, según contexto. |
+| יְעוֹפֵף | Polel/forma intensiva de עוף | «Vuele», «vuele de un lado a otro». |
+| תַּנִּינִם | Plural de תַּנִּין | Grandes criaturas acuáticas/monstruos marinos; la identificación zoológica exacta no está fijada. |
+| רָמַשׂ | Movimiento/desplazamiento | Se aplica a criaturas que se mueven. |
+| כָּנָף | Ala | En «todo ser alado» caracteriza a los animales por sus alas. |
+| בָּרַךְ | Piel perfecto / acto de bendecir | La bendición se expresa como mandato de fecundidad y multiplicación. |
+| פְּרוּ וּרְבוּ | Imperativos plurales | «Sean fecundos y multiplíquense». |
+
+### 19.3 תַּנִּינִם
+
+El término puede referirse a grandes criaturas acuáticas o monstruos marinos en distintos contextos bíblicos. No es legítimo fijarlo automáticamente como una especie animal concreta ni reducirlo a un ser mitológico sin examinar el uso contextual. En Génesis 1:21 forma parte de la enumeración de los seres acuáticos creados.
+
+### 19.4 נֶפֶשׁ חַיָּה
+
+La expresión aparece para seres vivientes. En este contexto no es exclusiva de seres humanos: se aplica a criaturas acuáticas y terrestres en otros pasajes del capítulo. Por tanto, traducirla como «alma» en sentido exclusivamente humano sería engañoso. «Ser viviente» o «criatura viviente» son equivalentes provisionales más transparentes.
+
+### 19.5 Bendición y fecundidad
+
+La bendición se concreta en imperativos de fecundidad, multiplicación y llenado de los espacios acuáticos y terrestres. No debe reducirse «bendecir» a una mera fórmula verbal ni añadir una explicación doctrinal dentro del texto.
+
+### 19.6 Versiones y estado textual
+
+La Septuaginta traduce תַּנִּינִם con κήτη μεγάλα («grandes criaturas marinas»), una equivalencia interpretativa que ilustra la amplitud del término. Las traducciones antiguas de עוֹף y נֶפֶשׁ חַיָּה también reflejan decisiones de equivalencia. La colación de variantes hebreas y de versiones debe seguir abierta hasta revisar los aparatos.
+
+**Confianza:** alta para la estructura narrativa; media para el campo semántico de תַּנִּין y שרץ; pendiente para el aparato.
+
+## 20. Génesis 1:24–25 — Animales terrestres y clasificación narrativa
+
+### 20.1 Texto y categorías
+
+La orden de 1:24 se dirige a la tierra para producir seres vivientes «según su clase»: ganado, animales que se desplazan por el suelo y animales de la tierra. En 1:25 el narrador describe la ejecución y repite la fórmula de evaluación.
+
+### 20.2 Léxico y morfología
+
+| Forma | Campo semántico | Precaución |
+|---|---|---|
+| תּוֹצֵא | Hiphil de יצא | «Produzca/haga salir». |
+| נֶפֶשׁ חַיָּה | Ser viviente | No exclusivamente humano. |
+| בְּהֵמָה | Animal terrestre, ganado o bestia | El contexto delimita el grupo; no siempre equivale a «ganado doméstico». |
+| רֶמֶשׂ | Criatura que se desplaza/arrastra | Categoría descriptiva amplia. |
+| חַיְתוֹ־אֶרֶץ | «Animal de la tierra/campo» | No debe traducirse como una clasificación zoológica moderna cerrada. |
+| לְמִינָהּ / לְמִינֵהוּ | Según su clase/tipo | Fórmula de clasificación narrativa. |
+| וַיַּעַשׂ | Qal wayyiqtol de עשה | Acción de hacer. |
+
+### 20.3 «Según su clase»
+
+מִין es una categoría del lenguaje del texto. No debe igualarse sin mediación a «especie» en el sentido técnico de la biología moderna. La traducción puede usar «según su clase» o «según su tipo», acompañada de nota para evitar anacronismos.
+
+### 20.4 «Animales que se arrastran»
+
+רֶמֶשׂ se relaciona con desplazarse o moverse sobre el suelo. La palabra no debe restringirse a reptiles: el propio uso bíblico puede abarcar varios tipos de criaturas pequeñas o móviles. «Lo que se mueve por el suelo» conserva más amplitud que una taxonomía moderna.
+
+### 20.5 Estado textual
+
+El paralelismo de 1:24 y 1:25 permite observar la correspondencia entre orden y ejecución. Las diferencias de forma entre los testigos deben verificarse en los aparatos; no se debe confundir una variación de traducción con una variante hebrea. La investigación de este bloque permanece provisional en el nivel de crítica textual.
+
+**Confianza:** alta para la estructura y el paralelismo; media para equivalentes de las categorías zoológicas.
+
+## 21. Génesis 1:26–27 — La humanidad, la imagen y el plural deliberativo
+
+### 21.1 Texto hebreo de trabajo
+
+- 1:26 consonántico: `ויאמר אלהים נעשה אדם בצלמנו כדמותנו וירדו בדגת הים ובעוף השמים ובבהמה ובכל הארץ ובכל הרמש הרמש על הארץ`
+- 1:27 consonántico: `ויברא אלהים את האדם בצלמו בצלם אלהים ברא אתו זכר ונקבה ברא אתם`
+
+WLC:
+- 1:26 `וַיֹּאמֶר אֱלֹהִים נַעֲשֶׂה אָדָם בְּצַלְמֵנוּ כִּדְמוּתֵנוּ וְיִרְדּוּ בִדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם וּבַבְּהֵמָה וּבְכָל־הָאָרֶץ וּבְכָל־הָרֶמֶשׂ הָרֹמֵשׂ עַל־הָאָרֶץ`
+- 1:27 `וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים בָּרָא אֹתוֹ זָכָר וּנְקֵבָה בָּרָא אֹתָם`
+
+### 21.2 Morfología y sintaxis
+
+| Forma | Análisis | Observación |
+|---|---|---|
+| נַעֲשֶׂה | Qal yiqtol 1cp de עשה | «Hagamos»; primera persona plural. |
+| אָדָם | Sustantivo colectivo/individual | Puede designar humanidad o ser humano; el contexto de 1:27 incluye ambos sexos. |
+| בְּצַלְמֵנוּ | בְּ + צֶלֶם + sufijo 1cp | «En/a nuestra imagen». |
+| כִּדְמוּתֵנוּ | כְּ + דְּמוּת + sufijo 1cp | «Conforme a nuestra semejanza». |
+| וְיִרְדּוּ | Qal yiqtol 3mp de רדה | «Y que gobiernen/tengan dominio». |
+| וַיִּבְרָא | Qal wayyiqtol 3ms de ברא | «Y creó». |
+| בְּצַלְמוֹ | «En su imagen» | Sufijo singular, referido a Dios. |
+| אֹתוֹ / אֹתָם | Pronombres de objeto 3ms/3mp | La alternancia singular/plural es relevante. |
+| זָכָר וּנְקֵבָה | «Macho y hembra» / «varón y mujer» | Pareja de términos sexuales; la traducción debe atender al referente humano. |
+
+### 21.3 «Hagamos»: el plural
+
+נַעֲשֶׂה es inequívocamente una forma verbal de primera persona plural. La identidad de los interlocutores implícitos o el valor retórico del plural ha sido objeto de varias explicaciones: plural deliberativo, discurso ante una corte celestial, plural de deliberación u otras propuestas. Ninguna debe presentarse como hecho morfológico demostrado por la forma sola.
+
+El versículo 27 vuelve al singular: «creó Dios», «en su imagen», «creó». El paso de plural en la deliberación a singular en la narración es un dato literario que debe conservarse y analizarse. No es correcto borrar el plural de 1:26 para armonizarlo con una interpretación doctrinal; tampoco es correcto convertirlo, sin argumento adicional, en una prueba concluyente de una doctrina posterior.
+
+### 21.4 אָדָם: humanidad y ser humano
+
+אָדָם puede funcionar como nombre colectivo («humanidad») o designar al ser humano. En 1:26 la construcción con el plural de dominio y en 1:27 la aclaración «macho y hembra los creó» favorecen leer la referencia de manera inclusiva. El texto no presenta aquí el nombre propio «Adán» con la misma función narrativa que tendrá en otros pasajes.
+
+### 21.5 צֶלֶם y דְּמוּת: imagen y semejanza
+
+צֶלֶם puede designar imagen, representación o figura; דְּמוּת, semejanza o correspondencia. Las dos expresiones están coordinadas mediante בְּ y כְּ. No debe asumirse que son sinónimos perfectos ni imponerles una distinción técnica que la sintaxis no demuestra. La relación entre ambas se debe estudiar en su uso bíblico y en el contexto inmediato.
+
+La traducción provisional debe conservar los dos términos («imagen» y «semejanza») sin resolver en el texto español una teoría metafísica sobre su diferencia.
+
+### 21.6 רדה: dominio y responsabilidad
+
+רדה expresa gobernar o ejercer dominio. El complemento enumera animales del mar, aves y seres terrestres. «Dominar» puede ser demasiado fuerte en español contemporáneo si se interpreta como explotación ilimitada; «gobernar» puede introducir una connotación política. La nota exegética debe explicar el alcance contextual y cotejar los usos del verbo en otros pasajes, sin suavizar ni endurecer el hebreo por motivos ideológicos.
+
+### 21.7 «Macho y hembra»
+
+זָכָר וּנְקֵבָה son términos de sexo biológico usados para animales y humanos en la Biblia hebrea. En este contexto se refieren a la humanidad creada. La frase está en paralelismo con «los creó» plural, lo que confirma que אָדָם no se limita aquí a un varón individual.
+
+### 21.8 Versiones y crítica textual
+
+La Septuaginta traduce «hagamos» con ποιήσωμεν, manteniendo el plural, y conserva la singularidad de la acción creadora de 1:27. El texto samaritano también presenta las formas plurales relevantes según los estudios comparativos consultados. Las versiones antiguas son importantes para observar cómo se entendió la frase, pero no resuelven automáticamente la identidad del «nosotros».
+
+No se debe declarar que todos los manuscritos coinciden sin revisar los aparatos críticos. El expediente registra la lectura masorética de trabajo y deja pendiente una colación completa de las formas verbales y pronominales.
+
+### 21.9 Fuentes
+
+- Estudio de la historia de interpretación de Génesis 1:26 y sus plurales: https://scielo.org.za/scielo.php?pid=S2305-445X2018000100018&script=sci_arttext
+- Investigación sobre «hagamos» y Génesis 1:26–27: https://doras.dcu.ie/22482/1/Brigid%20Curtin.pdf
+- Edición paralela del Pentateuco samaritano: https://api-thoth-arch.lib.cam.ac.uk/server/api/core/bitstreams/dd991427-8e4c-4cda-9c1d-555b68046989/content
+
+**Confianza:** alta para morfología, número verbal y estructura; media para la interpretación del plural y los matices de צֶלֶם/דְּמוּת; pendiente para el aparato crítico completo.
+
+## 22. Génesis 1:28 — Bendición, fecundidad y mandato de gobierno
+
+### 22.1 Texto y formas principales
+
+Consonántico: `ויברך אתם אלהים ויאמר להם אלהים פרו ורבו ומלאו את הארץ וכבשה ורדו בדגת הים ובעוף השמים ובכל חיה הרמשת על הארץ`
+
+WLC: `וַיְבָרֶךְ אֹתָם אֱלֹהִים וַיֹּאמֶר לָהֶם אֱלֹהִים פְּרוּ וּרְבוּ וּמִלְאוּ אֶת־הָאָרֶץ וְכִבְשֻׁהָ וּרְדוּ בִּדְגַת הַיָּם וּבְעוֹף הַשָּׁמַיִם וּבְכָל־חַיָּה הָרֹמֶשֶׂת עַל־הָאָרֶץ`
+
+| Forma | Análisis | Nota |
+|---|---|---|
+| וַיְבָרֶךְ | Piel wayyiqtol de ברך | «Bendijo». |
+| פְּרוּ | Qal imperativo plural de פרה | «Sean fecundos». |
+| רְבוּ | Qal imperativo plural de רבה | «Multiplíquense». |
+| מִלְאוּ | Qal imperativo plural de מלא | «Llenen». |
+| כִבְשֻׁהָ | Qal imperativo plural de כבש + sufijo 3fs | «Sométanla/conquistenla»; objeto: la tierra. |
+| רְדוּ | Qal imperativo plural de רדה | «Gobiernen/ejerzan dominio». |
+| חַיָּה | Sustantivo colectivo | Criatura/animal viviente. |
+| רֹמֶשֶׂת | Qal participio femenino singular de רמש | Que se desplaza sobre la tierra. |
+
+### 22.2 La secuencia de imperativos
+
+La bendición se expresa mediante una cadena de imperativos plurales: fecundidad, multiplicación, llenar la tierra, ejercer dominio sobre ella y gobernar sobre los animales enumerados. El sujeto de las órdenes es plural, en continuidad con la humanidad descrita en 1:27.
+
+### 22.3 כבש y רדה
+
+כבש puede expresar someter o poner bajo control; רדה, gobernar o ejercer dominio. No deben fusionarse como si fueran el mismo verbo. El primero tiene como objeto directo la tierra, marcado por el sufijo femenino; el segundo rige los grupos de animales mediante בְּ.
+
+La traducción no debe ocultar la fuerza de כבש, pero tampoco añadir una autorización ilimitada para cualquier práctica humana. La interpretación ética de estos verbos requiere el contexto literario y el conjunto de la tradición bíblica; la traducción debe representar el texto, y la nota debe distinguir descripción, mandato e interpretación.
+
+### 22.4 Estado textual
+
+No se ha cerrado la colación de variantes para este versículo. Las versiones antiguas pueden diferir en la intensidad de los equivalentes para כבש y רדה; tales diferencias deben clasificarse como decisiones de traducción salvo que el aparato documente otra lectura hebrea.
+
+**Confianza:** alta para la morfología verbal; media para equivalentes españoles de כבש y רדה.
+
+## 23. Génesis 1:29–30 — Alimento vegetal para humanidad y animales
+
+### 23.1 Texto y estructura
+
+En 1:29 Dios entrega a la humanidad las plantas que producen semilla y los árboles cuyo fruto contiene semilla como alimento. En 1:30 la vegetación se asigna a los animales terrestres, las aves y los seres que se desplazan sobre la tierra y tienen aliento de vida.
+
+### 23.2 Léxico y sintaxis
+
+| Forma | Análisis | Observación |
+|---|---|---|
+| נָתַתִּי | Qal perfecto 1cs de נתן | «He dado»; forma de declaración. |
+| לָכֶם | לְ + sufijo 2mp | «A ustedes». |
+| עֵשֶׂב זֹרֵעַ זֶרַע | Planta/vegetación que produce semilla | Expresión descriptiva. |
+| עֵץ אֲשֶׁר־בּוֹ פְרִי | Árbol en el que hay fruto | Construcción relativa. |
+| אָכְלָה | Sustantivo «alimento» o forma relacionada con comer, según análisis | Debe revisarse la vocalización y función sintáctica en el contexto. |
+| יֶרֶק עֵשֶׂב | Vegetación verde | Designación colectiva. |
+| נֶפֶשׁ חַיָּה | Ser viviente | Abarca los grupos animales del versículo. |
+| רוּחַ חַיִּים | Aliento/espíritu de vida | Expresión vital; no debe imponerse una definición antropológica posterior. |
+
+### 23.3 Alcance de la asignación alimentaria
+
+El texto presenta una asignación vegetal para la humanidad y para los animales. La traducción debe expresar lo que el pasaje dice sin convertirlo, por sí sola, en una reconstrucción exhaustiva de la dieta de todas las épocas narrativas posteriores. La relación con otros pasajes bíblicos pertenece al comentario intertextual, no a una interpolación en el texto traducido.
+
+### 23.4 רוּחַ חַיִּים
+
+רוּחַ tiene un campo semántico amplio: viento, aliento, espíritu. En 1:30 el contexto de criaturas vivientes y respiración favorece el campo de aliento/vida. No debe trasladarse automáticamente la lectura teológica de רוּחַ אֱלֹהִים en 1:2 a esta construcción distinta.
+
+### 23.5 Estado textual y confianza
+
+La vocalización de אָכְלָה y la relación sintáctica de la cláusula deben verificarse en una gramática y edición crítica antes de fijar la traducción. La estructura general de asignación alimentaria es clara; algunos detalles de análisis morfológico requieren comprobación adicional. No se declara aparato completo.
+
+**Confianza:** alta para el sentido general; media para el análisis puntual de אָכְלָה y רוּחַ חַיִּים.
+
+## 24. Génesis 1:31 — Evaluación final y cierre del sexto día
+
+### 24.1 Texto hebreo de trabajo
+
+- Consonántico: `וירא אלהים את כל אשר עשה והנה טוב מאד ויהי ערב ויהי בקר יום הששי`
+- WLC: `וַיַּרְא אֱלֹהִים אֶת־כָּל־אֲשֶׁר עָשָׂה וְהִנֵּה־טוֹב מְאֹד וַיְהִי־עֶרֶב וַיְהִי־בֹקֶר יוֹם הַשִּׁשִּׁי`
+
+### 24.2 Morfología
+
+| Forma | Análisis | Observación |
+|---|---|---|
+| וַיַּרְא | Qal wayyiqtol 3ms de ראה | «Y vio». |
+| אֶת־כָּל | Marcador de objeto + «todo» | El objeto de la evaluación es totalizador. |
+| אֲשֶׁר עָשָׂה | Relativo + Qal perfecto 3ms de עשה | «Lo que había/hecho». |
+| וְהִנֵּה | Conjunción + partícula presentativa | «Y he aquí/mira». |
+| טוֹב מְאֹד | Adjetivo + adverbio de intensidad | «Muy bueno». |
+| יוֹם הַשִּׁשִּׁי | «El día sexto» | Ordinal con artículo. |
+
+### 24.3 «Muy bueno»
+
+La expresión טוֹב מְאֹד intensifica la evaluación anterior. No equivale automáticamente a una definición filosófica de perfección absoluta ni debe reducirse a una impresión estética. El texto presenta la totalidad de lo hecho como «muy bueno» dentro de la evaluación narrativa.
+
+La construcción וְהִנֵּה introduce una presentación enfática: «y he aquí». El traductor puede optar por una expresión natural en español, pero debe conservar la fuerza presentativa.
+
+### 24.4 El artículo en «el sexto día»
+
+A diferencia de יוֹם אֶחָד de 1:5, aquí aparece יוֹם הַשִּׁשִּׁי, con ordinal y artículo. La forma confirma que el relato emplea distintos patrones numéricos para el primer cierre y los siguientes. Debe mantenerse la distinción formal ya registrada.
+
+### 24.5 Relación con Génesis 2:1–3
+
+Aunque el encargo actual es cerrar Génesis 1, el versículo 31 prepara la transición a 2:1–3, donde se concluye la obra y se introduce el séptimo día. El expediente de Génesis 1 debe dejar constancia de esa frontera literaria: 1:31 cierra el sexto día, pero el relato de la semana de creación continúa en 2:1–3.
+
+### 24.6 Estado textual
+
+La lectura masorética de trabajo está registrada. Para cerrar el aparato crítico será necesario cotejar las lecturas de las ediciones críticas hebreas, el Pentateuco samaritano, la Septuaginta y los testigos versionales. No se afirma que no existan variantes.
+
+**Confianza:** alta para morfología y sentido general; pendiente para el aparato crítico exhaustivo.
+
+## 25. Síntesis literaria y lingüística de Génesis 1:1–31
+
+### 25.1 Estructura narrativa observada
+
+El capítulo presenta una progresión organizada mediante órdenes, cumplimiento, evaluación y cierre temporal. Se distinguen los siguientes bloques:
+
+| Bloque | Contenido principal | Fórmulas destacadas |
+|---|---|---|
+| 1:1–2 | Declaración inicial y estado de la tierra | בָּרָא; תֹהוּ וָבֹהוּ; רוּחַ אֱלֹהִים |
+| 1:3–5 | Luz, distinción luz/oscuridad, día/noche | וַיֹּאמֶר; יְהִי; וַיְהִי; קרא |
+| 1:6–8 | Separación de las aguas y nombramiento de los cielos | רָקִיעַ; בדל |
+| 1:9–13 | Tierra seca, mares y vegetación | יקוו; יַבָּשָׁה; דשא; מין |
+| 1:14–19 | Lumbreras y medición del tiempo | מְאֹרֹת; מוֹעֲדִים |
+| 1:20–23 | Criaturas acuáticas y aves | שרץ; נֶפֶשׁ חַיָּה; תנינים |
+| 1:24–25 | Animales terrestres | בהמה; רמש; מין |
+| 1:26–28 | Humanidad, imagen, semejanza y gobierno | אדם; צלם; דמות; רדה; כבש |
+| 1:29–30 | Asignación de alimento | נתן; זרע; רוח חיים |
+| 1:31 | Evaluación total y cierre del sexto día | טוֹב מְאֹד; יום הששי |
+
+### 25.2 Verbos que no deben uniformarse
+
+El capítulo utiliza varios verbos con funciones diferentes:
+- בָּרָא: crear, verbo con sujeto divino en el texto bíblico;
+- עָשָׂה: hacer;
+- יָצַר no aparece en el capítulo y no debe introducirse como sinónimo;
+- אָמַר: decir;
+- הָיָה: ser, llegar a ser, haber;
+- בָּדַל: separar/distinguir;
+- קָרָא: llamar/dar nombre;
+- נָתַן: dar/poner;
+- רָדָה: gobernar/ejercer dominio;
+- כָּבַשׁ: someter.
+
+La traducción española no debe reducirlos a un único verbo genérico como «hacer» ni atribuirles diferencias teológicas que no se demuestren por el uso.
+
+### 25.3 Repeticiones y fórmulas
+
+Las fórmulas «y dijo Dios», «y fue así», «y vio Dios que era bueno» y «hubo tarde y hubo mañana» estructuran el relato. La repetición es un rasgo literario, no un defecto estilístico que deba eliminarse. La traducción podrá ajustar el orden para que el español sea comprensible, pero debe conservar el patrón y las diferencias entre cada fórmula.
+
+### 25.4 Problemas abiertos que afectan a la traducción
+
+1. La sintaxis de בְּרֵאשִׁית en 1:1 y su relación con 1:2.
+2. El campo semántico de תֹהוּ וָבֹהוּ.
+3. La interpretación de רוּחַ אֱלֹהִים en 1:2.
+4. La relación semántica entre אוֹר y מְאֹרֹת.
+5. El valor cardinal u ordinal de יוֹם אֶחָד.
+6. La equivalencia española de רָקִיעַ.
+7. El alcance de מוֹעֲדִים.
+8. El sentido contextual de תַּנִּינִם.
+9. El plural נַעֲשֶׂה y la identidad/función de su interlocución.
+10. La relación entre צֶלֶם y דְּמוּת.
+11. Los matices de כָּבַשׁ y רָדָה.
+12. El análisis morfológico/sintáctico de אָכְלָה en 1:29.
+13. La colación completa de variantes hebreas y versionales a lo largo de todo el capítulo.
+
+### 25.5 Protocolo de cierre textual pendiente
+
+Antes de aprobar una traducción de Génesis 1 se debe:
+- cotejar el texto masorético con una edición crítica y documentar cada diferencia relevante;
+- revisar el Pentateuco samaritano en edición académica, no solo una transcripción digital;
+- revisar los fragmentos de Qumrán pertinentes y no atribuir a un manuscrito lecturas que no conserva;
+- comparar la Septuaginta con una edición crítica y distinguir traducción libre de Vorlage diferente;
+- consultar Peshitta, Targum y Vulgata como testigos versionales, sin tratarlos como autoridades sobre el hebreo;
+- verificar las formas difíciles con gramáticas y léxicos académicos;
+- registrar cada decisión española, alternativa descartada y grado de confianza;
+- realizar revisión independiente por especialistas antes de publicar el texto como traducción final.
+
+## 26. Estado editorial del capítulo
+
+**Génesis 1:1–31 cuenta ahora con expedientes preliminares de investigación para los 31 versículos.** Se han documentado el texto hebreo de trabajo, formas lingüísticas relevantes, problemas semánticos, estructuras literarias y alternativas de traducción. Los expedientes de 1:1–4 se desarrollaron en las secciones anteriores; las secciones 15–24 amplían el estudio de 1:5–31.
+
+**Esto no equivale a una traducción final ni a un aparato crítico completo.** No se han aprobado todavía equivalentes españoles definitivos. Las variantes textuales requieren una colación sistemática en ediciones críticas; algunas cuestiones léxicas y sintácticas conservan más de una interpretación defendible.
+
+### Resultado de esta fase
+
+- [x] Recorrido preliminar de Génesis 1:1–31.
+- [x] Identificación de términos hebreos de especial dificultad.
+- [x] Distinción entre datos morfológicos, interpretación y decisión de traducción.
+- [x] Registro de opciones alternativas y asuntos no resueltos.
+- [x] Bibliografía y recursos de consulta para continuar la verificación.
+- [ ] Aparato crítico exhaustivo de cada versículo.
+- [ ] Revisión independiente de especialistas.
+- [ ] Aprobación de la traducción española final.
+
+**Siguiente fase editorial:** revisión crítica integral de Génesis 1, cotejo de aparatos y normalización de las fichas antes de iniciar la traducción provisional. No se avanzará a una traducción aprobada mientras queden decisiones textuales importantes sin documentar.
