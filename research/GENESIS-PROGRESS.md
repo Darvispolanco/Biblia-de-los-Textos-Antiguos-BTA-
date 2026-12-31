@@ -17,7 +17,7 @@
 | 7 | Borrador público 0.1 | [Génesis 7](../genesis-7.html) |
 | 8 | Borrador público 0.1 | [Génesis 8](../genesis-8.html) |
 | 9 | Borrador público 0.1 | [Génesis 9](../genesis-9.html) |
-| 10 | Borrador público 0.1 | [Génesis 10](../genesis-5.html) |
+| 10 | Borrador público 0.1 | [Génesis 10](../genesis-10.html) |
 | 11 | Borrador público 0.1 | [Génesis 11](../genesis-11.html) |
 | 12 | Borrador público 0.1 | [Génesis 12](../genesis-12.html) |
 | 13 | Borrador público 0.1 | [Génesis 13](../genesis-13.html) |
@@ -53,7 +53,11 @@
 | 43 | Borrador de trabajo 0.1 | [Génesis 43](../genesis-43.html) |
 | 44 | Borrador de trabajo 0.1 | [Génesis 44](../genesis-44.html) |
 | 45 | Borrador de trabajo 0.1 | [Génesis 45](../genesis-45.html) |
-| 46–50 | Pendiente de investigación y traducción | — |
+| 46 | Borrador de trabajo 0.1 | [Génesis 46](../genesis-46.html) |
+| 47 | Borrador de trabajo 0.1 | [Génesis 47](../genesis-47.html) |
+| 48 | Borrador de trabajo 0.1 | [Génesis 48](../genesis-48.html) |
+| 49 | Borrador de trabajo 0.1 | [Génesis 49](../genesis-49.html) |
+| 50 | Borrador de trabajo 0.1 | [Génesis 50](../genesis-50.html) |
 
 ## Criterios para marcar un capítulo como borrador público
 
@@ -71,7 +75,7 @@ La base masorética representada por WLC es una referencia provisional de trabaj
 
 ## Resumen
 
-- Capítulos con página de trabajo publicada: 45 de 50 (90 %).
-- Capítulos pendientes: 5.
-- Los capítulos 1–17 se registran como borradores públicos; 18–45 como borradores de trabajo.
+- Capítulos con página de trabajo publicada: 50 de 50 (100 %).
+- Capítulos pendientes: 0.
+- Los capítulos 1–17 se registran como borradores públicos; 18–50 como borradores de trabajo.
 - La revisión crítica completa y la revisión externa independiente siguen pendientes para todos los capítulos.
