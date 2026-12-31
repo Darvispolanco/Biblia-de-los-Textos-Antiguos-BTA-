@@ -178,7 +178,7 @@ for (const [chapter, expected] of Object.entries(batch18to20)) {
   assert.ok(page.includes(`href="genesis-${Number(chapter)-1}.html"`), `Génesis ${chapter}: falta capítulo anterior`);
   if (Number(chapter) < 20) assert.ok(page.includes(`href="genesis-${Number(chapter)+1}.html"`), `Génesis ${chapter}: falta capítulo siguiente`);
 }
-assert.ok(app.includes("publishedGenesis") && app.includes("Array.from({length:45"), "La biblioteca debe conectar Génesis 1–45");
+assert.ok(app.includes("publishedGenesis") && app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
 console.log("Validación correcta: Génesis 18–20 completos en estructura, con 89 versículos, notas, expedientes y navegación.");
 
 
@@ -195,7 +195,7 @@ for (const [chapter, expected] of Object.entries(batch21to23)) {
   if (Number(chapter) < 23) assert.ok(page.includes(`href="genesis-${Number(chapter)+1}.html"`), `Génesis ${chapter}: falta capítulo siguiente`);
   assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), `Génesis ${chapter}: los títulos deben preceder al texto`);
 }
-assert.ok(app.includes("Array.from({length:45"), "La biblioteca debe conectar Génesis 1–45");
+assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
 console.log("Validación correcta: Génesis 21–23, 78 versículos, apartados, notas, expedientes y navegación.");
 
 
@@ -213,7 +213,7 @@ for (const [chapter, expected] of Object.entries(batch24to26)) {
   if (Number(chapter) < 26) assert.ok(page.includes("href=\"genesis-" + (Number(chapter)+1) + ".html\""), "Génesis " + chapter + ": falta capítulo siguiente");
   assert.ok(page.indexOf("event-heading") < page.indexOf("class=\"verse\""), "Génesis " + chapter + ": títulos fuera de orden");
 }
-assert.ok(app.includes("Array.from({length:45"), "La biblioteca debe conectar Génesis 1–45");
+assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
 console.log("Validación correcta: Génesis 24–26, 136 versículos, notas, expedientes y navegación.");
 
 
@@ -231,7 +231,7 @@ for (const [chapter, expected] of Object.entries(batch27to30)) {
   if (Number(chapter) < 30) assert.ok(page.includes("href=\"genesis-" + (Number(chapter)+1) + ".html\""), "Génesis " + chapter + ": falta capítulo siguiente");
   assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), "Génesis " + chapter + ": títulos fuera de orden");
 }
-assert.ok(app.includes("Array.from({length:45"), "La biblioteca debe conectar Génesis 1–45");
+assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
 console.log("Validación correcta: Génesis 27–30, 146 versículos, notas, expedientes y navegación.");
 
 
@@ -258,7 +258,7 @@ for (const [chapter, expected] of Object.entries(batch31to35)) {
   else assert.ok(page.includes('aria-disabled="true"'), "Génesis 35 debe deshabilitar el siguiente capítulo");
   assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), "Génesis " + chapter + ": títulos fuera de orden");
 }
-assert.ok(app.includes("Array.from({length:45"), "La biblioteca debe conectar Génesis 1–45");
+assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
 console.log("Validación correcta: Génesis 31–35, 167 versículos, numeración, secciones, expedientes y navegación.");
 
 
@@ -285,7 +285,7 @@ for (const [chapter, expected] of Object.entries(batch36to40)) {
   else assert.ok(page.includes('aria-disabled="true"'), "Génesis 40 debe deshabilitar el siguiente capítulo");
   assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), "Génesis " + chapter + ": títulos fuera de orden");
 }
-assert.ok(app.includes("Array.from({length:45"), "La biblioteca debe conectar Génesis 1–45");
+assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
 console.log("Validación correcta: Génesis 36–40, 155 versículos, numeración, secciones, expedientes y navegación.");
 
 
@@ -308,9 +308,35 @@ for (const [chapter, expected] of Object.entries(batch41to45)) {
   assert.ok(page.includes('data-panel="panel-text"') && page.includes('data-panel="panel-notes"') && page.includes('data-panel="panel-research"'), "Génesis " + chapter + ": faltan paneles");
   assert.ok(page.includes('class="chapter-navigation"'), "Génesis " + chapter + ": falta navegación");
   assert.ok(page.includes('href="genesis-' + (Number(chapter)-1) + '.html"'), "Génesis " + chapter + ": falta capítulo anterior");
-  if (Number(chapter) < 45) assert.ok(page.includes('href="genesis-' + (Number(chapter)+1) + '.html"'), "Génesis " + chapter + ": falta capítulo siguiente");
-  else assert.ok(page.includes('aria-disabled="true"'), "Génesis 45 debe deshabilitar el siguiente capítulo");
+  assert.ok(page.includes('href="genesis-' + (Number(chapter)+1) + '.html"'), "Génesis " + chapter + ": falta capítulo siguiente");
   assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), "Génesis " + chapter + ": títulos fuera de orden");
 }
-assert.ok(app.includes("Array.from({length:45"), "La biblioteca debe conectar Génesis 1–45");
+assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
 console.log("Validación correcta: Génesis 41–45, 191 versículos, numeración, secciones, expedientes y navegación.");
+
+
+const batch46to50 = {
+  46: { verses: 34, sections: 5 },
+  47: { verses: 31, sections: 4 },
+  48: { verses: 22, sections: 4 },
+  49: { verses: 33, sections: 6 },
+  50: { verses: 26, sections: 3 }
+};
+for (const [chapter, expected] of Object.entries(batch46to50)) {
+  const page = readFileSync("genesis-" + chapter + ".html", "utf8");
+  const verses = [...page.matchAll(/class="verse"><sup class="n">(\\d+)<\\/sup>/g)].map(match => Number(match[1]));
+  assert.equal(verses.length, expected.verses, "Génesis " + chapter + ": número de versículos incorrecto");
+  assert.ok(verses.every((verse, index) => verse === index + 1), "Génesis " + chapter + ": numeración discontinua");
+  assert.equal((page.match(/class="event-heading"/g) || []).length, expected.sections, "Génesis " + chapter + ": secciones incorrectas");
+  assert.equal((page.match(/class="chapter-panel/g) || []).length, 3, "Génesis " + chapter + ": deben existir tres paneles");
+  assert.ok(page.includes('data-panel="panel-text"') && page.includes('data-panel="panel-notes"') && page.includes('data-panel="panel-research"'), "Génesis " + chapter + ": faltan apartados");
+  assert.ok(page.includes("research/GENESIS-" + chapter + ".md"), "Génesis " + chapter + ": falta expediente");
+  assert.ok(readFileSync("research/GENESIS-" + chapter + ".md", "utf8").length > 300, "Génesis " + chapter + ": expediente incompleto");
+  assert.ok(page.includes('class="chapter-navigation"'), "Génesis " + chapter + ": falta navegación");
+  assert.ok(page.includes('href="genesis-' + (Number(chapter)-1) + '.html"'), "Génesis " + chapter + ": falta capítulo anterior");
+  if (Number(chapter) < 50) assert.ok(page.includes('href="genesis-' + (Number(chapter)+1) + '.html"'), "Génesis " + chapter + ": falta capítulo siguiente");
+  else assert.ok(page.includes('aria-disabled="true"'), "Génesis 50 debe deshabilitar el siguiente capítulo");
+  assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), "Génesis " + chapter + ": títulos fuera de orden");
+}
+assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
+console.log("Validación correcta: Génesis 46–50, 146 versículos, 22 secciones, expedientes y navegación.");
