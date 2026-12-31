@@ -66,7 +66,7 @@ console.log("Validación correcta: Génesis 3 publicado con 24 versículos, tres
 const genesis4 = readFileSync("genesis-4.html", "utf8");
 assert.match(genesis4, /GÉNESIS · CAPÍTULO 4/, "No se encuentra la página de Génesis 4");
 assert.equal((genesis4.match(/class="verse"/g) || []).length, 26, "Génesis 4 debe contener 26 versículos");
-assert.ok(app.includes('window.location.href="genesis-4.html"'), "El capítulo 4 de Génesis no está conectado al lector");
+assert.ok(app.includes("publishedGenesis.has(number)") && app.includes('window.location.href="genesis-"+number+".html"'), "Los capítulos publicados de Génesis deben estar conectados dinámicamente al lector");
 assert.ok(genesis4.includes('data-panel="panel-text"') && genesis4.includes('data-panel="panel-notes"') && genesis4.includes('data-panel="panel-research"'), "Génesis 4 debe separar texto, notas y fuentes");
 assert.equal((genesis4.match(/class="chapter-panel/g) || []).length, 3, "Génesis 4 debe tener tres paneles independientes");
 assert.ok(genesis4.includes("Por eso, cualquiera que mate a Caín"), "Génesis 4:15 debe seguir la lectura masorética");
@@ -76,7 +76,7 @@ console.log("Validación correcta: Génesis 4 publicado con 26 versículos, tres
 const genesis5 = readFileSync("genesis-5.html", "utf8");
 assert.ok(genesis5.includes("GÉNESIS · CAPÍTULO 5"), "No se encuentra la página de Génesis 5");
 assert.equal((genesis5.match(/class="verse"/g) || []).length, 32, "Génesis 5 debe contener 32 versículos");
-assert.ok(app.includes('window.location.href="genesis-5.html"'), "El capítulo 5 de Génesis no está conectado al lector");
+assert.ok(app.includes("publishedGenesis.has(number)") && app.includes('window.location.href="genesis-"+number+".html"'), "Los capítulos publicados de Génesis deben estar conectados dinámicamente al lector");
 assert.ok(genesis5.includes('data-panel="panel-text"') && genesis5.includes('data-panel="panel-notes"') && genesis5.includes('data-panel="panel-research"'), "Génesis 5 debe separar texto, notas y fuentes");
 assert.equal((genesis5.match(/class="chapter-panel/g) || []).length, 3, "Génesis 5 debe tener tres paneles independientes");
 assert.ok(genesis5.includes("El total de los días de Enoc fue de trescientos sesenta y cinco años"), "Génesis 5 debe conservar el total de Enoc");
@@ -86,7 +86,7 @@ console.log("Validación correcta: Génesis 5 publicado con 32 versículos, tres
 const genesis6 = readFileSync("genesis-6.html", "utf8");
 assert.ok(genesis6.includes("GÉNESIS · CAPÍTULO 6"), "No se encuentra la página de Génesis 6");
 assert.equal((genesis6.match(/class="verse"/g) || []).length, 22, "Génesis 6 debe contener 22 versículos");
-assert.ok(app.includes('window.location.href="genesis-6.html"'), "El capítulo 6 de Génesis no está conectado al lector");
+assert.ok(app.includes("publishedGenesis.has(number)") && app.includes('window.location.href="genesis-"+number+".html"'), "Los capítulos publicados de Génesis deben estar conectados dinámicamente al lector");
 assert.ok(genesis6.includes('data-panel="panel-text"') && genesis6.includes('data-panel="panel-notes"') && genesis6.includes('data-panel="panel-research"'), "Génesis 6 debe separar texto, notas y fuentes");
 assert.equal((genesis6.match(/class="chapter-panel/g) || []).length, 3, "Génesis 6 debe tener tres paneles independientes");
 assert.ok(genesis6.includes("hijos de Dios") && genesis6.includes("nefilim"), "Génesis 6 debe conservar las expresiones de debate");
@@ -96,7 +96,7 @@ console.log("Validación correcta: Génesis 6 publicado con 22 versículos, tres
 const genesis7 = readFileSync("genesis-7.html", "utf8");
 assert.ok(genesis7.includes("GÉNESIS · CAPÍTULO 7"), "No se encuentra la página de Génesis 7");
 assert.equal((genesis7.match(/class="verse"/g) || []).length, 24, "Génesis 7 debe contener 24 versículos");
-assert.ok(app.includes('window.location.href="genesis-7.html"'), "El capítulo 7 de Génesis no está conectado al lector");
+assert.ok(app.includes("publishedGenesis.has(number)") && app.includes('window.location.href="genesis-"+number+".html"'), "Los capítulos publicados de Génesis deben estar conectados dinámicamente al lector");
 assert.ok(genesis7.includes('data-panel="panel-text"') && genesis7.includes('data-panel="panel-notes"') && genesis7.includes('data-panel="panel-research"'), "Génesis 7 debe separar texto, notas y fuentes");
 assert.equal((genesis7.match(/class="chapter-panel/g) || []).length, 3, "Génesis 7 debe tener tres paneles independientes");
 assert.ok(genesis7.includes("ciento cincuenta días"), "Génesis 7 debe conservar la duración de 150 días");
