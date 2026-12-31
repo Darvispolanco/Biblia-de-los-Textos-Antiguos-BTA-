@@ -1,9 +1,13 @@
+# Génesis — Primera edición publicada 1.0
+
+Los 50 capítulos de Génesis están publicados con notas lingüísticas y fuentes. La revisión especializada independiente y el cotejo crítico exhaustivo siguen pendientes.
+
 # Biblia de los Textos Antiguos (BTA)
 
 Proyecto independiente para desarrollar una traducción propia de los 66 libros del canon protestante a partir de los testimonios hebreos, arameos y griegos disponibles.
 
 ## Estado actual
-La web contiene el prototipo de navegación, el protocolo editorial y el primer borrador público de traducción: [Génesis 1](genesis-1.html). El capítulo se ofrece como versión de trabajo 0.1, con notas textuales y lingüísticas; no es todavía una traducción definitiva ni cuenta con revisión independiente de especialistas.
+La web contiene el libro de Génesis completo en primera edición publicada.
 
 ## Ejecutar localmente
 Abre `index.html` en un navegador. No requiere dependencias ni compilación.
