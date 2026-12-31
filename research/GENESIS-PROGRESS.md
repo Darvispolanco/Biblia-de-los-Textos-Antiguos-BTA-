@@ -12,7 +12,7 @@
 | 2 | Borrador público 0.1 | [Génesis 2](../genesis-2.html) |
 | 3 | Borrador público 0.1 | [Génesis 3](../genesis-3.html) |
 | 4 | Borrador público 0.1 | [Génesis 4](../genesis-4.html) |\n| 5 | Borrador público 0.1 | [Génesis 5](../genesis-5.html) |\n| 6 | Borrador público 0.1 | [Génesis 6](../genesis-6.html) |\n| 7 | Borrador público 0.1 | [Génesis 7](../genesis-7.html) |
-| 5–50 | Pendiente de investigación y traducción | — |
+| 8 | Borrador público 0.1 | [Génesis 8](../genesis-8.html) |\n| 9 | Borrador público 0.1 | [Génesis 9](../genesis-9.html) |\n| 10 | Borrador público 0.1 | [Génesis 10](../genesis-10.html) |\n| 11–50 | Pendiente de investigación y traducción | — |
 
 ## Criterios para marcar un capítulo como borrador público
 
