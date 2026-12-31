@@ -1032,3 +1032,90 @@ Antes de aprobar una traducción de Génesis 1 se debe:
 - [ ] Aprobación de la traducción española final.
 
 **Siguiente fase editorial:** revisión crítica integral de Génesis 1, cotejo de aparatos y normalización de las fichas antes de iniciar la traducción provisional. No se avanzará a una traducción aprobada mientras queden decisiones textuales importantes sin documentar.
+
+
+## 27. Revisión crítica integral: registro de variantes de Génesis 1
+
+### 27.1 Principio de trabajo
+
+Esta revisión distingue cuatro fenómenos que no deben mezclarse:
+1. **Variante hebrea:** diferencia documentada entre manuscritos hebreos.
+2. **Variante versional:** diferencia entre traducciones antiguas; puede reflejar otra Vorlage hebrea, pero también una decisión del traductor.
+3. **Armonización o nivelación:** ajuste de una fórmula para hacerla coincidir con pasajes paralelos.
+4. **Diferencia de traducción:** dos equivalentes distintos para una misma forma hebrea.
+
+La Septuaginta no se tratará automáticamente como traducción libre ni como testigo hebreo superior. Tampoco se asumirá que cada diferencia griega prueba una Vorlage distinta. Ronald S. Hendel defiende el valor de la Septuaginta como testigo de su texto hebreo de base y propone ediciones críticas eclécticas; el análisis debe evaluar cada lectura individualmente. El estudio de Konrad Schmid destaca, a su vez, que los fragmentos de Qumrán muestran varias afiliaciones textuales y no una sola línea uniforme.
+
+### 27.2 Registro de diferencias documentadas
+
+| Pasaje | Testigos / lecturas reportadas | Clasificación provisional | Consecuencia editorial |
+|---|---|---|---|
+| 1:1–5 | 4QGenᵇ no presenta diferencias respecto del texto masorético en el tramo conservado, según Schmid. | Coincidencia de testigos en el fragmento conservado. | No afirmar que todos los manuscritos de Génesis coinciden; la afirmación se limita a 4QGenᵇ y 1:1–5. |
+| 1:6–8 | La LXX coloca καὶ ἐγένετο οὕτως al final de 1:6 y añade en 1:8 «y vio Dios que era bueno»; el MT ubica וַיְהִי־כֵן en 1:7 y no contiene esa evaluación en 1:8. El Pentateuco samaritano coincide aquí con el MT según la colación citada. | Diferencia versional; posible armonización de fórmulas, no Vorlage hebrea demostrada. | Mantener el texto masorético como texto base de trabajo y registrar la forma griega en aparato. No reconstruir un hebreo alternativo sin evidencia. |
+| 1:9 | MT y Pentateuco samaritano: מקום («lugar»); fragmento de Qumrán identificado en la nota consultada como IAA Plate 275, Fragment 1: מקוה («reunión/acumulación»); LXX: συναγωγήν («reunión»). | Variante hebrea atestiguada en Qumrán y correspondencia versional griega. | Registrar como variante real relevante. No reemplazar מקום sin evaluar imagen del fragmento, lectura paleográfica, contexto y genealogía de testigos. |
+| 1:14–15 | MT sitúa להבדיל... en 1:14 sin la cláusula «para alumbrar sobre la tierra» en ese punto; el Pentateuco samaritano incluye להאיר על הארץ en 1:15; la LXX presenta una cláusula de alumbrar en 1:14. | Diferencia de ubicación y formulación; puede reflejar armonización o Vorlage diferente. | No insertar la cláusula en el texto base sin aparato crítico. Registrar que la diferencia no se resuelve con traducciones modernas. |
+| 1:20 | La LXX añade καὶ ἐγένετο οὕτως («y fue así») al cierre de la orden; no está en el MT según la colación consultada. | Posible armonización con la fórmula de cumplimiento repetida en el capítulo. | Nota de variante versional; no reconstruir automáticamente una cláusula hebrea omitida. |
+| 1:27 | La LXX presenta κατ’ εἰκόνα θεοῦ («a imagen de Dios») donde el MT repite בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים («en su imagen, a imagen de Dios»). | Omisión o condensación versional; no se demuestra por sí sola una Vorlage hebrea más corta. | Conservar la repetición masorética en el texto base y consignar la lectura griega. |
+| 1:28 | La LXX representa וַיֹּאמֶר לָהֶם אֱלֹהִים («y Dios les dijo») mediante λέγων («diciendo») y presenta material adicional respecto de la formulación masorética. | Diferencia versional; la posibilidad de Vorlage distinta debe permanecer abierta. | No armonizar el hebreo con la forma griega. Examinar aparato de la LXX y testigos hebreos antes de cualquier decisión. |
+
+**Nota de alcance:** este registro es un inventario preliminar basado en la comparación de la LXX de Swete, el texto samaritano de von Gall, el texto masorético/WLC y la referencia al fragmento de Qumrán consignada en la fuente consultada. No sustituye la consulta directa de las fotografías, ediciones diplomáticas y aparatos críticos completos.
+
+### 27.3 Qumrán: qué puede y qué no puede afirmarse
+
+Los fragmentos de Génesis hallados en Qumrán son testimonios fragmentarios. Schmid señala expresamente que 4QGenᵇ coincide con el MT en Génesis 1:1–5 en el tramo conservado. El mismo estudio advierte que los manuscritos de Qumrán reflejan afiliaciones textuales diversas: proto-masorética, proto-samaritana, proto-septuagintal e independiente. Por tanto:
+- no se debe describir Qumrán como un único texto uniforme;
+- no se debe atribuir a un fragmento una lectura que no conserva;
+- la ausencia de una palabra en un fragmento dañado no prueba que faltara en el manuscrito;
+- una lectura compartida con la LXX puede apoyar una Vorlage hebrea distinta, pero debe examinarse junto con el resto de la evidencia.
+
+La identificación y datación de cada fragmento debe seguir el catálogo académico correspondiente. Se evita repetir fechas o siglas dudosas tomadas de resúmenes secundarios.
+
+### 27.4 El Pentateuco samaritano
+
+El texto samaritano es un testigo hebreo directo y no debe tratarse simplemente como una traducción. Para Génesis 1, las diferencias deben revisarse sobre una edición diplomática basada en manuscritos samaritanos, no solo sobre una transcripción web. La edición de Stefan Schorch (2021), *Volume I Genesis*, compara treinta manuscritos samaritanos y otros testigos, incluidos MT, Qumrán y LXX; es una referencia crítica prioritaria para la siguiente fase.
+
+### 27.5 Decisión provisional de texto base
+
+El MT vocalizado/WLC se mantiene como texto de referencia inicial para organizar la investigación, no como autoridad incuestionable ni como único testigo. Las lecturas alternativas se registran con su procedencia. Una eventual edición ecléctica solo podrá proponerse después de evaluar:
+- antigüedad y calidad material del testigo;
+- independencia o dependencia entre testigos;
+- probabilidad paleográfica de cada lectura;
+- sintaxis y vocabulario hebreos;
+- contexto literario;
+- hábitos de traducción de la versión antigua;
+- posibilidad de armonización, expansión, omisión o error de copia.
+
+## 28. Auditoría de precisión y correcciones metodológicas
+
+### 28.1 Correcciones incorporadas al criterio del expediente
+
+1. **«No se hallaron variantes» no equivale a «no existen variantes».** Las secciones anteriores que describen comparaciones digitales limitadas deben entenderse como observaciones provisionales, no como dictámenes de unanimidad.
+2. **La LXX es un testigo indirecto del hebreo.** Una diferencia griega puede conservar otra Vorlage, pero también puede deberse a técnica de traducción, armonización o estilo. Cada caso requiere juicio propio.
+3. **WLC es una representación digital del texto de Leningradensis.** No es un manuscrito antiguo independiente ni reemplaza una edición crítica.
+4. **Qumrán debe citarse por sigla y pasaje efectivamente conservado.** No se atribuirán a 6QpaleoGen u otro fragmento lecturas de Génesis 1 sin verificar la publicación y la identificación exacta.
+5. **El Pentateuco samaritano debe cotejarse en edición diplomática.** La comparación digital sirve para localizar diferencias, no para cerrar una lectura crítica.
+6. **La morfología no decide por sí sola la traducción.** En expresiones como יוֹם אֶחָד, רָקִיעַ, רוּחַ אֱלֹהִים y נַעֲשֶׂה, se mantienen alternativas justificadas hasta integrar sintaxis, contexto y evidencia comparativa.
+7. **Las afirmaciones sobre el mundo antiguo deben distinguirse de las afirmaciones léxicas.** La traducción no insertará «atmósfera», «espacio exterior», taxonomía biológica moderna ni categorías científicas que el hebreo no expresa.
+
+### 28.2 Limitaciones aún abiertas
+
+- No se ha cotejado línea por línea una edición crítica completa de la LXX para cada versículo.
+- No se ha completado la colación de todas las copias manuscritas samaritanas.
+- No se han inspeccionado directamente todas las imágenes de los fragmentos de Qumrán relevantes.
+- No se ha completado una evaluación independiente de todas las decisiones morfológicas y sintácticas de las secciones 15–24.
+- No se ha preparado todavía un aparato crítico formal con siglas, variantes, justificación y decisión por cada locus.
+
+### 28.3 Bibliografía crítica prioritaria añadida
+
+- Crawford, Sidnie White. «Genesis in the Dead Sea Scrolls». En *The Oxford Handbook of the Dead Sea Scrolls* / estudios sobre Génesis en Qumrán. Referencia de orientación sobre los manuscritos de Génesis y su conservación: https://brill.com/previewpdf/book/edcoll/9789004226579/B9789004226579_016.xml
+- Hendel, Ronald S. (1998). *The Text of Genesis 1–11: Textual Studies and Critical Edition*. Oxford University Press. DOI: https://doi.org/10.1093/oso/9780195119619.001.0001
+- Schmid, Konrad (2021). «Textual, Historical, Sociological, and Ideological Cornerstones of the Formation of the Pentateuch». En *The Pentateuch: International Perspectives on Current Research*. SBL Press. PDF: https://www.divlaw.uzh.ch/dam/jcr%3Aca5476a8-0a46-4d9b-a18d-60105c8086e0/Schmid2021_TextualHistoricalSociologicalIdeological_Cornerstones_Pentateuch.pdf
+- Schorch, Stefan (ed.) (2021). *Volume I Genesis*. De Gruyter. Edición diplomática del Pentateuco samaritano, basada en manuscritos y comparada con otros testigos. DOI: https://doi.org/10.1515/9783110711783
+- Steinmann, Andrew E. (2021). «A Comparison of the Text of Genesis in Three Traditions: Masoretic Text, Samaritan Pentateuch, Septuagint». *Journal of the Evangelical Theological Society*, 64(1): https://www.galaxie.com/article/jets64-1-03
+- «Genesis 1: Greek and Samaritan differences». Registro comparativo con referencias a Swete, von Gall, OSHB y el fragmento de Qumrán de Génesis 1:9. Se utiliza como índice de loci para verificación primaria, no como sustituto de las ediciones: https://www.aisbt.org/note/note.textual.Gen.1.1-Gen.1.31.minor-variants
+
+## 29. Estado tras la primera revisión crítica
+
+**La revisión ha identificado loci concretos que requieren aparato y ha corregido el lenguaje metodológico demasiado concluyente de la fase preliminar.** El hallazgo más claro en el tramo revisado es la diferencia de Génesis 1:9 entre MT/Samaritano («lugar») y el fragmento de Qumrán/LXX («reunión»). También se registran diferencias versionales en 1:6–8, 1:14–15, 1:20, 1:27 y 1:28, sin reconstruir automáticamente un texto hebreo alternativo.
+
+La revisión no declara cerrado el capítulo. El siguiente paso es convertir este registro en un aparato crítico formal, verificar directamente cada lectura en ediciones y manuscritos publicados y después revisar las fichas lingüísticas versículo por versículo. Hasta entonces, Génesis 1 sigue siendo un expediente de investigación preliminar, no una traducción aprobada.
