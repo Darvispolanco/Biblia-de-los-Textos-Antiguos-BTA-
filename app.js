@@ -13,14 +13,14 @@ function render(){
  grid.querySelectorAll("[data-book]").forEach(btn=>btn.addEventListener("click",()=>showBook(btn.dataset.book)));
 }
 function showBook(book){
- reader.hidden=false;readerTitle.textContent=book;
+ grid.hidden=true;document.querySelector(".tabs").hidden=true;search.hidden=true;document.querySelector(".section-heading").classList.add("reader-mode");reader.hidden=false;readerTitle.textContent=book;
  readerStatus.textContent="Texto en investigación. No hay capítulos traducidos publicados todavía.";
  chapterGrid.innerHTML=Array.from({length:chapters[book]},(_,i)=>'<button type="button" class="chapter" data-chapter="'+(i+1)+'" aria-label="Capítulo '+(i+1)+'">'+(i+1)+'</button>').join("");
  chapterGrid.querySelectorAll("[data-chapter]").forEach(btn=>btn.addEventListener("click",()=>{if(book==="Génesis" && btn.dataset.chapter==="1"){window.location.href="genesis-1.html";return;} readerStatus.textContent=book+" "+btn.dataset.chapter+": pendiente de investigación textual y revisión lingüística.";chapterGrid.querySelectorAll(".chapter").forEach(c=>c.classList.toggle("selected",c===btn));}));
- reader.scrollIntoView({behavior:"smooth",block:"start"});
+
 }
-document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{testament=btn.dataset.testament;document.querySelectorAll(".tab").forEach(t=>{const active=t===btn;t.classList.toggle("active",active);t.setAttribute("aria-selected",String(active));});reader.hidden=true;render();}));
+document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{testament=btn.dataset.testament;document.querySelectorAll(".tab").forEach(t=>{const active=t===btn;t.classList.toggle("active",active);t.setAttribute("aria-selected",String(active));});reader.hidden=true;grid.hidden=false;search.hidden=false;document.querySelector(".section-heading").classList.remove("reader-mode");render();}));
 search.addEventListener("input",render);
 document.querySelector("#themeToggle").addEventListener("click",()=>{const dark=document.body.classList.toggle("dark");document.querySelector("#themeToggle").setAttribute("aria-pressed",String(dark));});
-document.querySelector("#closeReader").addEventListener("click",()=>{reader.hidden=true;});
+document.querySelector("#closeReader").addEventListener("click",()=>{reader.hidden=true;grid.hidden=false;document.querySelector(".tabs").hidden=false;search.hidden=false;document.querySelector(".section-heading").classList.remove("reader-mode");});
 render();
