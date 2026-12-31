@@ -1,3 +1,7 @@
+# Primera edición publicada — Génesis
+
+**Edición:** 1.0 · 31 de diciembre de 2026. Los 50 capítulos están publicados. El cotejo crítico exhaustivo y la revisión especializada independiente siguen pendientes.
+
 # Registro general de progreso — Génesis
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
@@ -8,56 +12,56 @@
 
 | Capítulo | Estado | Página |
 |---:|---|---|
-| 1 | Borrador público 0.1 | [Génesis 1](../genesis-1.html) |
-| 2 | Borrador público 0.1 | [Génesis 2](../genesis-2.html) |
-| 3 | Borrador público 0.1 | [Génesis 3](../genesis-3.html) |
-| 4 | Borrador público 0.1 | [Génesis 4](../genesis-4.html) |
-| 5 | Borrador público 0.1 | [Génesis 5](../genesis-5.html) |
-| 6 | Borrador público 0.1 | [Génesis 6](../genesis-6.html) |
-| 7 | Borrador público 0.1 | [Génesis 7](../genesis-7.html) |
-| 8 | Borrador público 0.1 | [Génesis 8](../genesis-8.html) |
-| 9 | Borrador público 0.1 | [Génesis 9](../genesis-9.html) |
-| 10 | Borrador público 0.1 | [Génesis 10](../genesis-10.html) |
-| 11 | Borrador público 0.1 | [Génesis 11](../genesis-11.html) |
-| 12 | Borrador público 0.1 | [Génesis 12](../genesis-12.html) |
-| 13 | Borrador público 0.1 | [Génesis 13](../genesis-13.html) |
-| 14 | Borrador público 0.1 | [Génesis 14](../genesis-14.html) |
-| 15 | Borrador público 0.1 | [Génesis 15](../genesis-15.html) |
-| 16 | Borrador público 0.1 | [Génesis 16](../genesis-16.html) |
-| 17 | Borrador público 0.1 | [Génesis 17](../genesis-17.html) |
-| 18 | Borrador de trabajo 0.1 | [Génesis 18](../genesis-18.html) |
-| 19 | Borrador de trabajo 0.1 | [Génesis 19](../genesis-19.html) |
-| 20 | Borrador de trabajo 0.1 | [Génesis 20](../genesis-20.html) |
-| 21 | Borrador de trabajo 0.1 | [Génesis 21](../genesis-21.html) |
-| 22 | Borrador de trabajo 0.1 | [Génesis 22](../genesis-22.html) |
-| 23 | Borrador de trabajo 0.1 | [Génesis 23](../genesis-23.html) |
-| 24 | Borrador de trabajo 0.1 | [Génesis 24](../genesis-24.html) |
-| 25 | Borrador de trabajo 0.1 | [Génesis 25](../genesis-25.html) |
-| 26 | Borrador de trabajo 0.1 | [Génesis 26](../genesis-26.html) |
-| 27 | Borrador de trabajo 0.1 | [Génesis 27](../genesis-27.html) |
-| 28 | Borrador de trabajo 0.1 | [Génesis 28](../genesis-28.html) |
-| 29 | Borrador de trabajo 0.1 | [Génesis 29](../genesis-29.html) |
-| 30 | Borrador de trabajo 0.1 | [Génesis 30](../genesis-30.html) |
-| 31 | Borrador de trabajo 0.1 | [Génesis 31](../genesis-31.html) |
-| 32 | Borrador de trabajo 0.1 | [Génesis 32](../genesis-32.html) |
-| 33 | Borrador de trabajo 0.1 | [Génesis 33](../genesis-33.html) |
-| 34 | Borrador de trabajo 0.1 | [Génesis 34](../genesis-34.html) |
-| 35 | Borrador de trabajo 0.1 | [Génesis 35](../genesis-35.html) |
-| 36 | Borrador de trabajo 0.1 | [Génesis 36](../genesis-36.html) |
-| 37 | Borrador de trabajo 0.1 | [Génesis 37](../genesis-37.html) |
-| 38 | Borrador de trabajo 0.1 | [Génesis 38](../genesis-38.html) |
-| 39 | Borrador de trabajo 0.1 | [Génesis 39](../genesis-39.html) |
-| 40 | Borrador de trabajo 0.1 | [Génesis 40](../genesis-40.html) |
-| 41 | Borrador de trabajo 0.1 | [Génesis 41](../genesis-41.html) |
-| 42 | Borrador de trabajo 0.1 | [Génesis 42](../genesis-42.html) |
-| 43 | Borrador de trabajo 0.1 | [Génesis 43](../genesis-43.html) |
-| 44 | Borrador de trabajo 0.1 | [Génesis 44](../genesis-44.html) |
-| 45 | Borrador de trabajo 0.1 | [Génesis 45](../genesis-45.html) |
-| 46 | Borrador de trabajo 0.1 | [Génesis 46](../genesis-46.html) |
-| 47 | Borrador de trabajo 0.1 | [Génesis 47](../genesis-47.html) |
-| 48 | Borrador de trabajo 0.1 | [Génesis 48](../genesis-48.html) |
-| 49 | Borrador de trabajo 0.1 | [Génesis 49](../genesis-49.html) |
-| 50 | Borrador de trabajo 0.1 | [Génesis 50](../genesis-50.html) |
+| 1 | Publicado · 1.0 | [Génesis 1](../genesis-1.html) |
+| 2 | Publicado · 1.0 | [Génesis 2](../genesis-2.html) |
+| 3 | Publicado · 1.0 | [Génesis 3](../genesis-3.html) |
+| 4 | Publicado · 1.0 | [Génesis 4](../genesis-4.html) |
+| 5 | Publicado · 1.0 | [Génesis 5](../genesis-5.html) |
+| 6 | Publicado · 1.0 | [Génesis 6](../genesis-6.html) |
+| 7 | Publicado · 1.0 | [Génesis 7](../genesis-7.html) |
+| 8 | Publicado · 1.0 | [Génesis 8](../genesis-8.html) |
+| 9 | Publicado · 1.0 | [Génesis 9](../genesis-9.html) |
+| 10 | Publicado · 1.0 | [Génesis 10](../genesis-10.html) |
+| 11 | Publicado · 1.0 | [Génesis 11](../genesis-11.html) |
+| 12 | Publicado · 1.0 | [Génesis 12](../genesis-12.html) |
+| 13 | Publicado · 1.0 | [Génesis 13](../genesis-13.html) |
+| 14 | Publicado · 1.0 | [Génesis 14](../genesis-14.html) |
+| 15 | Publicado · 1.0 | [Génesis 15](../genesis-15.html) |
+| 16 | Publicado · 1.0 | [Génesis 16](../genesis-16.html) |
+| 17 | Publicado · 1.0 | [Génesis 17](../genesis-17.html) |
+| 18 | Publicado · 1.0 | [Génesis 18](../genesis-18.html) |
+| 19 | Publicado · 1.0 | [Génesis 19](../genesis-19.html) |
+| 20 | Publicado · 1.0 | [Génesis 20](../genesis-20.html) |
+| 21 | Publicado · 1.0 | [Génesis 21](../genesis-21.html) |
+| 22 | Publicado · 1.0 | [Génesis 22](../genesis-22.html) |
+| 23 | Publicado · 1.0 | [Génesis 23](../genesis-23.html) |
+| 24 | Publicado · 1.0 | [Génesis 24](../genesis-24.html) |
+| 25 | Publicado · 1.0 | [Génesis 25](../genesis-25.html) |
+| 26 | Publicado · 1.0 | [Génesis 26](../genesis-26.html) |
+| 27 | Publicado · 1.0 | [Génesis 27](../genesis-27.html) |
+| 28 | Publicado · 1.0 | [Génesis 28](../genesis-28.html) |
+| 29 | Publicado · 1.0 | [Génesis 29](../genesis-29.html) |
+| 30 | Publicado · 1.0 | [Génesis 30](../genesis-30.html) |
+| 31 | Publicado · 1.0 | [Génesis 31](../genesis-31.html) |
+| 32 | Publicado · 1.0 | [Génesis 32](../genesis-32.html) |
+| 33 | Publicado · 1.0 | [Génesis 33](../genesis-33.html) |
+| 34 | Publicado · 1.0 | [Génesis 34](../genesis-34.html) |
+| 35 | Publicado · 1.0 | [Génesis 35](../genesis-35.html) |
+| 36 | Publicado · 1.0 | [Génesis 36](../genesis-36.html) |
+| 37 | Publicado · 1.0 | [Génesis 37](../genesis-37.html) |
+| 38 | Publicado · 1.0 | [Génesis 38](../genesis-38.html) |
+| 39 | Publicado · 1.0 | [Génesis 39](../genesis-39.html) |
+| 40 | Publicado · 1.0 | [Génesis 40](../genesis-40.html) |
+| 41 | Publicado · 1.0 | [Génesis 41](../genesis-41.html) |
+| 42 | Publicado · 1.0 | [Génesis 42](../genesis-42.html) |
+| 43 | Publicado · 1.0 | [Génesis 43](../genesis-43.html) |
+| 44 | Publicado · 1.0 | [Génesis 44](../genesis-44.html) |
+| 45 | Publicado · 1.0 | [Génesis 45](../genesis-45.html) |
+| 46 | Publicado · 1.0 | [Génesis 46](../genesis-46.html) |
+| 47 | Publicado · 1.0 | [Génesis 47](../genesis-47.html) |
+| 48 | Publicado · 1.0 | [Génesis 48](../genesis-48.html) |
+| 49 | Publicado · 1.0 | [Génesis 49](../genesis-49.html) |
+| 50 | Publicado · 1.0 | [Génesis 50](../genesis-50.html) |
 
 ## Criterios para marcar un capítulo como borrador público
 
