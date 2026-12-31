@@ -1,9 +1,9 @@
 # Investigación textual y lingüística — Génesis 13
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Versión:** expediente y traducción de trabajo 0.1  
+**Versión:** primera edición publicada 1.0  
 **Fecha:** 30 de diciembre de 2026  
-**Estado:** borrador público; colación crítica completa pendiente.
+**Estado:** publicado; cotejo crítico exhaustivo y revisión especializada independiente pendientes.
 
 ## 1. Alcance
 
