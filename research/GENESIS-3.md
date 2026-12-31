@@ -117,6 +117,7 @@ La cláusula וְעַתָּה פֶּן־יִשְׁלַח יָדוֹ es una const
 
 ## 6. Fuentes consultadas
 
+- *The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text*. Cambridge University Press. Texto y aparato para Génesis 3:19: https://api-thoth-arch.lib.cam.ac.uk/server/api/core/bitstreams/dd991427-8e4c-4cda-9c1d-555b68046989/content
 - Brooke, George J. «4Q252 and the Text of Genesis 3». Estudio sobre el comentario de Qumrán y la transmisión/interpretación de Génesis 3. https://bibleproject.huji.ac.il/sites/default/files/he_bible_project/files/brooke_g.j.pdf
 - Hendel, Ronald S. (1998). *The Text of Genesis 1–11: Textual Studies and Critical Edition*. Oxford University Press. https://doi.org/10.1093/oso/9780195119619.001.0001
 - Rosenbaum, Stanley N. (1984). «Israelite Homicide Law and the Term “Enmity” in Genesis 3:15». *Journal of Law and Religion*, 2(1), 145–151. https://doi.org/10.2307/1051037
@@ -129,7 +130,7 @@ La cláusula וְעַתָּה פֶּן־יִשְׁלַח יָדוֹ es una const
 - No se ha completado una colación diplomática de todos los manuscritos de la LXX ni de los manuscritos del Pentateuco Samaritano.
 - No se han inspeccionado directamente todas las fotografías de Qumrán potencialmente pertinentes. No se atribuye a un fragmento una lectura que no esté efectivamente conservada.
 - El matiz de שׁוּף (3:15), תְּשׁוּקָה (3:16), לְרוּחַ הַיּוֹם (3:8) y la frase de 3:22 requiere revisión lexicográfica y sintáctica adicional.
-- La formulación «Esta te herirá» en 3:15 debe revisarse en una futura corrección estilística para evitar que el género español haga parecer que el pronombre se refiere a la mujer individual y no al colectivo «descendencia».
+- Se eligió repetir «descendencia» en 3:15 para impedir una ambigüedad de referencia introducida por el género gramatical del español.
 - No se ha realizado revisión externa independiente por especialistas en hebreo bíblico y crítica textual.
 - Las interpretaciones teológicas posteriores de 3:15 y 3:22 no se incorporan al texto traducido.
 
