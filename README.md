@@ -22,4 +22,4 @@ Abre `index.html` en un navegador. No requiere dependencias ni compilación.
 - Separar traducción, reconstrucción textual e interpretación.
 - Respetar licencias y permisos de las fuentes consultadas.
 
-Consulta [PROTOCOL.md](PROTOCOL.md) para conocer el método de trabajo.
+Consulta [PROTOCOL.md](PROTOCOL.md) para conocer el método de trabajo. La investigación documental inicial de Génesis 1 está en [research/GENESIS-1.md](research/GENESIS-1.md).
