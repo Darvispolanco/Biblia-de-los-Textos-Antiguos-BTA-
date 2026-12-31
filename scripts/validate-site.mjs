@@ -244,7 +244,7 @@ const batch31to35 = {
 };
 for (const [chapter, expected] of Object.entries(batch31to35)) {
   const page = readFileSync("genesis-" + chapter + ".html", "utf8");
-  const verses = [...page.matchAll(/class="verse"><sup class="n">(\d+)<\\/sup>/g)].map(match => Number(match[1]));
+  const verses = [...page.matchAll(/class="verse"><sup class="n">(\d+)<\/sup>/g)].map(match => Number(match[1]));
   assert.equal(verses.length, expected.verses, "Génesis " + chapter + ": número de versículos incorrecto");
   assert.ok(verses.every((verse, index) => verse === index + 1), "Génesis " + chapter + ": numeración discontinua");
   assert.equal((page.match(/class="event-heading"/g) || []).length, expected.sections, "Génesis " + chapter + ": secciones incorrectas");
