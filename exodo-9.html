@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#14243a">
+<meta name="description" content="Éxodo 9: primera edición publicada de la traducción independiente desde el hebreo, con notas textuales y lingüísticas.">
+<title>Éxodo 9 — Biblia de los Textos Antiguos</title>
+<style>
+.chapter-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 16px;border-bottom:1px solid var(--line)}.chapter-tab{border:0;background:transparent;color:var(--muted);padding:12px 15px;font:600 14px system-ui,sans-serif;cursor:pointer;border-bottom:3px solid transparent}.chapter-tab.active{color:var(--navy);border-color:var(--gold)}.chapter-panel{display:none}.chapter-panel.active{display:block}.research-panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px;font:15px/1.7 system-ui,sans-serif}.research-panel h2{font-family:Georgia,serif}.research-panel a{color:#9a7835;font-weight:700}.chapter-tab:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+:root{--navy:#14243a;--gold:#d5b46a;--paper:#f7f5f0;--ink:#202a35;--muted:#68717b;--card:#fff;--line:#e4e0d7}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.75 Georgia,serif}
+header{background:var(--navy);color:white;padding:18px max(5vw,22px);font:14px/1.5 system-ui,sans-serif}
+header a,footer a{color:white;text-decoration:none}main{max-width:850px;margin:auto;padding:38px 22px 72px}
+.eyebrow{font:800 11px/1.4 system-ui,sans-serif;letter-spacing:.15em;color:#9a7835}
+h1,h2,h3{color:var(--navy);line-height:1.2}h1{font-size:clamp(2.4rem,7vw,4rem);margin:8px 0}
+.subtitle{font:15px/1.6 system-ui,sans-serif;color:var(--muted)}
+.status{font:14px/1.6 system-ui,sans-serif;background:#f0eadb;border-left:4px solid var(--gold);padding:14px 18px;margin:26px 0}
+.verses{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:24px clamp(18px,4vw,38px)}
+.verse{margin:0 0 15px}.n{font:700 12px system-ui,sans-serif;color:#9a7835;vertical-align:super;margin-right:7px}
+.notes{margin-top:34px;padding-top:24px;border-top:1px solid var(--line);font:15px/1.7 system-ui,sans-serif}
+.notes li{margin:0 0 14px}.notes h2{font-family:Georgia,serif}
+.source{color:var(--muted);font-size:13px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}
+.actions a{font:600 14px system-ui,sans-serif;color:var(--navy);border:1px solid var(--line);padding:10px 14px;border-radius:8px;text-decoration:none}
+footer{background:var(--navy);color:#dce1e8;padding:22px max(5vw,22px);font:13px system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root{--paper:#111a25;--ink:#e7eaf0;--muted:#aab4c0;--card:#1b2837;--line:#344252}h1,h2,h3{color:#edf1f6}.status{background:#2c2b25;color:#f0e8d2}}
+
+.event-heading{margin:30px 0 16px;padding:13px 16px;border-left:4px solid var(--gold);border-radius:0 8px 8px 0;background:rgba(213,180,106,.12);color:var(--navy);font:700 18px/1.35 system-ui,sans-serif}.event-heading:first-child{margin-top:0}.event-heading span{display:block;margin-bottom:4px;color:#9a7835;font:800 10px/1.4 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase}@media(prefers-color-scheme:dark){.event-heading{color:#edf1f6;background:rgba(213,180,106,.09)}}
+.chapter-navigation{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:30px 0 8px;padding-top:20px;border-top:1px solid var(--line);font-family:system-ui,sans-serif}.chapter-nav-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:11px 17px;border:1px solid var(--gold);border-radius:9px;background:var(--navy);color:#fff;text-decoration:none;font-size:14px;font-weight:700;transition:transform .15s,opacity .15s}.chapter-nav-button:hover{transform:translateY(-1px);opacity:.92}.chapter-nav-home{color:var(--muted);font-size:13px;font-weight:600;text-decoration:none;padding:10px}.chapter-nav-button.unavailable{background:var(--card);border-color:var(--line);color:var(--muted);opacity:.55;cursor:not-allowed}@media(max-width:520px){.chapter-navigation{display:grid;grid-template-columns:1fr 1fr}.chapter-nav-home{grid-column:1/-1;grid-row:1;text-align:center}.chapter-nav-button{width:100%;font-size:13px;padding:10px 8px}.chapter-nav-button.previous{grid-column:1;grid-row:2}.chapter-nav-button.next{grid-column:2;grid-row:2}}
+</style>
+</head>
+<body><header><a href="index.html">BTA · Biblia de los Textos Antiguos</a></header><main><p class="eyebrow">ÉXODO · CAPÍTULO 9</p><h1>El ganado, las úlceras y el granizo</h1><p class="subtitle">Traducción independiente · Primera edición publicada 1.0</p><div class="status"><strong>Éxodo 9.</strong> Texto publicado con notas lingüísticas. Cotejo crítico exhaustivo y revisión especializada independiente pendientes.</div>
+<nav class="chapter-tabs" role="tablist" aria-label="Apartados de Éxodo 9"><button class="chapter-tab active" role="tab" aria-selected="true" data-panel="panel-text">Texto bíblico</button><button class="chapter-tab" role="tab" aria-selected="false" data-panel="panel-notes">Notas de traducción</button><button class="chapter-tab" role="tab" aria-selected="false" data-panel="panel-research">Fuentes y estado</button></nav>
+<div id="panel-text" class="chapter-panel active" role="tabpanel"><section class="verses"><h2 class="event-heading"><span>Versículos 1–7</span> La peste del ganado</h2><p class="verse"><sup class="n">1</sup>YHWH dijo a Moisés: «Ve al faraón y dile: Así dice YHWH, el Dios de los hebreos: Deja ir a mi pueblo para que me sirva.</p>
+<p class="verse"><sup class="n">2</sup>Porque si te niegas a dejarlo ir y todavía lo retienes,</p>
+<p class="verse"><sup class="n">3</sup>la mano de YHWH estará sobre tu ganado que está en el campo: sobre los caballos, los asnos, los camellos, el ganado vacuno y el ganado menor; habrá una peste muy grave.</p>
+<p class="verse"><sup class="n">4</sup>YHWH hará distinción entre el ganado de Israel y el ganado de Egipto, y nada de lo que pertenece a los hijos de Israel morirá».</p>
+<p class="verse"><sup class="n">5</sup>YHWH fijó un tiempo y dijo: «Mañana hará YHWH esto en la tierra».</p>
+<p class="verse"><sup class="n">6</sup>YHWH hizo esto al día siguiente: murió todo el ganado de Egipto, pero del ganado de los hijos de Israel no murió ninguno.</p>
+<p class="verse"><sup class="n">7</sup>El faraón mandó averiguar, y del ganado de Israel no había muerto ni uno. Sin embargo, el corazón del faraón se hizo pesado y no dejó ir al pueblo.</p>
+<h2 class="event-heading"><span>Versículos 8–12</span> Las úlceras</h2><p class="verse"><sup class="n">8</sup>YHWH dijo a Moisés y a Aarón: «Tomen para ustedes puñados de hollín de horno, y que Moisés lo esparza hacia el cielo ante los ojos del faraón.</p>
+<p class="verse"><sup class="n">9</sup>Se convertirá en polvo fino sobre toda la tierra de Egipto y producirá en seres humanos y animales úlceras que brotan con inflamación por toda la tierra de Egipto».</p>
+<p class="verse"><sup class="n">10</sup>Tomaron hollín del horno y se presentaron ante el faraón. Moisés lo esparció hacia el cielo y produjo úlceras inflamadas en seres humanos y animales.</p>
+<p class="verse"><sup class="n">11</sup>Los magos no pudieron presentarse ante Moisés a causa de las úlceras, pues las úlceras estaban sobre los magos y sobre todos los egipcios.</p>
+<p class="verse"><sup class="n">12</sup>YHWH endureció el corazón del faraón y no los escuchó, como YHWH había dicho a Moisés.</p>
+<h2 class="event-heading"><span>Versículos 13–21</span> Advertencia del granizo</h2><p class="verse"><sup class="n">13</sup>YHWH dijo a Moisés: «Levántate temprano, preséntate ante el faraón y dile: Así dice YHWH, el Dios de los hebreos: Deja ir a mi pueblo para que me sirva.</p>
+<p class="verse"><sup class="n">14</sup>Porque esta vez enviaré todas mis plagas contra tu corazón, contra tus siervos y contra tu pueblo, para que sepas que no hay otro como yo en toda la tierra.</p>
+<p class="verse"><sup class="n">15</sup>Pues ahora podría haber extendido mi mano y haberte herido a ti y a tu pueblo con peste, y habrías desaparecido de la tierra.</p>
+<p class="verse"><sup class="n">16</sup>Pero por esto te he mantenido en pie: para mostrarte mi poder y para que mi nombre sea proclamado en toda la tierra.</p>
+<p class="verse"><sup class="n">17</sup>¿Todavía te elevas contra mi pueblo, negándote a dejarlo ir?</p>
+<p class="verse"><sup class="n">18</sup>Mira, mañana a esta hora haré caer un granizo muy pesado, como no lo ha habido en Egipto desde el día en que fue fundado hasta ahora.</p>
+<p class="verse"><sup class="n">19</sup>Ahora manda recoger tu ganado y todo lo que tienes en el campo. Todo ser humano y animal que se encuentre en el campo y no haya sido recogido en casa, cuando caiga el granizo sobre ellos, morirá».</p>
+<p class="verse"><sup class="n">20</sup>El que de los siervos del faraón temió la palabra de YHWH hizo huir a sus siervos y su ganado a las casas.</p>
+<p class="verse"><sup class="n">21</sup>Pero el que no puso su corazón en la palabra de YHWH dejó a sus siervos y su ganado en el campo.</p>
+<h2 class="event-heading"><span>Versículos 22–26</span> El granizo sobre Egipto</h2><p class="verse"><sup class="n">22</sup>YHWH dijo a Moisés: «Extiende tu mano hacia el cielo y habrá granizo en toda la tierra de Egipto, sobre los seres humanos, los animales y toda planta del campo en la tierra de Egipto».</p>
+<p class="verse"><sup class="n">23</sup>Moisés extendió su bastón hacia el cielo, y YHWH dio truenos y granizo; el fuego corrió hacia la tierra. YHWH hizo llover granizo sobre la tierra de Egipto.</p>
+<p class="verse"><sup class="n">24</sup>Hubo granizo y fuego que se encendía en medio del granizo, muy pesado, como no lo había habido en toda la tierra de Egipto desde que llegó a ser una nación.</p>
+<p class="verse"><sup class="n">25</sup>El granizo golpeó en toda la tierra de Egipto todo lo que había en el campo, tanto seres humanos como animales. También golpeó toda planta del campo y quebró todo árbol del campo.</p>
+<p class="verse"><sup class="n">26</sup>Solo en la tierra de Gosén, donde estaban los hijos de Israel, no hubo granizo.</p>
+<h2 class="event-heading"><span>Versículos 27–35</span> La confesión y la obstinación</h2><p class="verse"><sup class="n">27</sup>El faraón mandó llamar a Moisés y a Aarón y les dijo: «Esta vez he pecado. YHWH es el justo, y yo y mi pueblo somos los culpables.</p>
+<p class="verse"><sup class="n">28</sup>Rueguen a YHWH. Ya ha habido bastante de truenos de Dios y de granizo. Los dejaré ir y no tendrán que quedarse más».</p>
+<p class="verse"><sup class="n">29</sup>Moisés le dijo: «Cuando salga de la ciudad, extenderé mis manos hacia YHWH. Los truenos cesarán y no habrá más granizo, para que sepas que la tierra pertenece a YHWH.</p>
+<p class="verse"><sup class="n">30</sup>Pero sé que tú y tus siervos todavía no temerán ante YHWH Dios».</p>
+<p class="verse"><sup class="n">31</sup>El lino y la cebada fueron golpeados, porque la cebada estaba en espiga y el lino en flor.</p>
+<p class="verse"><sup class="n">32</sup>Pero el trigo y la espelta no fueron golpeados, porque eran tardíos.</p>
+<p class="verse"><sup class="n">33</sup>Moisés salió de la presencia del faraón, fuera de la ciudad, y extendió sus manos hacia YHWH. Cesaron los truenos y el granizo, y la lluvia no cayó más sobre la tierra.</p>
+<p class="verse"><sup class="n">34</sup>El faraón vio que habían cesado la lluvia, el granizo y los truenos, y volvió a pecar; hizo pesado su corazón, él y sus siervos.</p>
+<p class="verse"><sup class="n">35</sup>El corazón del faraón se endureció y no dejó ir a los hijos de Israel, como YHWH había dicho por medio de Moisés.</p></section></div><div id="panel-notes" class="chapter-panel research-panel" role="tabpanel"><h2>Notas de traducción</h2><ol><li>9:3 — דֶּבֶר designa una peste; el contexto la sitúa entre los animales.</li><li>9:16 — הֶעֱמַדְתִּיךָ puede expresar mantener en pie o hacer permanecer.</li><li>9:31–32 — Los nombres de los cereales requieren identificación botánica cuidadosa.</li><li>9:34 — כבד conserva la imagen del corazón pesado.</li></ol></div>
+<div id="panel-research" class="chapter-panel research-panel" role="tabpanel"><h2>Fuentes y estado editorial</h2><p>Referencia textual: texto hebreo masorético representado por la Westminster Leningrad Codex (WLC), no el autógrafo. Redacción española independiente; no se emplea una traducción española como base.</p><p>Notas lingüísticas preliminares. Queda pendiente el cotejo sistemático con la Septuaginta, el Pentateuco samaritano y los manuscritos pertinentes del desierto de Judea, así como la revisión especializada independiente.</p></div>
+<nav class="chapter-navigation" aria-label="Navegación entre capítulos"><a class="chapter-nav-button previous" href="exodo-8.html">← Éxodo 8</a><a class="chapter-nav-home" href="index.html">Biblioteca</a><a class="chapter-nav-button next" href="exodo-10.html">Éxodo 10 →</a></nav></main><footer>BTA · Biblia de los Textos Antiguos</footer><script>document.querySelectorAll(".chapter-tab").forEach(tab=>tab.addEventListener("click",()=>{document.querySelectorAll(".chapter-tab").forEach(t=>{const a=t===tab;t.classList.toggle("active",a);t.setAttribute("aria-selected",String(a));});document.querySelectorAll(".chapter-panel").forEach(p=>p.classList.toggle("active",p.id===tab.dataset.panel));}));</script></body></html>
