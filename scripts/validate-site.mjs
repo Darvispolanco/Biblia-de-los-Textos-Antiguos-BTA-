@@ -176,7 +176,7 @@ for (const [chapter, expected] of Object.entries(batch18to20)) {
   assert.equal((page.match(/class="chapter-panel/g) || []).length, 3, `Génesis ${chapter}: deben existir tres apartados`);
   assert.ok(page.includes(`research/GENESIS-${chapter}.md`), `Génesis ${chapter}: falta expediente`);
   assert.ok(page.includes(`href="genesis-${Number(chapter)-1}.html"`), `Génesis ${chapter}: falta capítulo anterior`);
-  if (Number(chapter) < 20) assert.ok(page.includes(`href="genesis-${Number(chapter)+1}.html"`), `Génesis ${chapter}: falta capítulo siguiente`);
+  if (Number(chapter) < 50) assert.ok(page.includes(`href="genesis-${Number(chapter)+1}.html"`), `Génesis ${chapter}: falta capítulo siguiente`);
 }
 assert.ok(app.includes("publishedGenesis") && app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
 console.log("Validación correcta: Génesis 18–20 completos en estructura, con 89 versículos, notas, expedientes y navegación.");
@@ -192,7 +192,7 @@ for (const [chapter, expected] of Object.entries(batch21to23)) {
   assert.equal((page.match(/class="chapter-panel/g) || []).length, 3, `Génesis ${chapter}: deben existir tres apartados`);
   assert.ok(page.includes(`research/GENESIS-${chapter}.md`), `Génesis ${chapter}: falta expediente`);
   assert.ok(page.includes(`href="genesis-${Number(chapter)-1}.html"`), `Génesis ${chapter}: falta capítulo anterior`);
-  if (Number(chapter) < 23) assert.ok(page.includes(`href="genesis-${Number(chapter)+1}.html"`), `Génesis ${chapter}: falta capítulo siguiente`);
+  if (Number(chapter) < 50) assert.ok(page.includes(`href="genesis-${Number(chapter)+1}.html"`), `Génesis ${chapter}: falta capítulo siguiente`);
   assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), `Génesis ${chapter}: los títulos deben preceder al texto`);
 }
 assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
@@ -210,7 +210,7 @@ for (const [chapter, expected] of Object.entries(batch24to26)) {
   assert.ok(page.includes("research/GENESIS-" + chapter + ".md"), "Génesis " + chapter + ": falta enlace al expediente");
   assert.ok(readFileSync("research/GENESIS-" + chapter + ".md", "utf8").length > 100, "Génesis " + chapter + ": expediente vacío o ausente");
   assert.ok(page.includes("href=\"genesis-" + (Number(chapter)-1) + ".html\""), "Génesis " + chapter + ": falta capítulo anterior");
-  if (Number(chapter) < 26) assert.ok(page.includes("href=\"genesis-" + (Number(chapter)+1) + ".html\""), "Génesis " + chapter + ": falta capítulo siguiente");
+  if (Number(chapter) < 50) assert.ok(page.includes("href=\"genesis-" + (Number(chapter)+1) + ".html\""), "Génesis " + chapter + ": falta capítulo siguiente");
   assert.ok(page.indexOf("event-heading") < page.indexOf("class=\"verse\""), "Génesis " + chapter + ": títulos fuera de orden");
 }
 assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
@@ -228,7 +228,7 @@ for (const [chapter, expected] of Object.entries(batch27to30)) {
   assert.ok(page.includes("research/GENESIS-" + chapter + ".md"), "Génesis " + chapter + ": falta enlace al expediente");
   assert.ok(readFileSync("research/GENESIS-" + chapter + ".md", "utf8").length > 100, "Génesis " + chapter + ": expediente vacío o ausente");
   assert.ok(page.includes("href=\"genesis-" + (Number(chapter)-1) + ".html\""), "Génesis " + chapter + ": falta capítulo anterior");
-  if (Number(chapter) < 30) assert.ok(page.includes("href=\"genesis-" + (Number(chapter)+1) + ".html\""), "Génesis " + chapter + ": falta capítulo siguiente");
+  if (Number(chapter) < 50) assert.ok(page.includes("href=\"genesis-" + (Number(chapter)+1) + ".html\""), "Génesis " + chapter + ": falta capítulo siguiente");
   assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), "Génesis " + chapter + ": títulos fuera de orden");
 }
 assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
@@ -254,7 +254,7 @@ for (const [chapter, expected] of Object.entries(batch31to35)) {
   assert.ok(page.includes('data-panel="panel-text"') && page.includes('data-panel="panel-notes"') && page.includes('data-panel="panel-research"'), "Génesis " + chapter + ": faltan paneles independientes");
   assert.ok(page.includes('class="chapter-navigation"'), "Génesis " + chapter + ": falta navegación");
   assert.ok(page.includes('href="genesis-' + (Number(chapter)-1) + '.html"'), "Génesis " + chapter + ": falta capítulo anterior");
-  if (Number(chapter) < 35) assert.ok(page.includes('href="genesis-' + (Number(chapter)+1) + '.html"'), "Génesis " + chapter + ": falta capítulo siguiente");
+  if (Number(chapter) < 50) assert.ok(page.includes('href="genesis-' + (Number(chapter)+1) + '.html"'), "Génesis " + chapter + ": falta capítulo siguiente");
   else assert.ok(page.includes('aria-disabled="true"'), "Génesis 35 debe deshabilitar el siguiente capítulo");
   assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), "Génesis " + chapter + ": títulos fuera de orden");
 }
@@ -281,7 +281,7 @@ for (const [chapter, expected] of Object.entries(batch36to40)) {
   assert.ok(page.includes('data-panel="panel-text"') && page.includes('data-panel="panel-notes"') && page.includes('data-panel="panel-research"'), "Génesis " + chapter + ": faltan paneles independientes");
   assert.ok(page.includes('class="chapter-navigation"'), "Génesis " + chapter + ": falta navegación");
   assert.ok(page.includes('href="genesis-' + (Number(chapter)-1) + '.html"'), "Génesis " + chapter + ": falta capítulo anterior");
-  if (Number(chapter) < 40) assert.ok(page.includes('href="genesis-' + (Number(chapter)+1) + '.html"'), "Génesis " + chapter + ": falta capítulo siguiente");
+  if (Number(chapter) < 50) assert.ok(page.includes('href="genesis-' + (Number(chapter)+1) + '.html"'), "Génesis " + chapter + ": falta capítulo siguiente");
   else assert.ok(page.includes('aria-disabled="true"'), "Génesis 40 debe deshabilitar el siguiente capítulo");
   assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), "Génesis " + chapter + ": títulos fuera de orden");
 }
