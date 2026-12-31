@@ -67,6 +67,79 @@ https://cris.huji.ac.il/en/publications/genesis-2/
 - Hebrew University of Jerusalem. *Genesis*, critical edition of the Samaritan Pentateuch. https://cris.huji.ac.il/en/publications/genesis-2/
 - Tov, Emanuel. *Textual Criticism of the Hebrew Bible*. Obra de referencia para metodología y evaluación de testigos. Registro bibliográfico: https://scispace.com/papers/textual-criticism-of-the-hebrew-bible-zu3x572vx8
 
-## 6. Estado editorial
+
+## 7. Expediente textual — Génesis 1:1
+
+**Estado del expediente:** análisis lingüístico inicial; lectura textual provisional; traducción todavía no aprobada.
+
+### 7.1 Texto consonántico de referencia
+
+La forma consonántica presentada por la tradición masorética es:
+
+`בראשית ברא אלהים את השמים ואת הארץ`
+
+Transliteración orientativa: `brʾšyt brʾ ʾlhym ʾt hšmym wʾt hʾrṣ`.
+
+La forma vocalizada del Códice de Leningrado/WLC se presenta como:
+
+`בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ`
+
+La transcripción digital consultada y la comparación en Textorah muestran el mismo orden consonántico básico para MT y Pentateuco Samaritano en este versículo; la plataforma también presenta 4QGenᵇ y 4QGenᵍ como fragmentos con la secuencia correspondiente. Esta última información es una ayuda de localización, no sustituye la edición oficial de los manuscritos ni la inspección de fotografías y aparato de *Discoveries in the Judaean Desert*.
+
+- Comparación digital de testigos, Génesis 1:1: https://textorah.org/genesis/1/
+- Texto digital WLC: https://www.blueletterbible.org/sample/wlc/gen/1/1/
+- Edición crítica de Génesis 1–11 de Ronald S. Hendel: https://academic.oup.com/book/50213
+
+### 7.2 Análisis morfológico preliminar
+
+| Forma | Análisis inicial | Observación |
+|---|---|---|
+| בְּרֵאשִׁית | preposición בְּ + sustantivo רֵאשִׁית | La forma y su relación sintáctica con la cláusula siguiente son objeto de debate. |
+| בָּרָא | verbo ברא, Qal perfecto, 3.ª persona masculina singular | Su sujeto gramatical en la secuencia es אֱלֹהִים. No se debe imponer una acepción teológica al lexema sin análisis contextual. |
+| אֱלֹהִים | sustantivo de forma morfológica plural | Aquí concuerda con verbo singular; la forma aislada no determina por sí sola una traducción plural. |
+| אֵת | marcador del objeto directo definido | No tiene equivalente léxico obligatorio en español. |
+| הַשָּׁמַיִם | artículo + שָׁמַיִם | Sustantivo de forma dual/plural; su traducción contextual requiere considerar el uso bíblico. |
+| וְאֵת | conjunción וְ + marcador de objeto directo | Introduce el segundo objeto coordinado. |
+| הָאָרֶץ | artículo + אֶרֶץ | Segundo objeto coordinado. |
+
+Este cuadro es una primera segmentación de trabajo, no un análisis morfológico completo de todos los matices.
+
+### 7.3 Problema sintáctico de בְּרֵאשִׁית
+
+La discusión principal no consiste simplemente en una letra distinta del texto consonántico, sino en cómo entender la forma inicial y su relación con el resto de 1:1–3.
+
+Se deben mantener abiertas, como mínimo, estas líneas de análisis:
+
+1. **Lectura tradicional como cláusula principal:** entiende la expresión inicial como referencia temporal absoluta y considera que el versículo presenta una afirmación completa.
+2. **Lectura dependiente o constructa:** entiende רֵאשִׁית como una forma en relación constructa y vincula la frase con la acción verbal que sigue, lo que puede producir una estructura temporal subordinada o una construcción compleja.
+3. **Análisis discursivos alternativos:** estudian la relación de 1:1 con 1:2 y 1:3 sin reducir la cuestión a una elección de traducción aislada.
+
+Robert D. Holmstedt estudia la gramática de בְּרֵאשִׁית y la sintaxis de 1:2; su artículo concluye que existen dos análisis lingüísticamente plausibles y cuestiona que la traducción tradicional se derive automáticamente de la gramática. Esto es una tesis académica argumentada, no un consenso que deba darse por demostrado.
+
+- Holmstedt, “The Syntax of Genesis 1:1–3” (2022): https://doi.org/10.25159/2663-6573/11647
+- Holmstedt, “The Restrictive Syntax of Genesis i 1” (2008): https://www.thehebrewcafe.com/articles/cook-holmstedt-articles/Holmstedt_GenesisRelative_VT2008.pdf
+- Strawn, “bĕ-rēʾšît, ‘With Wisdom,’ in Genesis 1.1 (MT)” (2022), presenta otra propuesta interpretativa sobre la vocalización masorética: https://doi.org/10.1177/03090892211032244
+
+### 7.4 Evidencia de la Septuaginta
+
+La forma griega transmitida en la comparación consultada comienza `Ἐν ἀρχῇ ἐποίησεν ὁ Θεός`. Esta correspondencia muestra que el traductor griego entendió la expresión inicial como una frase temporal y tradujo ברא con ἐποίησεν. Sin embargo:
+
+- La Septuaginta es una traducción antigua y un testigo indirecto de su Vorlage hebrea.
+- Su frase griega no demuestra por sí sola qué vocalización hebrea exacta leyó el traductor.
+- La ausencia del artículo griego antes de ἀρχῇ debe analizarse en el marco de la sintaxis griega y de la técnica del traductor; no basta por sí sola para resolver la sintaxis hebrea.
+- Hendel defiende que la Septuaginta merece un peso textual significativo en Génesis 1–11 y propone una evaluación crítica más amplia de sus lecturas. Su planteamiento debe ponderarse frente a otros estudios, no convertirse en regla automática.
+
+Referencia: Hendel, *The Text of Genesis 1–11: Textual Studies and Critical Edition*, Oxford University Press, especialmente su discusión metodológica y la sección de Génesis 1:1–2:4: https://academic.oup.com/book/50213
+
+### 7.5 Resultado provisional
+
+- **Texto consonántico:** no se ha documentado en esta revisión una variante léxica sustantiva en la secuencia principal de 1:1 entre los testigos mostrados por la comparación digital.
+- **Vocalización y sintaxis:** existe una discusión académica real sobre בְּרֵאשִׁית y su función dentro de 1:1–3.
+- **Traducción:** no se selecciona todavía una redacción española definitiva. Una traducción no debe ocultar una decisión sintáctica debatida como si fuera una certeza puramente léxica.
+- **Confianza:** alta para la secuencia consonántica de referencia en los testigos consultados; moderada para el resumen de la evidencia fragmentaria hasta cotejar las ediciones oficiales; abierta para la decisión sintáctica y traductológica.
+- **Pendiente:** consultar directamente el aparato de Hendel y las ediciones críticas relevantes; comprobar los datos de Qumrán en las publicaciones oficiales; documentar la tradición de lectura samaritana; completar el análisis de 1:2–3 antes de fijar la sintaxis del conjunto.
+
+
+## 8. Estado editorial
 
 **Investigación documental preliminar.** No equivale a capítulo traducido, texto establecido ni revisión académica final. Las referencias y datos bibliográficos deben verificarse de nuevo al preparar el aparato crítico completo.
