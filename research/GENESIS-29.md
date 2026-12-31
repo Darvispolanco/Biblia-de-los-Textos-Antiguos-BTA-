@@ -1,0 +1,52 @@
+# Investigación textual y lingüística — Génesis 29
+
+**Proyecto:** Biblia de los Textos Antiguos (BTA)  
+**Versión:** borrador de trabajo 0.1  
+**Estado:** provisional; colación crítica completa y revisión externa independiente pendientes.
+
+## 1. Alcance y método
+Traducción de trabajo desde el hebreo. No se emplean traducciones españolas como fuente, base, autoridad ni comparador. El Texto Masorético digital sirve como testigo de consulta, no como equivalente a un manuscrito autógrafo ni como único testigo. Se contrastan las alineaciones disponibles de Septuaginta y Pentateuco Samaritano; no se reconstruyen lecturas ausentes.
+
+## 2. Estructura narrativa
+- 1–14: Jacob encuentra a Raquel junto al pozo.
+- 15–20: El acuerdo de trabajo por Raquel.
+- 21–30: Labán engaña a Jacob y entrega a sus dos hijas.
+- 31–35: Los primeros hijos de Lea.
+
+## 3. Decisiones lingüísticas
+- 29:1 — וַיִּשָּׂא יַעֲקֹב רַגְלָיו. Idioma de marcha: literalmente «levantó sus pies». La traducción conserva la idea de ponerse en camino.
+- 29:2 — בְּאֵר. Pozo. La gran piedra forma parte del escenario social y laboral descrito.
+- 29:3 — וְהִשְׁקוּ. «Daban de beber». El texto describe una práctica compartida por los pastores.
+- 29:6 — שָׁלוֹם. Pregunta por el bienestar o estado de Labán; «¿Está bien?» es contextual.
+- 29:7 — עֵת הֵאָסֵף הַמִּקְנֶה. «Hora de reunir el ganado». La indicación se refiere al ciclo de pastoreo.
+- 29:10 — וַיָּגֶל. Verbo de retirar/hacer rodar la piedra; el relato resalta la acción de Jacob.
+- 29:11 — וַיִּשָּׁק. Besar. El llanto expresa emoción, sin que el narrador explique exhaustivamente su causa.
+- 29:12 — אֲחִי אָבִיהָ. Expresión de parentesco: «pariente de su padre»; se evita entenderla como hermano literal de Labán.
+- 29:14 — עֶצֶם וּבָשָׂר. «Hueso y carne», fórmula de parentesco estrecho.
+- 29:17 — רַכּוֹת. Puede significar delicados, tiernos o débiles en relación con los ojos de Lea; la expresión es ambigua y no se interpreta como defecto físico.
+- 29:17 — יְפַת־תֹּאַר וִיפַת מַרְאֶה. Fórmula de apariencia agradable aplicada a Raquel; no se amplifica con criterios estéticos modernos.
+- 29:20 — כְּיָמִים אֲחָדִים. «Como unos pocos días». Comparación temporal que expresa el afecto de Jacob.
+- 29:21 — הָבָה אֶת־אִשְׁתִּי. «Dame a mi mujer». La expresión se traduce directamente sin añadir ceremonia jurídica.
+- 29:23 — וַיָּבֵא אֹתָהּ אֵלָיו. El sujeto implícito es Labán; el texto no describe cada detalle de la ceremonia.
+- 29:24 — זִלְפָּה. Nombre de la sierva de Lea; se conserva transliterado.
+- 29:25 — וְהִנֵּה־הִוא לֵאָה. «Y resultó que era Lea». La sorpresa de Jacob constituye el punto del engaño.
+- 29:26 — לֹא־יֵעָשֶׂה כֵן בִּמְקוֹמֵנוּ. «No se acostumbra así en nuestro lugar». Se presenta como explicación de Labán, no como ley universal.
+- 29:27 — שְׁבֻעַ זֹאת. «Completa la semana de esta». La referencia es al período de celebración nupcial.
+- 29:30 — וַיֶּאֱהַב גַּם־אֶת־רָחֵל מִלֵּאָה. La construcción expresa que Jacob amó a Raquel más que a Lea; se evita borrar la comparación.
+- 29:31 — שְׂנוּאָה. Literalmente «odiada», pero en el contraste narrativo puede expresar menor amor o rechazo comparativo. Se traduce «menos amada» con nota.
+- 29:32 — רְאוּבֵן. El nombre se relaciona en el relato con «ha visto» (רָאָה) y con la aflicción de Lea; se conserva el juego explicativo.
+- 29:33 — שִׁמְעוֹן. Relacionado narrativamente con «ha oído» (שָׁמַע).
+- 29:34 — לֵוִי. El relato vincula el nombre con la expectativa de que el marido se una a Lea.
+- 29:35 — יְהוּדָה. El nombre se enlaza con la alabanza a YHWH, mediante el verbo אוֹדֶה.
+
+## 4. Testigos y recursos de consulta
+- Recurso de comparación para este capítulo: https://textorah.org/genesis/29/
+- Texto masorético digital (WLC): https://www.blueletterbible.org/wlc/gen/29/
+- La alineación entre testigos es una herramienta de localización; no sustituye la colación de manuscritos, la crítica externa ni la evaluación interna.
+- No se atribuyen variantes a Qumrán si no se identifica fragmento y cobertura.
+
+## 5. Estado editorial
+- Versículos: 35.
+- Secciones narrativas: 4.
+- Notas: 24.
+- Borrador público 0.1. No es edición crítica final ni traducción certificada.
