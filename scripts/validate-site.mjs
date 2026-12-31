@@ -129,3 +129,17 @@ for (const [chapter, expected] of Object.entries(additionalGenesis)) {
   assert.ok(page.includes("panel-notes") && page.includes("panel-research"), `Génesis ${chapter}: faltan apartados independientes`);
   assert.ok(page.includes(`research/GENESIS-${chapter}.md`), `Génesis ${chapter}: falta el expediente de investigación`);
 }
+
+
+const laterGenesis = {
+  11: { verses: 32, sections: 4 },
+  12: { verses: 20, sections: 4 },
+  13: { verses: 18, sections: 3 }
+};
+for (const [chapter, expected] of Object.entries(laterGenesis)) {
+  const page = readFileSync(`genesis-${chapter}.html`, "utf8");
+  assert.equal((page.match(/class="verse"/g) || []).length, expected.verses, `Génesis ${chapter}: número de versículos incorrecto`);
+  assert.equal((page.match(/class="event-heading"/g) || []).length, expected.sections, `Génesis ${chapter}: secciones incorrectas`);
+  assert.ok(page.includes("panel-notes") && page.includes("panel-research"), `Génesis ${chapter}: faltan pestañas`);
+  assert.ok(page.includes(`research/GENESIS-${chapter}.md`), `Génesis ${chapter}: falta expediente`);
+}
