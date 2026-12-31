@@ -1,0 +1,42 @@
+# Investigación textual y lingüística — Génesis 25
+
+**Proyecto:** Biblia de los Textos Antiguos (BTA)  
+**Versión:** borrador de trabajo 0.1  
+**Estado:** borrador; colación crítica completa pendiente.
+
+## 1. Alcance
+Traducción provisional desde el hebreo. No se emplean traducciones españolas como fuente, base, autoridad o comparador. La forma masorética digital es punto de partida, no único testigo.
+
+## 2. Estructura
+- 1–11: Queturá y la muerte de Abraham.
+- 12–18: Descendencia de Ismael.
+- 19–26: Nacimiento de Esaú y Jacob.
+- 27–34: Venta de la primogenitura.
+
+## 3. Decisiones lingüísticas
+- 25:1 — וַיֹּסֶף: construcción narrativa «tomó otra mujer»; la cronología exacta no queda fijada.
+- 25:5–6 — מַתָּנֹת: regalos/dádivas, diferenciados de la herencia principal.
+- 25:6 — פִּילַגְשִׁים: categoría doméstica antigua, no idéntica automáticamente a categorías jurídicas modernas.
+- 25:8 — וַיִּגְוַע וַיָּמָת: dos verbos coordinados que se conservan.
+- 25:8 — וַיֵּאָסֶף אֶל־עַמָּיו: fórmula funeraria, no una descripción dogmática del más allá.
+- 25:12 — תּוֹלְדֹת: fórmula genealógica/estructural.
+- 25:18 — נָפְלָה: final difícil, con interpretación geográfica discutida.
+- 25:21 — וַיֶּעְתַּר: súplica insistente.
+- 25:22 — וַיִּתְרֹצֲצוּ: movimiento intenso; «se empujaban» es provisional.
+- 25:23 — רַב יַעֲבֹד צָעִיר: inversión de precedencia entre mayor y menor.
+- 25:25–26 — אַדְמוֹנִי, עֵקֶב: rasgos narrativos vinculados a los nombres Edom y Jacob.
+- 25:27 — תָּם: campo semántico de integridad, sencillez o tranquilidad; se deja abierta la discusión.
+- 25:30 — repetición de הָאָדֹם para el guiso rojizo y el nombre Edom.
+- 25:31–34 — בְּכֹרָה: derecho de primogenitura; וַיִּבֶז expresa desprecio o falta de valoración.
+
+## 4. Testigos y fuentes
+- Textorah, Génesis 25: https://textorah.org/genesis/25/ . Presenta alineación del MT y LXX y columnas para el Pentateuco Samaritano y materiales del desierto de Judea cuando están disponibles. La página indica que las filas siguen la numeración masorética y que la alineación no implica identidad de numeración en todos los testigos.
+- Ad Fontes Library, Génesis 25: https://adfonteslibrary.org/genesis-25-polyglot
+- WLC, Génesis 25: https://www.blueletterbible.org/wlc/gen/25/
+- No se atribuye una variante a Qumrán sin fragmento y cobertura identificados.
+
+## 5. Estado
+- Versículos: 34.
+- Secciones: 4.
+- Notas: 25.
+- Borrador 0.1; colación crítica y revisión externa independiente pendientes.
