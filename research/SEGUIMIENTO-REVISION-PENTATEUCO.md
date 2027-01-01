@@ -322,3 +322,7 @@ Se creó el expediente `research/CONSOLIDADO-CRITICO-GENESIS-01-50.md`, que reú
 - Para 4QGenᵏ, fragmento 4, p. 78, el editor declara imposible determinar por reconstrucción si 2:2 decía «séptimo» o «sexto». El testigo no decide esta variante.
 - Corrección de referencia: lámina XII de DJD, no «lámina 393»; 393 es la placa fotográfica PAM/IAA. La numeración fotográfica no equivale a la numeración editorial de fragmentos.
 - Aparato documental ampliado en GENESIS-01-09-02-02-EXPEDIENTE-CRITICO.md. Inspección visual directa y transcripción diplomática propia pendientes; no se declara cerrado el cotejo paleográfico. Sin cambios al texto bíblico.
+
+### Rectificación de referencia bibliográfica — 4QGenᵏ
+
+El inventario de *The Dead Sea Scrolls Study Edition*, pp. 242–243, ubica 4QGenʰ¹ (4Q8) en DJD XII, lámina XII, y 4QGenᵏ (4Q10) en lámina XIII. La placa fotográfica PAM 43.008 / ROC 393 no es una lámina editorial. Se corrige la referencia anterior a la lámina XII para 4QGenᵏ. La inspección visual independiente y la colación integral de Génesis permanecen pendientes; no se aprueba el libro por esta corrección. Fuente: https://superbook.org/AUDIOBOOK/SECRET/The_Dead_Sea_Scrolls_Study_Edition.pdf#page=268
