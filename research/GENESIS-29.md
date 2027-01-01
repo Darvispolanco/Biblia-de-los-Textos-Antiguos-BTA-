@@ -65,3 +65,17 @@ No se modifica el texto principal. La colación de SP, LXX, Peshitta y testigos 
 ### Fuentes añadidas
 - Texto hebreo WLC, Génesis 29: https://www.blueletterbible.org/wlc/gen/29/
 - Léxicos académicos de רַךְ y רַכּוֹת pendientes de consulta directa; no se cierra la decisión semántica.
+
+
+## 7.6. Colación adicional — Génesis 29:9 (01-01-2027)
+
+### 7.6.1. Identificación de Raquel
+En el MT, la cláusula nombra a רָחֵל y dice que llega con el rebaño de su padre; la frase «hija de Labán» no aparece en la forma hebrea cotejada en este versículo. La LXX explicita ἡ θυγάτηρ Λάβαν («la hija de Labán»), mientras Onkelos y la Vulgata no reproducen esa expansión en la misma posición. La adición griega puede ser aclaración contextual, pero no se debe clasificar como lectura de una Vorlage hebrea sin aparato y evidencia adicional.
+
+### 7.6.2. Estructura de versificación
+La comparación digital señala que la Vulgata distribuye varias frases a través de límites de versículos masoréticos en este capítulo. Es una diferencia de segmentación editorial/versificación, no una variante de contenido del hebreo. No trasladar límites de versículo de una tradición a otra sin registrar el sistema utilizado.
+
+### 7.6.3. Decisión
+No se añade «hija de Labán» al texto principal. Registrar la explicitación griega como variante de versión de origen no resuelto; revisar el aparato crítico de Göttingen y los manuscritos griegos antes de clasificarla como variante interna de la LXX.
+
+**Fuente de cotejo:** Ad Fontes, Génesis 29:9 y nota de versificación: https://adfonteslibrary.org/genesis-29
