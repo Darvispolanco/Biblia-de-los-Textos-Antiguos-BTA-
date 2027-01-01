@@ -36,3 +36,18 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 ## 5. Límites
 
 Este documento registra decisiones de traducción y problemas abiertos; no equivale a una colación completa de manuscritos. Los nombres propios, medidas, cargos administrativos y términos de flora o productos comerciales pueden requerir revisión especializada. La traducción se publica en primera edición 1.0.
+
+
+## 6. Cotejo crítico complementario — lote 41–50 (01-01-2027)
+
+### Génesis 41:43 — אַבְרֵךְ
+La voz es un hápax en este contexto y su etimología no está resuelta. Se han propuesto una orden semítica relacionada con ברך («arrodillarse/rendir homenaje»), expresiones egipcias de llamada o atención y un título relacionado con el acadio *abarakku*. La Septuaginta no ofrece aquí una equivalencia que permita decidir entre ellas. No se debe presentar «¡arrodíllense!» ni una etimología egipcia como certeza. Mantener transliteración o traducción señalada como provisional hasta una revisión filológica especializada.
+
+### Génesis 41:45 — צָפְנַת פַּעְנֵחַ y אָסְנַת
+El significado del nombre egipcio de José sigue discutido; las propuestas modernas no son consenso. La etimología de Asenat tampoco debe deducirse únicamente del nombre. Mantener ambos nombres propios sin introducir una traducción etimológica en el texto.
+
+**Estado:** análisis léxico parcial; cotejo de manuscritos y versiones antiguas pendiente. No se modifica el texto publicado.
+
+## 7. Fuentes complementarias
+- NET Bible, notas a Génesis 41:25–57: https://classic.net.bible.org/passage.php?mode=print&passage=gen+41%3A25-57
+- *Encyclopaedia Judaica*, «Abrech» (Jeffrey Howard Tigay): https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/abrech
