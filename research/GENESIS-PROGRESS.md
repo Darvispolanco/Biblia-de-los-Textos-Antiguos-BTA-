@@ -270,3 +270,12 @@ En la segunda lectura del expediente se corrigieron dos etiquetas:
 - Génesis 8:20: וַיַּעַל se corrige a hifil wayyiqtol, no qal.
 
 Las demás formas ambiguas permanecen señaladas para verificación. Esta revisión interna es un control de consistencia, no una aprobación externa ni un cierre definitivo.
+
+
+### Auditoría de traducción aplicada — Génesis 9:20 y 10:5
+
+Se comparó la primera pasada morfológica con el texto de los capítulos y se corrigieron dos expresiones en la rama de revisión:
+- **Génesis 9:20:** «Noé comenzó a cultivar el suelo y plantó una viña» se ajustó a «Noé, hombre del suelo, comenzó a plantar una viña», para no convertir la caracterización nominal אִישׁ הָאֲדָמָה en un verbo de labranza que no aparece en hebreo.
+- **Génesis 10:5:** «se poblaron las costas» se corrigió a «se separaron las islas», porque נִפְרְדוּ deriva de פרד («separarse/dividirse»), no de un verbo de poblar.
+
+Los cambios se aplicaron únicamente en `genesis-9.html` y `genesis-10.html` de `review/cotejo-critico-pentateuco`; no se publicaron en `main`. El expediente explica la base lingüística y deja abierta la alternativa «regiones costeras» para אִיֵּי según el contexto geográfico.
