@@ -925,3 +925,18 @@ En 7:1 el texto masorético presenta יהוה y el samaritano אלהים; en 7:9
 Se contrastaron las lecturas mediante la discusión de Hutzli y los textos paralelos accesibles de 7:9. La información del samaritano y la Peshitta procede aquí del informe publicado, no de inspección independiente de sus manuscritos. No se atribuye a Qumrán una lectura no comprobada. Se mantiene pendiente la consulta del aparato completo de las ediciones críticas.
 
 Fuentes: Jürg Hutzli, The Origins of P, sección 3.2, «Significant Differences between the Main Textual Witnesses» (2023), DOI 10.1628/978-3-16-161641-9; Ad Fontes Library, Genesis 7:9, textos paralelos. La propuesta sobre desarrollo literario de los estratos es una hipótesis distinta de la constatación de las variantes.
+
+
+## 37. Cronología de las aguas — control de 7:11; 8:4–5, 13–14
+
+La comparación cronológica distingue el texto bíblico de la reelaboración de 4Q252 (comentario de Génesis), que no es un manuscrito continuo de Génesis.
+
+- 7:11: MT y SP, día 17 del segundo mes; LXX, día 27. 4Q252 sitúa el inicio el día 17, en su propia exposición.
+- 8:4: MT, día 17 del séptimo mes; LXX, día 27. La cronología de 4Q252 no debe equipararse sin más a una copia del versículo: distingue el final de los 150 días y el reposo del arca.
+- 8:5: MT, día 1 del décimo mes; LXX, día 1 del undécimo mes.
+- 8:13: MT y LXX coinciden en el día 1 del primer mes para el secado de las aguas y la retirada de la cubierta.
+- 8:14: MT y LXX, día 27 del segundo mes; 4Q252 sitúa el secado y la salida en el día 17. La fecha de salida no se expresa explícitamente en Génesis.
+
+La secuencia del MT se conserva en el texto de trabajo. La coincidencia de 4Q252 con algunas fechas no demuestra por sí sola que reproduzca una forma anterior de Génesis: puede intervenir una interpretación calendárica. Las reconstrucciones de un calendario de 364 días y las hipótesis de error de copia son propuestas que deben distinguirse de los datos transmitidos. No se ha inspeccionado aquí el manuscrito ni el aparato completo de las ediciones críticas.
+
+Fuentes consultadas: J. T. A. G. M. van Ruiten, estudio de la narración del diluvio en MT, LXX y Jubileos; Krzysztof Napora, «The Chronology in the Flood Narrative (Gen 6–9)», tabla comparativa; discusión de 4Q252 en Harvard Theological Review, «A Response to the Alleged Fallacy of Jaubert’s Hypothesis». Se emplean como informes secundarios; las fechas de 4Q252 no se etiquetan como variantes directas del texto de Génesis.
