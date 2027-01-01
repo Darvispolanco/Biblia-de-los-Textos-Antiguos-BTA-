@@ -261,3 +261,12 @@ Se registran formas verbales, participios, infinitivos, estados constructos, con
 **Límites:** primera pasada morfológica, no aprobación lingüística definitiva; no equivale a colación exhaustiva con BHQ, Göttingen, edición crítica mayor del SP ni DJD. No se modificó el texto público.
 
 **Estado formal:** 0/5 capítulos certificados como definitivos. La siguiente fase es una segunda pasada de control filológico y cotejo de cada decisión con las ediciones primarias disponibles.
+
+
+### Control de calidad de la primera pasada morfológica
+
+En la segunda lectura del expediente se corrigieron dos etiquetas:
+- Génesis 8:17: las formas coordinadas וְשָׁרְצוּ, וּפָרוּ, וְרָבוּ no se clasifican como imperfectos; se registran como formas perfectas con waw en secuencia exhortativa/continuativa.
+- Génesis 8:20: וַיַּעַל se corrige a hifil wayyiqtol, no qal.
+
+Las demás formas ambiguas permanecen señaladas para verificación. Esta revisión interna es un control de consistencia, no una aprobación externa ni un cierre definitivo.
