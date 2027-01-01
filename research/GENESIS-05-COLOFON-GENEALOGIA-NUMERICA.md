@@ -83,3 +83,42 @@ Las cifras de edad al engendrar a Noé divergen: MT 182, SP 53 y LXX 188. La vid
 ## 7. Dictamen
 
 Este expediente mejora la documentación de Génesis 5 y fija una corrección numérica importante: SP Lamec 53, no 63. También muestra que Matusalén y Lamec no pueden resolverse con una regla aritmética simple. **Génesis 5 sigue sin estar cerrado como cotejo crítico definitivo**: faltan los aparatos primarios completos, la verificación manuscrita y la revisión lingüística integral.
+
+
+## 8. Estructura genealógica y excepciones narrativas — Génesis 5:1–32
+
+La lectura literaria debe mantenerse separada de la colación de cifras. Michaela Bauks describe la genealogía de Génesis 5 como una secuencia de diez generaciones de Adán a Noé, con un patrón de tres componentes: (a) noticia de nacimiento y edad del padre, (b) años vividos después del nacimiento y mención de otros hijos, (c) resumen de vida y fórmula de muerte. Bauks también identifica expansiones narrativas en Adán (5:1–3), Enoc (5:22–24) y Noé (5:29), y advierte que la lista presenta cierta fluidez formal.
+
+Fuente: Michaela Bauks, “Intratextual Exegesis in the Primeval History – the Literary Function of the Genealogies in View of the Formation of Gen 1–11”, *Zeitschrift für die alttestamentliche Wissenschaft* 131/2 (2019), pp. 177–193, especialmente pp. 180–181. https://doi.org/10.1515/zaw-2019-2001.
+
+### 5:1–3 — אדם, תולדות y semejanza
+
+La fórmula ספר תולדת אדם abre la genealogía y el texto vuelve a relacionar la humanidad con la creación de Génesis 1:26–28. En 5:2 אדם funciona como designación colectiva; en 5:3 aparece como nombre propio en el desarrollo genealógico. La secuencia «semejanza/imagen» debe conservarse sin convertirla en una explicación antropológica añadida. Bauks observa la relación intratextual entre 1:26–28 y 5:1–3.
+
+**Revisión BTA pendiente:** cotejar el orden y la forma de צֶלֶם / דְּמוּת y sus sufijos en el texto hebreo, revisar si la versión española conserva el paralelismo y evitar que una paráfrasis borre la distinción léxica.
+
+### 5:22–24 — Enoc como excepción a la fórmula
+
+En la secuencia genealógica ordinaria aparece la fórmula de muerte וַיָּמֹת («y murió»). Enoc no recibe esa fórmula: 5:22 y 5:24 repiten וַיִּתְהַלֵּךְ חֲנוֹךְ אֶת־הָאֱלֹהִים («Enoc caminó con Dios»), y 5:24 añade וְאֵינֶנּוּ כִּי־לָקַח אֹתוֹ אֱלֹהִים («y ya no estaba, porque Dios lo tomó»). La ausencia de וַיָּמֹת en su caso es una diferencia literaria del propio pasaje, no una variante textual que deba “corregirse” para uniformar la lista.
+
+**Decisión de traducción:** conservar la repetición de «caminó con Dios» y la expresión «ya no estaba/no se hallaba», según el análisis sintáctico final. No sustituirla por una afirmación explícita de muerte ni añadir detalles narrativos que el hebreo no expresa.
+
+El número total de 365 años (5:23) es dato textual. Su posible relación simbólica con el año solar aparece en la historia de interpretación, pero no se debe insertar esa explicación en la traducción como si fuera el significado explícito del versículo.
+
+### 5:29 — נֹחַ y נָחַם
+
+La explicación del nombre de Noé contiene un juego de sonido/raíz en torno a נֹחַ y יְנַחֲמֵנוּ, que no son formas idénticas. El texto vincula el nombre con el consuelo/alivio respecto del trabajo y el esfuerzo de las manos, a causa del suelo maldecido. La traducción debe preservar la explicación etiológica sin forzar una equivalencia etimológica exacta entre el nombre y el verbo.
+
+### 5:32 — estructura segmentada
+
+La genealogía pasa de la cadena lineal padre-hijo a la mención de los tres hijos de Noé: Sem, Cam y Jafet. Bauks señala que esta segmentación final anticipa la continuación de la genealogía de Noé en 6:10 y otros pasajes. No se debe imponer un orden de nacimiento de los tres nombres que el versículo no declara inequívocamente.
+
+## 9. Implicaciones para la revisión lingüística
+
+- Revisar de manera consistente las fórmulas וַיְחִי, אַחֲרֵי הוֹלִידוֹ, וַיּוֹלֶד, וַיִּהְיוּ כָּל־יְמֵי y וַיָּמֹת.
+- Distinguir «engendró» de «nació»: el hebreo presenta la acción del padre en estas fórmulas.
+- Conservar la diferencia entre la fórmula normal de muerte y la excepción de Enoc.
+- Analizar por separado los nombres propios, los juegos etimológicos y las expansiones literarias.
+- No utilizar tradiciones posteriores sobre Enoc como si fueran parte del texto hebreo de Génesis 5.
+
+**Estado:** esta ampliación aporta análisis literario y lingüístico de la estructura, pero no cierra la revisión versículo por versículo ni sustituye el cotejo manuscrito.
