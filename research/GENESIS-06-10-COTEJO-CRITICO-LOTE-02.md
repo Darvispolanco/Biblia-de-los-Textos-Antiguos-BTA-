@@ -107,7 +107,7 @@ Fuente: https://adfonteslibrary.org/genesis-10.
 1. Se conserva la distinción entre variantes manuscritas, diferencias de traducción y problemas de interpretación.
 2. Se precisa que «siete parejas» en Génesis 7:2–3 es una explicitación contextual de שִׁבְעָה שִׁבְעָה.
 3. Se evita presentar la LXX de Génesis 8:7 como prueba de una Vorlage distinta sin corroboración hebrea.
-4. Se conserva la lectura hebrea de MT en Génesis 10:4 y se documenta Rodanim/rodios sin forzar una identificación geográfica.
+4. Se conserva provisionalmente «Rodanim» en el texto de trabajo de Génesis 10:4; «Dodanim» queda registrado como lectura MT y ambas formas permanecen en el aparato, sin forzar una identificación geográfica.
 5. Se conserva la línea MT de Génesis 10:24 y se documenta la inserción de Cainán en LXX.
 6. No se introducen variantes no verificadas para Génesis 6, 7 o 9.
 
