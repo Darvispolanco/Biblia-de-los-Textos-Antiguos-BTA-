@@ -57,3 +57,17 @@ La coordinación «Dios de Abraham y dios de Najor» debe conservarse como está
 ## 7. Fuentes complementarias
 - NET Bible, notas de Génesis 31:19, 30, 32 y 53: https://classic.net.bible.org/verse.php?book=Gen&chapter=31&tab=commentaries&verse=19
 - M. Greenberg, «Another Look at Rachel’s Theft of the Teraphim», *Journal of Biblical Literature* 81 (1962), 239–248 (referencia bibliográfica citada en NET; texto íntegro no consultado en esta revisión).
+
+
+## 8. Colación adicional — Génesis 31:47 (01-01-2027)
+
+### 8.1. יְגַר שָׂהֲדוּתָא / גַּלְעֵד
+El propio relato contrasta la designación aramea que Labán da al montón con la designación hebrea de Jacob. La LXX no translitera estos nombres, sino que ofrece equivalentes griegos de «montón/testimonio»; la Vulgata explicita que cada uno lo llamó según su propia lengua. Onkelos y la Peshitta conservan la forma aramea, mientras la tradición de Jacob conserva גַּלְעֵד. La diferencia es deliberadamente lingüística y narrativa, no evidencia de dos relatos incompatibles ni de una variante consonántica entre manuscritos.
+
+### 8.2. Alcance
+La fuente digital consultada presenta siete columnas y declara que la transcripción del Pentateuco Samaritano para Génesis 20–50 todavía no está completada; por tanto, no se atribuye aquí una lectura samaritana. Su aparato hebreo de Kennicott también está en preparación, así que no se afirma una colación manuscrita exhaustiva.
+
+### 8.3. Decisión
+Conservar las dos formas lingüísticas en el texto y explicar su correspondencia en nota. No normalizar una a la otra ni usar la traducción griega como sustituto de las formas hebrea y aramea.
+
+**Fuente:** Ad Fontes, Génesis 31:47, MT/LXX/Onkelos/Pseudo-Jonathan/Vulgata/Peshitta/Saadia: https://adfonteslibrary.org/genesis-31-polyglot
