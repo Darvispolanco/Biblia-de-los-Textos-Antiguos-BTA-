@@ -54,3 +54,17 @@ El texto introduce al personaje como אִישׁ («hombre») y solo después des
 
 ## 7. Fuentes complementarias
 - JPS/Sefaria, Génesis 32 y nota sobre la numeración alternativa 31:55: https://www.sefaria.org/Genesis.32?lang=bi
+
+
+## 8. Colación adicional — Génesis 32:32 (01-01-2027)
+
+### 8.1. גִּיד הַנָּשֶׁה
+El MT presenta «el nervio/tendón de la cadera» sin nombrar un ángel en la explicación etiológica final. La LXX, en su forma griega difundida, inserta ὁ ἄγγελος («el ángel») en la referencia al toque de la cadera; la Vulgata y Onkelos no presentan ese sustantivo en el mismo punto. La adición griega puede explicitar la identificación del personaje desarrollada en la escena, pero no debe retrovertirse como lectura hebrea sin testimonio hebreo independiente.
+
+### 8.2. Léxico anatómico
+La LXX interpreta el referente como νεῦρον («nervio/tendón») y explica que quedó entumecido; la Vulgata usa nervus y Onkelos una expresión aramea equivalente. Estas versiones confirman la antigua comprensión anatómica general, pero no identifican con certeza una estructura anatómica moderna concreta. Mantener una traducción prudente y una nota de incertidumbre.
+
+### 8.3. Decisión
+No se modifica el texto principal ni se añade «ángel» al hebreo. La expansión griega se registra como diferencia de versión, con su origen textual abierto.
+
+**Fuentes:** Ad Fontes, Génesis 32:32 y Polyglot: https://adfonteslibrary.org/genesis-32-polyglot ; https://adfonteslibrary.org/genesis-32-workspace
