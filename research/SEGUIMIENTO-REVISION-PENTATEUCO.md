@@ -326,3 +326,7 @@ Se creó el expediente `research/CONSOLIDADO-CRITICO-GENESIS-01-50.md`, que reú
 ### Rectificación de referencia bibliográfica — 4QGenᵏ
 
 El inventario de *The Dead Sea Scrolls Study Edition*, pp. 242–243, ubica 4QGenʰ¹ (4Q8) en DJD XII, lámina XII, y 4QGenᵏ (4Q10) en lámina XIII. La placa fotográfica PAM 43.008 / ROC 393 no es una lámina editorial. Se corrige la referencia anterior a la lámina XII para 4QGenᵏ. La inspección visual independiente y la colación integral de Génesis permanecen pendientes; no se aprueba el libro por esta corrección. Fuente: https://superbook.org/AUDIOBOOK/SECRET/The_Dead_Sea_Scrolls_Study_Edition.pdf#page=268
+
+### Avance de cotejo — Gn 4:8
+
+Ampliado research/GENESIS-4.md con contraste bibliográfico de MT, SP y versiones antiguas. SP contiene נלכה השדה; la lectura breve del MT y la expansión de las versiones requieren evaluación de transmisión. 4QGenᵇ no conserva el discurso. Se mantiene provisionalmente el texto breve sin declarar prioridad demostrada. Pendiente cotejo directo de ediciones críticas y revisión integral del capítulo; no se ha aprobado el libro.
