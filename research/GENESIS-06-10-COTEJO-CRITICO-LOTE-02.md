@@ -890,3 +890,15 @@ Se registra por separado la dificultad del referente de «ella es la gran ciudad
 **Fuentes de contraste:** el texto hebreo y las versiones paralelas de Génesis 10:11 en Tanakh.info/Sefaria; la discusión de alternativas en AlHaTorah; Douglas Petrovich, «Identifying Nimrod of Genesis 10 with Sargon of Akkad by Exegetical and Archaeological Means», *JETS* 56/2 (2013), pp. 273–305. Petrovich documenta la lectura de destino como opción y reconoce la dificultad gramatical de la falta de preposición; su propuesta histórica general no se adopta como criterio textual de BTA.
 
 **Estado:** corrección sintáctica aplicada en el texto de trabajo; el análisis de 10:11 no se considera cerrado hasta contrastar el comentario de BHQ y los testigos/versiones primarios de forma directa.
+
+
+## 34. Validación estructural de los capítulos HTML
+
+La inspección estructural detectó un cierre duplicado de la etiqueta <main> al final de genesis-8.html, genesis-9.html y genesis-10.html. Se retiró el cierre sobrante en los tres archivos. La revisión posterior comprobó balance de etiquetas y recuento de versículos:
+- Génesis 6: 22 versículos; etiquetas balanceadas.
+- Génesis 7: 24 versículos; etiquetas balanceadas.
+- Génesis 8: 22 versículos; etiquetas balanceadas.
+- Génesis 9: 29 versículos; etiquetas balanceadas.
+- Génesis 10: 32 versículos; etiquetas balanceadas.
+
+El recuento total comprobado es 129 versículos. Esta comprobación es estructural y no sustituye la validación visual en navegador ni las pruebas de GitHub Actions.
