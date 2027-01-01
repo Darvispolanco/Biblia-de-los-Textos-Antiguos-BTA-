@@ -16,7 +16,7 @@
 | Capítulo | Estado textual | Estado lingüístico | Fuentes | Estado editorial |
 |---|---|---|---|---|
 | Génesis 1 | Cotejo parcial (1:9); análisis lingüístico parcial (1:1–3, 1:26); resto pendiente | En revisión parcial; falta revisión integral | MT, SP, LXX y fragmentos de Qumrán por verificar en edición primaria; ver expedientes | Pendiente |
-| Génesis 2 | Cotejo parcial (2:2); análisis lingüístico parcial (2:6, 2:18–22); resto pendiente | En revisión parcial; falta revisión integral | MT, SP, LXX, Peshitta y 4QGenᵏ identificados; ver expedientes | Pendiente |
+| Génesis 2 | Cotejo parcial (2:2); 4QGenᵏ cubre 2:1–3, pero el numeral decisivo no se ha verificado como letra conservada | En revisión parcial; falta revisión integral | MT, SP, LXX, Peshitta; ficha/fotografía oficial 4QGenᵏ localizada; DJD XII y lectura paleográfica pendientes | Pendiente |
 | Génesis 3 | Análisis parcial (3:8, 3:15); cotejo manuscrito completo pendiente | En revisión parcial; falta revisión integral | LXX y bibliografía filológica; verificar SP y manuscritos en ediciones primarias | Pendiente |
 | Génesis 4 | Cotejo parcial (4:7, 4:8, 4:26); colación integral pendiente | Revisión lingüística parcial (4:7, 4:26); resto pendiente | MT/WLC, SP, LXX, versiones antiguas; Mędala 1984; confirmar ediciones primarias | Pendiente |
 | Génesis 5 | Cotejo comparativo parcial MT/SP/LXX de cifras (Steinmann 2021); variantes internas LXX y verificación primaria pendientes | Revisión lingüística parcial (5:1–32); revisión integral pendiente | BHQ, von Gall, Göttingen LXX; Steinmann 2021 | Pendiente |
@@ -307,3 +307,11 @@ Se creó el expediente `research/CONSOLIDADO-CRITICO-GENESIS-01-50.md`, que reú
 **Estado confirmado:** 50/50 expedientes de capítulo con observaciones parciales; 0/50 capítulos con colación integral cerrada; 0/50 con revisión lingüística integral cerrada; 0/50 aprobados editorialmente. Esta consolidación es documental: no modifica el texto bíblico publicado ni convierte avances parciales en aprobación.
 
 **Prioridades inmediatas:** Gn 1:9; 2:2; 4:8; 5 y 11:10–32; 6:3; 10:24; 14:22; 16:12; 17:14; 21:16,25; 27:29,38; 46:26–27; 47:31; 49:10. Las ediciones y fotografías primarias deben verificarse antes de cerrar las lecturas.
+
+
+### Actualización de control — Génesis 1:9 y 2:2 (01-01-2027)
+- 4QGenʰ¹ (4Q8): ficha oficial IAA consultada; hebreo, escritura cuadrada, pergamino, cueva 4; cobertura Gn 1:8–10; DJD XII 61–64. Lectura מקוה en 1:9 reportada por Hutzli y bibliografía textual. La datación paleográfica individual no se ha verificado.
+- 4QGenᵏ (4Q10): registro fotográfico oficial B-362097 localizado (placa 393, frag. 6, recto, imagen infrarroja de julio de 2012); contiene material de Gn 1:9 y 2:1–3. Para 1:9 se conserva en la discusión solo el segmento parcial ותרא היב[שה; la secuencia mayor es reconstrucción.
+- Corrección: no atribuir a 4QGenᵏ confirmación directa de «séptimo» en Gn 2:2 hasta comprobar que las letras del numeral se conservan. La cobertura del pasaje no equivale a legibilidad del término.
+- Gn 2:2: se documenta diversidad interna de la tradición samaritana según Schorch; un manuscrito del Tárgum samaritano conserva «séptimo». La motivación armonizadora de «sexto» es plausible, no una demostración concluyente del origen de la variante.
+- Los dos loci siguen abiertos. No se modifica el texto bíblico publicado.
