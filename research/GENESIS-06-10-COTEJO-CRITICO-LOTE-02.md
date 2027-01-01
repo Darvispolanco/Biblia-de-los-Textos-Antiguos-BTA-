@@ -544,3 +544,22 @@ Al releer las tablas morfológicas completas se detectaron y corrigen aquí dos 
 2. **Génesis 8:20 — וַיַּעַל עֹלֹת.** וַיַּעַל se analiza como hifil wayyiqtol de עלה («ofreció/hizo subir»), no como qal. La forma verbal y el sustantivo עֹלֹת («ofrendas quemadas/holocaustos») forman la expresión sacrificial.
 
 **Control adicional:** las formas dudosas señaladas en 6:3, 6:16, 7:16, 7:19, 8:7, 9:4–6, 9:20, 10:11–12 y 10:21 permanecen abiertas; no se convierten en certezas por aparecer en una tabla. Esta corrección no modifica el texto público y no cierra la revisión lingüística.
+
+
+## 24. Auditoría de correspondencia con el texto público — correcciones justificadas
+
+Al cotejar la primera pasada morfológica con el texto publicado de los capítulos 6–10 se identificaron dos formulaciones que convenía ajustar. Los cambios se aplicaron en esta rama de revisión, no en `main`.
+
+### Génesis 9:20 — אִישׁ הָאֲדָמָה
+
+- **Texto anterior:** «Noé comenzó a cultivar el suelo y plantó una viña».
+- **Texto revisado:** «Noé, hombre del suelo, comenzó a plantar una viña».
+- **Motivo:** la expresión אִישׁ הָאֲדָמָה funciona como caracterización nominal de Noé («hombre del suelo/tierra»). La versión anterior trasladaba esa caracterización al verbo «cultivar», haciendo parecer que el hebreo contenía un verbo de labranza. La nueva redacción mantiene la expresión nominal y relaciona «comenzó» con la acción de plantar. «Hombre del suelo» sigue siendo una equivalencia deliberadamente literal; «agricultor» puede considerarse en nota como interpretación contextual.
+
+### Génesis 10:5 — נִפְרְדוּ
+
+- **Texto anterior:** «De estos se poblaron las costas de las naciones…».
+- **Texto revisado:** «De estos se separaron las islas de las naciones, cada una según su tierra, su lengua, sus clanes y sus naciones».
+- **Motivo:** נִפְרְדוּ es nifal de פרד («separarse/dividirse»), no un verbo de poblar. La traducción anterior convertía el resultado de separación en una acción de poblamiento no expresada por el verbo. אִיֵּי puede traducirse literalmente «islas» o, según el contexto geográfico, «regiones costeras»; se eligió «islas» en el texto para mantener la forma léxica, dejando abierta la precisión geográfica en nota.
+
+**Archivos públicos de esta rama modificados:** `genesis-9.html` y `genesis-10.html`. No se modificaron los textos de los demás capítulos en esta auditoría. Estos cambios son correcciones de traducción justificadas, no certificación de los capítulos.
