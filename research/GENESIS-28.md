@@ -56,3 +56,14 @@ No se ha confirmado una variante manuscrita específica para estos loci en las f
 ### Fuentes añadidas
 - Texto hebreo WLC, Génesis 28: https://www.blueletterbible.org/wlc/gen/28/
 - Recursos de gramática hebrea citados en el protocolo metodológico general; análisis de léxico específico pendiente de edición lexicográfica académica.
+
+
+## 7.6. Colación adicional — Génesis 28:8 (01-01-2027)
+
+### 7.6.1. וַיַּרְא עֵשָׂו
+El hebreo presenta la secuencia narrativa simple «y vio Esaú». La tradición griega consultada presenta variantes internas en la formulación inicial: participio («habiendo visto»), verbo finito («y vio») y, en otro testimonio, una forma equivalente a «y comprendió/supo». La Vulgata interpreta la escena como que Esaú comprobó que las hijas de Canaán no agradaban a Isaac; Onkelos conserva más directamente la idea de que eran malas a los ojos de su padre. Se trata de variación interna de la tradición griega y de interpretación entre versiones; no se demuestra aquí una variante consonántica hebrea.
+
+### 7.6.2. Decisión
+Mantener la secuencia hebrea sin incorporar la interpretación explicativa de la Vulgata. En el aparato, separar las variantes manuscritas griegas de las reformulaciones traductoras. No modificar el texto principal.
+
+**Fuente de cotejo:** Ad Fontes, Génesis 28:8, MT/LXX/Onkelos/Vulgata: https://adfonteslibrary.org/genesis-28
