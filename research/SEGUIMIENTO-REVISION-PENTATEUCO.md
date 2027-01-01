@@ -44,11 +44,11 @@
 | Génesis 27 | Cotejo parcial (27:29b y 27:38: divergencia/expansión LXX frente a MT; origen de Vorlage no demostrado; locus DSS no conservado según estudio citado) | Revisión parcial (27:28–40; resto pendiente) | Ad Fontes; Himbaza; WLC; aparato Göttingen pendiente | Pendiente |
 | Génesis 28 | Cotejo parcial de versiones (28:8: variantes internas LXX y reformulación Vulgata; no se demuestra variante consonántica hebrea); 28:12–17 siguen abiertos | Revisión lingüística parcial; revisión integral pendiente | Ad Fontes MT/LXX/Onkelos/Vulgata; WLC; aparato crítico pendiente | Pendiente |
 | Génesis 29 | Cotejo parcial de versiones (29:9: explicitación LXX «hija de Labán» no demostrada como Vorlage; segmentación de versículos Vulgata separada de variantes textuales) | Revisión lingüística parcial (29:17, 29:25, 29:32–35); integral pendiente | Ad Fontes MT/LXX/Onkelos/Vulgata; WLC; SP/Qumrán y aparatos críticos pendientes | Pendiente |
-| Génesis 30 | Cotejo manuscrito no cerrado; loci léxicos 30:3, 30:8, 30:11, 30:14 | Revisión lingüística parcial; revisión integral pendiente | WLC; versiones antiguas y léxicos académicos pendientes | Pendiente |
-| Génesis 31 | Cotejo formal pendiente; loci 31:19, 31:47 y 31:53 identificados | Revisión lingüística parcial; terafim y fórmulas de juramento analizados | WLC; NET; bibliografía de Greenberg citada indirectamente; SP/LXX y Qumrán pendientes | Pendiente |
-| Génesis 32 | Cotejo formal pendiente; numeración 31:55/32:1 aclarada editorialmente | Revisión lingüística parcial; 32:25–30 y el nombre Israel abiertos | WLC; JPS/Sefaria; SP/LXX/Peshitta y Qumrán pendientes | Pendiente |
-| Génesis 33 | Cotejo formal pendiente; marcas extraordinarias 33:4 requieren estudio masorético | Revisión lingüística parcial; 33:18–20 abiertos | WLC; interlineal como apoyo; códices masoréticos y versiones pendientes | Pendiente |
-| Génesis 34 | Cotejo formal pendiente; sin variante manuscrita concreta demostrada en este lote | Revisión semántica parcial; ענה en 34:2 tiene análisis académico divergente | WLC; van Wolde (2002, resumen); Women’s Commentary; colación de testigos pendiente | Pendiente |
+| Génesis 30 | Cotejo parcial de tradición masorética/versiones (30:11: ketiv בָּגָד / qere בָּא גָד; 30:30: לְרַגְלִי interpretado por LXX/Onkelos); sin variante consonántica externa demostrada | Revisión parcial (30:3, 30:8, 30:11, 30:14, 30:30); integral pendiente | Ad Fontes MT/LXX/Onkelos/Vulgata; WLC; léxicos académicos pendientes | Pendiente |
+| Génesis 31 | Cotejo parcial de versiones (31:47: nombres arameo y hebreo con equivalencias LXX/Vulgata; diferencia lingüística deliberada, no variante textual); colación integral pendiente | Revisión lingüística parcial (31:19, 31:47, 31:53); integral pendiente | Ad Fontes siete columnas; WLC; Kennicott/SP y Qumrán pendientes de verificación | Pendiente |
+| Génesis 32 | Cotejo parcial de versiones (32:32: LXX explicita «el ángel» donde MT no incluye el sustantivo; no se demuestra Vorlage hebrea); numeración 31:55/32:1 aclarada | Revisión lingüística parcial (32:25–32); integral pendiente | Ad Fontes MT/LXX/Vulgata/Onkelos/Peshitta; JPS; SP/Qumrán y aparatos pendientes | Pendiente |
+| Génesis 33 | Cotejo parcial de versiones (33:4: MT con marcas extraordinarias; LXX/Vulgata/Onkelos conservan el verbo «besar»; no se demuestra omisión manuscrita) | Revisión lingüística parcial (33:4, 33:18–20); integral pendiente | Ad Fontes MT/LXX/Onkelos/Vulgata; WLC; códices masoréticos pendientes | Pendiente |
+| Génesis 34 | Cotejo parcial de versiones (34:2: LXX ἐταπείνωσεν, Onkelos raíz ענה, Vulgata formulación más explícita); no se demuestra variante consonántica | Revisión semántica parcial; ענה en 34:2 continúa controvertido | Ad Fontes MT/LXX/Onkelos/Vulgata; van Wolde (2002); Women’s Commentary; colación primaria pendiente | Pendiente |
 | Génesis 35 | Cotejo formal pendiente; sin variante manuscrita concreta demostrada en este lote | Revisión lingüística parcial; 35:16–18 precisados | WLC; NET; SP/LXX/Qumrán pendientes | Pendiente |
 | Génesis 36 | Cotejo formal pendiente; יֵמִם (36:24) sigue sin resolver | Revisión lingüística/literaria parcial; genealogía y lista de reyes abiertas | WLC; Textorah; versiones antiguas y léxicos académicos pendientes | Pendiente |
 | Génesis 37 | Cotejo formal pendiente; alternancia ismaelitas/madianitas no armonizada | Revisión lingüística parcial; כְּתֹנֶת פַּסִּים sin equivalencia segura | WLC; van Peursen; SP/LXX/Qumrán pendientes | Pendiente |
@@ -341,3 +341,14 @@ Ampliado research/GENESIS-4.md con contraste bibliográfico de MT, SP y versione
 - **Génesis 29:** se documentó la explicitación «hija de Labán» en LXX 29:9 y se separó la distribución de frases/versículos de la Vulgata de las variantes textuales.
 
 **Límite del lote:** se actualizaron cinco expedientes con loci concretos y fuentes paralelas consultadas. No equivale a colación integral de todos los versículos, consulta completa de Göttingen/BHQ o ediciones primarias del SP, inspección directa de manuscritos ni aprobación lingüística/editorial. Ningún texto bíblico publicado fue modificado. Los capítulos 25–29 siguen en estado parcial.
+
+
+### Ampliación de cotejo por lotes — Génesis 30–34 (01-01-2027)
+
+- **Génesis 30:** se documentó el ketiv/qere de 30:11 (בָּגָד / בָּא גָד) y la interpretación idiomática de לְרַגְלִי en 30:30 por LXX y Onkelos.
+- **Génesis 31:** se precisó el bilingüismo deliberado de 31:47: nombre arameo de Labán y nombre hebreo de Jacob; las versiones ofrecen equivalentes semánticos.
+- **Génesis 32:** se registró la explicitación «el ángel» en la LXX de 32:32 frente a la forma masorética sin ese sustantivo.
+- **Génesis 33:** se comparó 33:4; las versiones antiguas consultadas conservan el verbo «besar», por lo que las marcas masoréticas no prueban una omisión textual.
+- **Génesis 34:** se cotejaron las versiones de 34:2 y se mantuvo abierta la cuestión semántica de ענה; las glosas antiguas no se trataron como variantes consonánticas.
+
+**Límite del lote:** cinco expedientes ampliados con loci específicos. La colación integral de todos los versículos, ediciones críticas completas, revisión lingüística integral y validación externa siguen pendientes. No se modificó el texto bíblico publicado; los capítulos 30–34 permanecen en estado parcial.
