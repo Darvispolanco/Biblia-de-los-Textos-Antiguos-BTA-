@@ -313,3 +313,18 @@ Se documentó la segunda pasada de los principales loci de Génesis 8–10:
 **Cambios de texto en esta rama:** Génesis 8:17 y 10:4. Además, en la pasada anterior se había retirado «es decir» de Génesis 9:4.
 
 La segunda revisión no está completa para todos los versículos; los capítulos siguen abiertos.
+
+
+### Undécima ampliación — barrido suplementario del aparato de Génesis 8–9
+
+Se añadieron al registro las variantes de:
+- 8:22 (presencia/ausencia de עוֹד).
+- 9:1 (plus griego «y dominen»).
+- 9:10 (dos expansiones explicativas MT/SP frente a la forma más breve de LXX).
+- 9:11 (MT/LXX לשחת frente a SP להשחית; plus griego «de agua»).
+- 9:12 (plus griego «a Noé»).
+- 9:14 (MT/SP «el arco» frente a «mi arco» en LXX/Vulgata/LAB).
+- 9:16 (MT/SP «entre Dios» frente a «entre mí» en LXX).
+- 9:21 (variante ketiv/qere y modernización ortográfica).
+
+Se dejó explícito que las lecturas cortas no se prefieren automáticamente: 9:10 permanece pendiente de una decisión crítica global. No se modificó el texto público en este barrido.
