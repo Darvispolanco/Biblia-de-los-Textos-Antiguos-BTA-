@@ -401,3 +401,8 @@ Se contrastó la lectura de וְיִשְׁכֹּן y לָמוֹ con el comentari
 ### Vigésima primera ampliación — variantes de 6:19–20 y 7:1,9,15
 
 Se documentó la diferencia entre el numeral simple en 6:19–20 y la repetición distributiva en 7:9,15. Se conservan «YHWH» en 7:1 y «Dios» en 7:9 sin armonizarlos con el samaritano. La comparación utiliza el informe de Hutzli y textos paralelos accesibles; no constituye inspección directa de todos los manuscritos. El expediente, sección 36, registra las diferencias y sus límites. El cotejo definitivo permanece pendiente.
+
+
+### Vigésima segunda ampliación — cronología del diluvio
+
+El expediente, sección 37, compara las fechas de 7:11 y 8:4–5,13–14 entre MT, LXX y la reelaboración de 4Q252. Se distingue la cronología del comentario de Qumrán de una lectura directa de un manuscrito de Génesis. Se mantiene el texto de trabajo sin armonizar las fechas. La colación directa de los testigos y la revisión independiente siguen pendientes.
