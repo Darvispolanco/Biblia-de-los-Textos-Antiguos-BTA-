@@ -72,3 +72,31 @@ La enumeración incluye aves, ganado, animales salvajes, criaturas que pululan y
 ## 7. Estado editorial
 
 Génesis 7:1–24 está completo como borrador público 0.1, con 24 versículos y notas específicas. El aparato crítico es preliminar y no se presenta como exhaustivo. Las decisiones interpretativas quedan explícitas para futuras revisiones.
+
+
+## 8. Cotejo ampliado de Génesis 7 (31-12-2026)
+
+### 8.1 7:2–3 — שִׁבְעָה שִׁבְעָה y la cantidad de animales
+
+El texto masorético repite שִׁבְעָה שִׁבְעָה para los animales puros y las aves; para los no puros usa שְׁנַיִם. En ambos casos añade אִישׁ וְאִשְׁתּוֹ («macho y hembra»). La Septuaginta conserva la repetición distributiva («siete y siete»), no una lectura hebrea alternativa demostrada. «Siete parejas» es una solución idiomática/contextual que interpreta la repetición junto a «macho y hembra»; no es una traducción morfema por morfema. Hay que evitar confundir siete individuos en total con siete parejas sin explicar la decisión.
+
+**Decisión BTA:** conservar «siete parejas» como explicitación contextual, pero señalar en nota que el hebreo repite literalmente el numeral. No se ha identificado aquí una variante manuscrita que cambie el número.
+
+### 8.2 7:11 — מַעְיְנֹת תְּהוֹם רַבָּה y אֲרֻבֹּת הַשָּׁמָיִם
+
+La escena combina «fuentes/manantiales del gran abismo» y «aberturas/compuertas de los cielos». La pareja de imágenes se invierte en 8:2, donde las fuentes y aberturas se cierran. La traducción «compuertas» es una equivalencia contextual; אֲרֻבָּה puede designar una abertura o ventana. No debe presentarse como descripción técnica de un sistema meteorológico.
+
+### 8.3 7:16 — בַּעֲדוֹ
+
+La cláusula וַיִּסְגֹּר יְהוָה בַּעֲדוֹ se ha traducido «YHWH cerró detrás de él» o «por él/a su favor», según cómo se entienda בַּעַד en la construcción. El contexto inmediato hace natural la imagen de cerrar la entrada con Noé dentro, pero el valor preposicional no debe darse por resuelto solo por la escena. La traducción publicada «detrás de él» se conserva provisionalmente y se registra la ambigüedad.
+
+### 8.4 7:17–24 — גָּבַר y el resumen de la inundación
+
+La raíz גבר expresa hacerse fuerte, prevalecer o aumentar. La repetición en 7:18, 19 y 24 construye una progresión narrativa. Se evita homogeneizar todas las apariciones en una sola palabra española cuando el flujo exige variación, pero la relación léxica debe mantenerse visible en las notas.
+
+### Fuentes y límites añadidos
+
+- Texto hebreo y griego paralelo de Génesis 7:2: https://adfonteslibrary.org/genesis-7
+- Para cerrar la colación se requieren ediciones críticas identificadas de LXX y SP y verificación de manuscritos hebreos antiguos que realmente cubran estos versículos. El paralelo digital es una herramienta de localización, no una edición diplomática de todos los testigos.
+
+**Estado:** suplemento parcial. No se modifica el texto de Génesis 7.
