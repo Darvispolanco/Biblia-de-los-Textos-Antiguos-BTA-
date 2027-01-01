@@ -76,3 +76,43 @@ No se modifica el texto principal. Se documentan diferencias de traducción grie
 - Ad Fontes, Génesis 21, paralelo MT/LXX/Targum y variantes por versículo: https://adfonteslibrary.org/genesis-21
 - Ad Fontes, Génesis 21, transcripción samaritana y paralelos: https://adfonteslibrary.org/genesis-21-polyglot
 - Texto hebreo WLC, Génesis 21: https://www.blueletterbible.org/wlc/gen/21/
+
+
+## 8. Auditoría de fuentes y rectificaciones — 01-01-2027
+
+Esta sección separa lecturas efectivamente visibles en los testigos consultados de hipótesis sobre su historia. No constituye certificación integral del capítulo.
+
+### 8.1. Génesis 21:9 — «con Isaac, su hijo»
+- El texto hebreo masorético transcrito termina מְצַחֵק, sin equivalente explícito de «con Isaac, su hijo».
+- La columna griega consultada contiene παίζοντα μετὰ Ἰσαὰκ τοῦ υἱοῦ αὐτῆς; la Vulgata también incluye a Isaac. El Targum Onkelos presentado en la misma fuente sigue la forma breve.
+- Kendrick registra la discusión académica: algunos comentaristas consideran que la frase larga pudo ser original; otros explican su presencia griega como expansión interpretativa. La evidencia no permite afirmar aquí que la frase larga perteneciera con certeza al Vorlage hebreo.
+- Decisión de traducción: mantener la forma breve en el texto principal de base hebrea y consignar «con Isaac, su hijo» como lectura larga griega/latina. Para מְצַחֵק, no imponer «burlándose» como sentido obligatorio: el campo de צחק y el contexto permiten «jugando», mientras que la lectura de burla sigue siendo una interpretación posible discutida.
+
+### 8.2. Génesis 21:14 — orden de la entrega
+- MT: וַיִּתֵּן אֶל־הָגָר שָׂם עַל־שִׁכְמָהּ וְאֶת־הַיֶּלֶד. La secuencia hebrea es difícil en su encadenamiento sintáctico.
+- LXX: explicita que Abraham puso al niño sobre el hombro de Agar. Esta formulación resuelve la secuencia de modo inteligible, pero no demuestra por sí sola una Vorlage hebrea con otro orden.
+- Decisión: no retrovertir la claridad griega al texto hebreo ni presentarla como variante consonántica demostrada. La traducción debe preservar la relación sintáctica que pueda justificarse desde el hebreo y explicar la ambigüedad en nota.
+
+### 8.3. Génesis 21:16 — quién llora
+- MT atribuye a Agar el alzar la voz y llorar: וַתִּשָּׂא אֶת־קֹלָהּ וַתֵּבְךְּ.
+- LXX presenta ἀναβοῆσαν δὲ τὸ παιδίον ἔκλαυσεν, atribuyendo el clamor y el llanto al niño.
+- Es una diferencia real entre las formas transmitidas por MT y LXX; sin aparato crítico de la LXX y sin un testigo hebreo directo que resuelva el locus, no se debe convertir automáticamente en variante consonántica hebrea ni declarar cuál forma es anterior.
+- Decisión: mantener la forma hebrea en el texto principal y registrar la forma griega en el aparato.
+
+### 8.4. Génesis 21:25 — singular/plural de «pozo»
+- MT presenta בְּאֵר הַמַּיִם, singular; LXX presenta τῶν φρεάτων τοῦ ὕδατος, plural.
+- El dato verificable es una diferencia de número en la traducción griega. No se demuestra con ello que su Vorlage tuviera בְּאֵרוֹת; puede ser una pluralización contextual por la mención posterior de pozos.
+- Decisión: mantener singular en la línea hebrea y registrar el plural griego sin reconstruir un Vorlage no atestiguado.
+
+### 8.5. Génesis 21:20 — rectificación sobre el Pentateuco Samaritano
+La nota anterior mencionaba diferencias entre MT y Pentateuco Samaritano en este versículo como cuestión que debía cotejarse. La fuente digital usada para la comparación declara que su transcripción del Pentateuco Samaritano llega solo a Génesis 1–17; por tanto, no aporta aquí el texto samaritano de Génesis 21. Se retira cualquier impresión de que esa diferencia ya esté comprobada. El locus queda sin dictamen samaritano hasta consultar la edición crítica y los manuscritos pertinentes.
+
+### 8.6. Límite de la evidencia consultada
+La herramienta paralela utilizada ofrece MT, LXX, Onkelos, Pseudo-Jonathan, Vulgata, Peshitta y Saadia, pero declara que su aparato hebreo de Kennicott sigue en preparación y que el texto samaritano de Génesis 21 aún no está transcrito. Por eso es útil para localizar diferencias, no para reemplazar las ediciones críticas ni para cerrar la colación. No se ha identificado en esta auditoría un fragmento de Qumrán que conserve directamente los loci 21:9, 14, 16 o 25.
+
+### Fuentes académicas y testigos consultados
+- W. Gerald Kendrick, «Selected Translation Problems in Genesis», *The Bible Translator* 41/4 (1990), pp. 425–428, especialmente pp. 425–427 (Gn 21:9): https://translation.bible/wp-content/uploads/2024/06/kendrick-1990-selected-translation-problems-in-genesis.pdf
+- Ad Fontes Library, transcripciones paralelas de Gn 21:9, 14, 16 y 25 y declaración de cobertura de sus testigos: https://adfonteslibrary.org/genesis-21-polyglot
+- Ad Fontes Library, texto paralelo MT/LXX/Onkelos/Vulgata de Gn 21: https://adfonteslibrary.org/genesis-21
+
+**Dictamen de control:** quedan documentadas y delimitadas cuatro diferencias textuales/interpretativas y una rectificación de atribución. No se declara terminado Génesis 21: faltan el aparato crítico completo de la LXX, la edición crítica del Pentateuco Samaritano para el capítulo, el cotejo de manuscritos hebreos pertinentes y la revisión lingüística integral versículo por versículo. No se modifica el texto bíblico publicado.
