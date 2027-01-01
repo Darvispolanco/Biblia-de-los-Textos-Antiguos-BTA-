@@ -563,3 +563,69 @@ Al cotejar la primera pasada morfológica con el texto publicado de los capítul
 - **Motivo:** נִפְרְדוּ es nifal de פרד («separarse/dividirse»), no un verbo de poblar. La traducción anterior convertía el resultado de separación en una acción de poblamiento no expresada por el verbo. אִיֵּי puede traducirse literalmente «islas» o, según el contexto geográfico, «regiones costeras»; se eligió «islas» en el texto para mantener la forma léxica, dejando abierta la precisión geográfica en nota.
 
 **Archivos públicos de esta rama modificados:** `genesis-9.html` y `genesis-10.html`. No se modificaron los textos de los demás capítulos en esta auditoría. Estos cambios son correcciones de traducción justificadas, no certificación de los capítulos.
+
+
+## 25. Segunda revisión filológica — Génesis 6–7 (lote de control 1)
+
+Esta sección vuelve sobre las formas problemáticas y los loci textuales de Génesis 6–7. Se separa explícitamente: (a) forma consonántica, (b) vocalización/análisis morfológico, (c) lectura de versiones y (d) interpretación literaria. No se toma una hipótesis de composición como si fuera una variante manuscrita.
+
+### Génesis 6:3 — יָדוֹן / בְּשַׁגַּם
+
+- **יָדוֹן:** es una forma única en la Biblia hebrea y su raíz no puede fijarse con seguridad por comparación interna. La derivación tradicional desde דין («juzgar») presenta dificultades de vocalización y contexto. Una línea de interpretación, apoyada en las versiones antiguas y en la paráfrasis de 4Q252 I 2 (ידור), entiende «permanecer/habitar» y relaciona la forma con דור. Debe precisarse que 4Q252 ofrece una paráfrasis interpretativa, no una copia literal del versículo de Génesis.
+- Un estudio de Ki-Eun Jang (2025) presenta otra solución: toma en serio la vocalización masorética y considera la raíz geminada *דנן; mediante paralelos semíticos propone un sentido cercano a «permanecer/habitar», aunque reconoce que el verbo no está atestiguado en el hebreo bíblico. La solución no debe presentarse como consenso.
+- **בְּשַׁגַּם:** el análisis extendido lo segmenta como ב + ש + גם («porque/también» o «puesto que también»), pero la partícula relativa ש es excepcional en la prosa de Génesis–2 Reyes. Jang propone, como hipótesis alternativa, un sustantivo arcaico relacionado con «carne» y considera הוא בשר una glosa explicativa posterior. Es una propuesta minoritaria/reciente, no una lectura manuscrita demostrada.
+- **Decisión provisional BTA:** «no permanecerá» conserva el sentido contextual más difundido, pero se marca para nota filológica; no se cambia el texto principal hasta decidir entre las propuestas y revisar las versiones en sus ediciones críticas.
+
+### Génesis 6:4 — וְיָלְדוּ y la identidad del sujeto
+
+- La forma MT וְיָלְדוּ es qal weqatal, tercera persona plural. En el contexto iterativo, no debe traducirse automáticamente como una acción única anterior.
+- La forma no lleva objeto directo expreso. Por ello, no puede afirmarse solo por la morfología que los Nefilim sean necesariamente el producto de esas uniones. La identidad del sujeto de «engendraban/daban a luz» y el objeto implícito son cuestiones sintácticas discutidas.
+- El Pentateuco Samaritano presenta וַיּוֹלִידוּ (hifil: «engendraban/procreaban»), no el nifal propuesto en algunas reconstrucciones. Esta lectura es una variante morfológica real; no se debe confundir con una mera diferencia de vocalización.
+- El artículo de Jang (2025) argumenta que los Nefilim ya están presentados como existentes durante ese período, y no necesariamente como descendencia de las uniones. Se registra como interpretación argumentada, no como conclusión textual obligatoria.
+- **Decisión provisional BTA:** mantener abierta la relación sintáctica y no insertar «los Nefilim» como objeto de וְיָלְדוּ sin evidencia.
+
+### Génesis 6:14 — קִנִּים / כֹּפֶר
+
+- קִנִּים es plural de קֵן; el valor literal es «nidos», pero en el contexto de una embarcación puede designar compartimentos o espacios. «Compartimentos» es una equivalencia contextual, no el único sentido léxico posible.
+- וְכָפַרְתָּ … בַּכֹּפֶר emplea la raíz כפר con el sustantivo כֹּפֶר. «Recubrir/impermeabilizar con brea» expresa la operación contextual; no se debe confundir el sustantivo de material con un término técnico moderno de composición química.
+- **Decisión provisional:** conservar «compartimentos» y «brea», con nota que registre la literalidad «nidos» y la relación verbal-sustantiva de כפר.
+
+### Génesis 6:16 — צֹהַר / פֶּתַח
+
+- צֹהַר es un término raro cuyo campo semántico se relaciona con luz/brillo; «abertura para la luz» es una interpretación contextual. «Ventana» es posible, pero concreta la arquitectura más de lo que permite el lexema aislado.
+- La cláusula וְאֶל־אַמָּה תְּכַלֶּנָּה מִלְמַעְלָה es sintácticamente difícil; la traducción «la terminarás a un codo de la parte superior» es plausible, pero debe permanecer identificada como interpretación de la relación entre medida y terminación.
+- En la frase sobre la entrada, MT/SP leen פֶּתַח הַתֵּבָה בצדה; la LXX carece del sustantivo הַתֵּבָה («el arca») después de פֶּתַח. Hendel considera הַתֵּבָה una ampliación explicativa: el referente ya es inequívoco por el sufijo «su» y por el contexto. Esta es una diferencia textual de presencia/ausencia, no una diferencia morfológica.
+- **Decisión provisional:** mantener «abertura para la luz» y la medida, pero consignar la incertidumbre arquitectónica. La palabra «arca» en el sintagma «puerta/entrada del arca» sigue el texto MT/SP y no se elimina sin un dictamen crítico global.
+
+### Génesis 7:2 — שִׁבְעָה שִׁבְעָה
+
+- La repetición del numeral es distributiva. El hebreo no contiene un sustantivo explícito equivalente a «parejas» en la primera mención.
+- Traducir «siete parejas» interpreta la distribución de macho y hembra del versículo 2 y el contraste con los dos animales del v. 9. La versión formal puede preservar «siete y siete» y explicar la distribución en nota.
+- **Decisión provisional:** registrar el valor distributivo sin declarar que «parejas» sea una equivalencia morfológica literal.
+
+### Génesis 7:16 — אֹתוֹ / זָכָר וּנְקֵבָה
+
+- El cierre וַיִּסְגֹּר יְהוָה בַּעֲדוֹ contiene el sufijo masculino singular en בַּעֲדוֹ («detrás de él/por él»); el texto no incluye un objeto léxico «la puerta».
+- El texto BTA decía «YHWH cerró la puerta detrás de él». Se retiró «la puerta» para no presentar como explícito un objeto que el hebreo no expresa: ahora dice «Entonces YHWH cerró detrás de él».
+- Hendel registra una repetición de זָכָר וּנְקֵבָה en algunos manuscritos secundarios, ausente de los testigos principales que enumera (MT, SP y LXX); la clasifica como posible dittografía o armonización con שְׁנַיִם שְׁנַיִם de 7:9. No se incorpora al texto base.
+
+### Génesis 7:19–20 — גָּבְרוּ / גָּבְהוּ
+
+- En 7:18–19 y 7:24, MT y LXX concuerdan en formas de גבר («prevalecer/ser fuerte»). En 7:20, MT/SP presentan גָּבְרוּ, mientras que la LXX refleja una forma relacionada con גבה («elevarse/ser alto»).
+- Hendel considera probable que גָּבְרוּ en MT haya surgido por reminiscencia de גָּבְרוּ הַמַּיִם en 7:19 y prefiere גָּבְהוּ para 7:20; es una reconstrucción crítica, no una lectura hebrea de Qumrán documentada en el expediente.
+- La traducción BTA «las aguas subieron quince codos» sigue el sentido de altura y, por tanto, se aproxima a la reconstrucción גָּבְהוּ; debe señalarse en aparato que no reproduce sin más la forma consonántica/vocalizada del MT.
+- La forma וַיְכֻסּוּ en la segunda cláusula es pasiva («quedaron cubiertos»); no debe asignársele un agente humano no expresado.
+
+### Balance de segunda revisión — capítulos 6–7
+
+- Loci revisados con análisis filológico y textual ampliado: 6:3, 6:4, 6:14, 6:16, 7:2, 7:16 y 7:19–20.
+- Formas o lecturas con desacuerdo documentado: 6:3, 6:4, 6:16, 7:16 y 7:20.
+- Corrección del texto BTA aplicada: 7:16 (se eliminó «la puerta» como objeto expreso).
+- No se declara completa la segunda revisión de todos los versículos de Génesis 6–7. Se trata del primer bloque de control crítico.
+
+## 26. Referencias de la segunda revisión
+
+- Hendel, Ronald S. *The Text of Genesis 1–11: Textual Studies and Critical Edition*. Oxford University Press, 1998. Especialmente sus discusiones de Génesis 6:16, 7:16, 7:20, 8:10–14, 9:7 y 10:4–5.
+- Jang, Ki-Eun. “The Problems of Sons of Gods, Daughters of Humans, and the Nephilim in Genesis 6:1–4: A Reassessment.” *Religions* 16, n.º 8 (2025): 972. DOI: 10.3390/rel16080972.
+
+**Límite de acceso:** esta segunda pasada usa la discusión publicada y el aparato crítico reproducido por Hendel; no afirma haber inspeccionado directamente los códices masoréticos, manuscritos samaritanos, el ejemplar de Göttingen ni las fotografías de 4Q252. La verificación directa de esos objetos/ediciones sigue siendo necesaria antes de cerrar los capítulos.
