@@ -58,7 +58,7 @@
 
 **24.** Se volvieron, subieron a la región montañosa y llegaron hasta el valle de Escol; la exploraron.
 
-**25.** Tomaron en sus manos parte del fruto de la tierra, lo trajeron hasta nosotros y nos trajeron un informe, diciendo: “La tierra que YHWH nuestro Dios nos está dando es buena”.
+**25.** Tomaron en sus manos parte del fruto de la tierra, lo bajaron hasta nosotros y nos dieron un informe, diciendo: “La tierra que YHWH nuestro Dios nos está dando es buena”.
 
 **26.** »Pero vosotros no quisisteis subir y os rebelasteis contra la orden de YHWH vuestro Dios.
 
@@ -80,7 +80,7 @@
 
 **35.** “Ninguno de estos hombres de esta generación malvada verá la buena tierra que juré dar a vuestros padres,
 
-**36.** excepto Caleb, hijo de Jefone. Él la verá, y a él y a sus hijos le daré la tierra que ha pisado, porque siguió plenamente a YHWH”.
+**36.** excepto Caleb, hijo de Jefone. Él la verá, y a él y a sus hijos les daré la tierra que ha pisado, porque siguió plenamente a YHWH”.
 
 **37.** »También contra mí se indignó YHWH por causa de vosotros, y dijo: “Tampoco tú entrarás allí.
 
@@ -137,7 +137,7 @@ Las tres tradiciones no forman una simple secuencia lineal:
 - MT: contiene ambas cláusulas relativas: «vuestros pequeños, de quienes dijisteis que serían presa» y «vuestros hijos, que hoy no conocen lo bueno ni lo malo».
 - SP: conserva la primera cláusula y «vuestros hijos», pero no la segunda cláusula relativa.
 - Old Greek: presenta «vuestros pequeños que hoy no conocen lo bueno ni lo malo», sin la primera cláusula ni el sustantivo adicional «vuestros hijos».
-- 4Q35: la lectura conservada coincide en este punto con la forma breve de la Old Greek; presenta el singular ידע frente al plural ידעו del MT. La reconstrucción del comienzo del versículo en el fragmento es parcial y no debe citarse como si todo el versículo estuviera conservado.
+- 4Q35: la lectura conservada coincide en este punto con la forma breve de la Old Greek; presenta el singular ידע frente al plural ידעו del MT. El comienzo del versículo no se conserva en el fragmento y no debe citarse como si todo el versículo estuviera conservado.
 
 Una hipótesis publicada propone que MT combina dos ampliaciones independientes; otra explicación posible es una omisión antigua por salto visual. La relación entre las formas no está resuelta. El borrador conserva provisionalmente la lectura MT completa, sin presentarla como texto original demostrado.
 
