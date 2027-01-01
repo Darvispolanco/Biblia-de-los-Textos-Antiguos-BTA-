@@ -182,3 +182,18 @@ Se amplió [GENESIS-06-10-COTEJO-CRITICO-LOTE-02.md](GENESIS-06-10-COTEJO-CRITIC
 Fuente principal: Jürg Hutzli, *The Origins of P* (Mohr Siebeck, 2023), DOI 10.1628/978-3-16-161641-9. La herramienta paralela consultada se identifica expresamente como WLC/Brenton/Vulgata/Onkelos y no sustituye las ediciones críticas de BHQ, Göttingen ni la edición crítica mayor del SP.
 
 **Estado formal sin cambios:** Génesis 6–10 continúa con 0/5 capítulos aprobados para colación crítica integral; revisión lingüística completa y evaluación humana independiente pendientes. La ampliación documental no equivale a cierre definitivo.
+
+
+### Cuarta ampliación especializada — Génesis 6–9
+
+El expediente [GENESIS-06-10-COTEJO-CRITICO-LOTE-02.md](GENESIS-06-10-COTEJO-CRITICO-LOTE-02.md) incorpora ahora loci textuales del relato del diluvio documentados por Jürg Hutzli (2023), pp. 103–107:
+
+- 6:19–20: MT/SP numeral simple «dos» frente a la repetición distributiva de LXX/siríaco; se conserva provisionalmente la forma breve.
+- 7:9: אֱלֹהִים en MT/LXX frente a יהוה en SP y algunos manuscritos de la Vulgata; se registra la posible armonización samaritana con 7:5.
+- 7:11; 8:4; 8:14: divergencias cronológicas MT/SP, LXX, 4QCommGenᵃ y Jubileos; se explicitan las lecturas sin homogeneizar los calendarios.
+- 9:1: cláusula adicional griega equivalente a «sometedla», posiblemente armonizada con Génesis 1:28.
+- 9:7: repetición de רבו en MT/SP y variantes griegas; se separa la lectura transmitida de las reconstrucciones conjeturales.
+
+**Límite:** las lecturas de 4QCommGenᵃ se han tomado del estudio académico consultado, no de inspección directa de fotografías ni de la edición DJD. BHQ, Göttingen y la edición crítica mayor del SP siguen pendientes de cotejo directo. El avance no certifica capítulos.
+
+**Estado formal:** Génesis mantiene 0/50 capítulos con colación crítica integral aprobada y 0/50 con revisión lingüística integral aprobada.
