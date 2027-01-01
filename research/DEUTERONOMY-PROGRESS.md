@@ -1,9 +1,9 @@
 # Deuteronomio — registro de investigación y progreso
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Estado general:** investigación iniciada; no hay capítulos de Deuteronomio aprobados ni publicados en esta rama.  
+**Estado general:** investigación y cotejo parcial ampliados; no hay capítulos de Deuteronomio aprobados ni publicados en esta rama. El capítulo 1 sigue abierto y no debe publicarse hasta superar todos los controles.  
 **Base de trabajo:** hebreo bíblico; cotejo con testigos antiguos y versiones antiguas como evidencia indirecta.  
-**Última actualización:** 1 de enero de 2027 (borrador de traducción del capítulo 1 añadido).
+**Última actualización:** 1 de enero de 2027 (expediente de cotejo comparado del capítulo 1 añadido y borrador lingüísticamente afinado).
 
 ## 1. Principios que rigen el libro
 
@@ -91,12 +91,19 @@ Para cada versículo se abrirá una ficha con estas columnas:
 
 | Capítulo | Investigación | Colación crítica | Análisis lingüístico | Traducción | Revisión | Publicación |
 |---:|---|---|---|---|---|---|
-| 1 | En curso | Pendiente | Análisis preliminar | Borrador completo (46 versículos), no aprobado | Pendiente | Pendiente |
+| 1 | En curso; variantes 1:1, 1:15, 1:25, 1:35 y 1:39 documentadas parcialmente | Parcial; falta aparato crítico y cotejo completo por versículo | Análisis preliminar, revisión independiente pendiente | Borrador de 46 versículos afinado, no aprobado | Pendiente | Pendiente; no existe página de lectura publicada |
 | 2–34 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
 
-**No se declara ningún capítulo terminado.** Se añadió `research/DEUTERONOMY-1-TRANSLATION-DRAFT.md`, con una primera versión española de los 46 versículos de Deuteronomio 1 desde el hebreo WLC. Es un borrador no publicable: falta cotejo crítico completo, revisión lingüística independiente y aprobación. La secuencia de trabajo continúa desde el capítulo 1, cerrando sus controles antes de avanzar por los capítulos 2–34.
+**No se declara ningún capítulo terminado.** Deuteronomio 1 tiene un borrador español de 46 versículos, afinado en los puntos registrados, y un expediente de cotejo comparado que documenta variantes importantes en 1:1, 1:15, 1:25, 1:35 y 1:39. La investigación confirmó que 4Q35 aporta evidencia para varias secciones del capítulo; su cobertura y sus letras deben seguir verificándose en las ediciones DJD. El cotejo de todos los versículos, la revisión lingüística independiente, la decisión textual final, la aprobación editorial y la creación/validación de la página web de lectura siguen pendientes. El capítulo no se publicará como terminado ni se iniciará el capítulo 2 hasta cerrar todas esas fases.
 
-## 6. Bibliografía de trabajo
+## 6. Expedientes específicos del capítulo 1
+
+- `research/DEUTERONOMY-1.md`: análisis de 1:1–18.
+- `research/DEUTERONOMY-1-19-46.md`: análisis de 1:19–46.
+- `research/DEUTERONOMY-1-TRANSLATION-DRAFT.md`: traducción española provisional de los 46 versículos.
+- `research/DEUTERONOMY-1-COLLATION.md`: matriz comparativa y variantes críticas del capítulo completo.
+
+## 7. Bibliografía de trabajo
 
 - Crawford, Sidnie White. “Three Deuteronomy Manuscripts from Cave 4, Qumran.” *Journal of Biblical Literature* 112, no. 1 (1993): 23–42. https://digitalcommons.unl.edu/classicsfacpub/14/
 - Germany, Stephen. “The Attestation of the Book-Seam between Numbers and Deuteronomy in the Early Textual Witnesses.” https://api.pageplace.de/preview/DT0400.9783161609039_A47806109/preview-9783161609039_A47806109.pdf
