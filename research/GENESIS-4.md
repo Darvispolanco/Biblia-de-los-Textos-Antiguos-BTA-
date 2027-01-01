@@ -147,3 +147,16 @@ La forma הוּחַל se ha interpretado como pasivo de חלל en el sentido de 
 - Se requiere cotejar la edición crítica de Göttingen para LXX, la edición del SP y los manuscritos/versiones pertinentes antes de cerrar 4:8.
 
 **Estado de este suplemento:** análisis bibliográfico y textual parcial. No equivale a colación completa del capítulo, inspección directa de manuscritos ni revisión externa especializada.
+
+
+## 9. Cotejo documental adicional — 4:8
+
+La edición del Pentateuco Samaritano registra נלכה השדה («vayamos al campo»), mientras que el MT no contiene el discurso después de ויאמר. La LXX, la Peshitta y la Vulgata reflejan una invitación comparable; no se presupone identidad literal de sus formulaciones ni independencia genealógica de todos los testigos. Véanse Anderson y Giles, *The Samaritan Pentateuch*, introducción, y Common Text Project, ficha Gn 4:8.
+
+La hipótesis de omisión por salto visual es posible: השדה y בשדה presentan terminaciones gráficamente semejantes en las dos cláusulas. No demuestra que haya ocurrido tal salto. También es posible una expansión para completar el discurso, o una elipsis narrativa deliberada en la tradición masorética. El acuerdo entre versiones no basta para decidir entre estas explicaciones.
+
+El testimonio de 4QGenᵇ no conserva el discurso de 4:8; no se le asigna lectura en este locus. La traducción provisional mantiene la forma breve del MT y registra la invitación en nota. Esta decisión no constituye una demostración de prioridad histórica de la lectura breve.
+
+Fuentes: https://www.sbl-site.org/wp-content/uploads/2024/11/SamaritanPentateuch_SBL_Anderson-Giles.pdf ; https://www.ctp1.net/textual_issue/22/sample ; https://translation.bible/wp-content/uploads/2024/06/mundhenk-2011-the-limits-of-textual-criticism-in-bible-translation.pdf ; https://oldmis.kp.ac.rw/admin/admin_panel/kp_lms/files/digital/Core%20Books/Theology/Charlesworth%20%28Ed.%29%20-%20The%20Bible%20and%20the%20Dead%20Sea%20Scrolls%2C%20Vols.%201-3%20%282006%29.pdf
+
+**Alcance:** cotejo bibliográfico, no inspección paleográfica independiente ni colación integral del capítulo. Pendiente verificar ediciones críticas y fotografías antes del cierre.
