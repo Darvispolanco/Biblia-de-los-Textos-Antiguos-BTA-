@@ -58,3 +58,21 @@ Traducción de trabajo desde el hebreo. La forma masorética digital representad
 - Secciones narrativas: 4.
 - Notas: 25.
 - Borrador de trabajo 0.1; requiere colación crítica verso por verso y revisión externa independiente.
+
+## 7. Ampliación del cotejo crítico y lingüístico (01-01-2027)
+
+### 7.1. Génesis 21:8–21 — designaciones de Ismael
+El relato alterna בֵּן («hijo»), הַנַּעַר («muchacho/joven») y הַיֶּלֶד («niño»). No son automáticamente intercambiables: cada término contribuye al punto de vista narrativo. La LXX distribuye términos griegos para «hijo» y «niño» y presenta diferencias puntuales, entre ellas el cierre de 21:16, donde su forma menciona que el niño lloró. Se debe distinguir esa forma griega de la lectura hebrea y evitar reconstruir un Vorlage sin evidencia adicional.
+### 7.2. Génesis 21:13 — זַרְעֲךָ
+MT tiene «tu descendencia»; Onkelos ofrece una formulación «tu hijo» en el paralelo consultado. Es una interpretación targúmica que concreta el referente en Ismael, no prueba por sí sola una variante hebrea.
+### 7.3. Génesis 21:25 — באר
+El texto masorético emplea el singular «el pozo» en la disputa de Abraham con Abimélec; la LXX presenta plural en su lectura. Registrar como diferencia de número en la tradición griega, pendiente de verificar en aparato crítico.
+### 7.4. Génesis 21:31–33 — באר שבע y topónimo
+La narración asocia el nombre Beer-Seba con el juramento y/o el número siete. Mantener en el texto el topónimo y explicar el juego narrativo en nota; no reducir la etimología a una certeza histórica única.
+### 7.5. Decisión
+No se modifica el texto principal. Se documentan diferencias de traducción griega y de interpretación targúmica sin convertirlas automáticamente en variantes del hebreo. La colación integral y la revisión del manuscrito más antiguo conservado para cada locus siguen pendientes.
+
+### Fuentes añadidas
+- Ad Fontes, Génesis 21, paralelo MT/LXX/Targum y variantes por versículo: https://adfonteslibrary.org/genesis-21
+- Ad Fontes, Génesis 21, transcripción samaritana y paralelos: https://adfonteslibrary.org/genesis-21-polyglot
+- Texto hebreo WLC, Génesis 21: https://www.blueletterbible.org/wlc/gen/21/
