@@ -51,3 +51,22 @@ Traducción de trabajo elaborada desde el texto hebreo. La forma masorética rep
 - Secciones narrativas: 4.
 - Notas: 18.
 - Borrador 0.1; no es edición crítica final ni traducción certificada.
+
+
+## 7. Ampliación del cotejo crítico y lingüístico (31-12-2026)
+
+### 7.1. Génesis 18:3 — אֲדֹנָי / אֲדֹנַי
+La forma de tratamiento de 18:3 ha sido objeto de discusión en la tradición masorética y rabínica: si se entiende como título divino o como tratamiento respetuoso («señor mío»). El artículo consultado señala que no se registra una variante manuscrita hebrea para esta palabra en el locus; también menciona una tradición que interpreta la forma como plural. Esto es discusión de vocalización/interpretación, no prueba de que un manuscrito antiguo conserve otra secuencia consonántica.
+### 7.2. Génesis 18:22 — orden narrativo y tiqqun soferim
+El texto masorético dice que los hombres se volvieron desde allí y fueron hacia Sodoma, mientras Abraham permaneció de pie delante de YHWH. Una tradición de tiqqun soferim explica la formulación como modificación reverencial de una expresión anterior. No se debe presentar esa tradición como variante manuscrita comprobada: requiere distinguir historia de interpretación, tradición escribal y evidencia material.
+### 7.3. Génesis 18:19 — וְשָׁמְרוּ דֶּרֶךְ יְהוָה
+La cláusula expresa que Abraham ordenará a su casa guardar el camino de YHWH, haciendo justicia y juicio. «Justicia» y «derecho/juicio» deben conservarse como términos relacionados pero no idénticos; no reducirlos a una sola abstracción moderna.
+### 7.4. Testigos y límites
+No se ha verificado en esta consulta un fragmento de Qumrán que conserve directamente los loci aquí tratados. No declarar inexistencia absoluta: registrar «no identificado en las fuentes consultadas». La colación integral con SP y Göttingen LXX continúa pendiente.
+
+### 7.5. Decisión provisional
+No se modifica el texto principal. Se añade distinción entre variante manuscrita, vocalización y tradición de tiqqun soferim; se mantiene 18:3 como cuestión interpretativa, no como variante textual demostrada.
+
+### Fuentes añadidas
+- TorahResource, discusión de Génesis 18:22 y la tradición de tiqqune soferim, además de 18:3: https://torahresource.com/article/genesis-1822-the-tiqqune-sopherim/
+- Texto hebreo WLC, Génesis 18: https://www.blueletterbible.org/wlc/gen/18/
