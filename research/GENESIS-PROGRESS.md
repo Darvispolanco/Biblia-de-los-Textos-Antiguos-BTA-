@@ -109,3 +109,26 @@ La base masorética representada por WLC es una referencia provisional de trabaj
 - Capítulos pendientes: 0.
 - Los capítulos 1–17 se registran como borradores públicos; 18–50 como borradores de trabajo.
 - La revisión crítica completa y la revisión externa independiente siguen pendientes para todos los capítulos.
+
+
+## Puerta de cierre definitivo — fuentes críticas y verificación de acceso
+
+**Actualización: 1 de enero de 2027.** La revisión bibliográfica confirma cuáles son las ediciones que deben gobernar el cierre y evita sustituirlas por comparadores secundarios:
+
+| Testigo / tradición | Edición de control | Uso requerido |
+|---|---|---|
+| Texto masorético | Abraham Tal, *Biblia Hebraica Quinta*, fascículo 1: Génesis (Deutsche Bibelgesellschaft, 2016) | Texto base diplomático, masora, aparato crítico y comentario del aparato. |
+| Pentateuco Samaritano | *The Samaritan Pentateuch: A Critical Editio Maior*, vol. I: Génesis (De Gruyter, 2021; edición diplomática basada en 30 manuscritos) | Colación de la tradición manuscrita samaritana, Targum samaritano, árabe y lectura oral; no reducir el SP a una lectura uniforme. |
+| Septuaginta | John William Wevers, *Septuaginta: Vetus Testamentum Graecum*, vol. I: Genesis (Göttingen, 1974) | Texto griego y aparato de variantes de la tradición griega; distinguir traducción interpretativa de Vorlage hebrea. |
+| Qumrán y desierto de Judea | Ediciones DJD pertinentes y fotografías/fichas de cada fragmento | Confirmar sigla, locus, letras conservadas, restituciones editoriales y límites físicos del fragmento. |
+
+**Límite de verificación de esta sesión:** se verificaron bibliográficamente la existencia y los datos editoriales de BHQ Génesis (2016), la edición crítica mayor del SP Génesis (2021) y la edición Göttingen de Génesis (Wevers, 1974). No se dispuso aquí del contenido íntegro de sus aparatos críticos ni de todas las fotografías/ediciones DJD para realizar una transcripción independiente y completa de los 1.533 versículos. La consulta de catálogos y descripciones editoriales no equivale a consultar esos aparatos. Por ello, no se asigna a ningún capítulo el estado «cotejo definitivo».
+
+**Criterio operativo para cada locus:** (1) transcribir lectura de cada edición y sigla; (2) identificar si la diferencia es consonántica, ortográfica, vocálica/masorética, morfológica, sintáctica, traductora o interpretativa; (3) separar evidencia material de reconstrucción editorial; (4) evaluar genealogía y calidad del testigo, no contar mayorías; (5) justificar la lectura BTA y registrar alternativas; (6) revisar el español frente al hebreo; (7) validar el capítulo y someterlo a revisión humana independiente.
+
+Referencias editoriales verificadas:
+- BHQ Génesis: https://www.die-bibel.de/en/home/current-projects/biblia-hebraica-quinta-bhq
+- SP, edición crítica mayor, Génesis: https://doi.org/10.1515/9783110711783
+- Göttingen LXX, Génesis (Wevers): https://isdistribution.com/work/septuaginta-vetus-testamentum-graecum-17/
+
+**Estado formal sin cambios:** 0/50 capítulos con colación crítica integral aprobada; 0/50 con revisión lingüística integral aprobada; revisión externa independiente pendiente.
