@@ -61,3 +61,17 @@ No se modifica el texto principal. Se incorporan 27:29b y 27:38 al aparato de lo
 ### Fuentes añadidas
 - Himbaza, «The Ancestors of Genesis and the Exodus Traditions», análisis textual de Génesis 27:28–29 y 27:38: https://www.degruyterbrill.com/document/doi/10.1515/9783111618517-005/pdf
 - Texto hebreo WLC, Génesis 27: https://www.blueletterbible.org/wlc/gen/27/
+
+
+## 7.6. Colación adicional — Génesis 27:29b y 27:38 (01-01-2027)
+
+### 7.6.1. Génesis 27:29b
+Se mantiene como locus prioritario la divergencia entre la forma hebrea de la bendición y la formulación griega. No se convierte la lectura de la LXX en una variante hebrea sin demostrar una Vorlage distinta; el expediente de Himbaza sirve como discusión académica secundaria, no reemplaza la edición crítica de Göttingen.
+
+### 7.6.2. Génesis 27:38
+La LXX contiene una frase adicional de tristeza de Isaac antes de la mención del llanto de Esaú, que no aparece en la forma masorética cotejada. La diferencia debe describirse como expansión presente en la tradición griega consultada. Sin colación de los manuscritos griegos y sin testigo hebreo que la apoye, no se puede decidir si procede del traductor, de una Vorlage hebrea más extensa o de transmisión posterior.
+
+### 7.6.3. Decisión
+No se incorpora la expansión al texto principal. Se conserva en el aparato como lectura de la tradición griega, con origen textual abierto. Tampoco se atribuye a Qumrán: el estudio citado indica que la bendición no está conservada en los manuscritos del Mar Muerto examinados.
+
+**Fuentes:** Ad Fontes, Génesis 27: https://adfonteslibrary.org/genesis-27 ; Himbaza, estudio sobre Génesis 27:28–29 y 27:38: https://www.degruyterbrill.com/document/doi/10.1515/9783111618517-005/pdf
