@@ -902,3 +902,12 @@ La inspección estructural detectó un cierre duplicado de la etiqueta <main> al
 - Génesis 10: 32 versículos; etiquetas balanceadas.
 
 El recuento total comprobado es 129 versículos. Esta comprobación es estructural y no sustituye la validación visual en navegador ni las pruebas de GitHub Actions.
+
+
+## 35. Comprobación de la interpretación sintáctica de Génesis 9:27
+
+Se contrastó el análisis de וְיִשְׁכֹּן con la nota de la *Cambridge Bible for Schools and Colleges*. Esta identifica a Jafet —no a Dios— como sujeto de «habite» y recomienda traducir לָמוֹ como «their» («de ellos»), no como posesivo singular. El análisis coincide con la decisión actual de BTA: «que Jafet habite en las tiendas de Sem» y «que Canaán sea siervo de ellos».
+
+La decisión no se presenta como variante textual: los testigos citados conservan la misma secuencia consonántica; la cuestión es de referencia sintáctica y traducción. Se mantiene registrada la posibilidad alternativa de entender a Dios como sujeto, pero no es la opción preferida en el texto de trabajo.
+
+Fuente secundaria consultada: *Cambridge Bible for Schools and Colleges*, comentario a Génesis 9:27. No sustituye el aparato crítico ni la revisión de gramáticas especializadas.
