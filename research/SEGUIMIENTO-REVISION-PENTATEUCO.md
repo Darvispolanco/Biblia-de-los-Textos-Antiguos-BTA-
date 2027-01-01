@@ -55,16 +55,16 @@
 | Génesis 38 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 39 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 40 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 41 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 42 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 43 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 44 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 45 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 46 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 47 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 48 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 49 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 50 | Pendiente | Pendiente | Pendiente | Pendiente |
+| Génesis 41 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 42 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 43 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 44 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 45 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 46 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 47 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 48 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 49 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 50 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Éxodo 1 | Diagnóstico inicial; cotejo formal pendiente | Pendiente | Pendiente | Pendiente |
 | Éxodo 2 | Pendiente | Pendiente | Pendiente | Pendiente |
 | Éxodo 3 | Pendiente | Pendiente | Pendiente | Pendiente |
