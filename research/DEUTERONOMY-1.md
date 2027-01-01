@@ -128,7 +128,11 @@ Esta división respeta los cambios de unidad discursiva y prepara la continuaci�
 - Cotejar el Pentateuco Samaritano en una edición crítica y registrar las variantes exactas.
 - Solo después preparar la traducción española de 1:1–18 y someterla a revisión independiente.
 
-## 8. Fuentes
+## 8. Integración del cotejo ampliado
+
+Se creó el expediente complementario `research/DEUTERONOMY-1-COLLATION.md`, que amplía el cotejo a todo el capítulo y registra, entre otros, los problemas de 1:25, 1:35 y 1:39. Las decisiones de 1:1 y 1:15 aquí resumidas siguen siendo provisionales. El expediente complementario contiene la matriz por versículo, el estado real de los testigos y los controles pendientes. No se considera cerrada la colación de 1:1–18 ni del capítulo completo.
+
+## 9. Fuentes
 
 1. Westminster Leningrad Codex, Deuteronomy 1: https://www.blueletterbible.org/wlc/deu/1/
 2. Germany, Stephen. “The Attestation of the Book-Seam between Numbers and Deuteronomy in the Early Textual Witnesses.” En *Book-Seams in the Hexateuch II: The Book of Deuteronomy and Its Literary Transitions*. Mohr Siebeck, 2023. DOI: 10.1628/978-3-16-160903-9. https://api.pageplace.de/preview/DT0400.9783161609039_A47806109/preview-9783161609039_A47806109.pdf
