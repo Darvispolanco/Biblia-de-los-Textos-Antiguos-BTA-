@@ -55,16 +55,16 @@
 | Génesis 38 | Cotejo formal pendiente; loci de vocabulario jurídico-social identificados | Revisión lingüística parcial; יַבֵּם, קְדֵשָׁה y objetos de identificación | WLC; Textorah; USCCB; aparato crítico pendiente | Pendiente |
 | Génesis 39 | Cotejo formal pendiente; no se identificó variante concreta que justifique cambio | Revisión lingüística parcial; títulos cortesanos y discurso narrativo | WLC; análisis de versiones antiguas pendiente | Pendiente |
 | Génesis 40 | Cotejo formal pendiente; no se identificó variante concreta que justifique cambio | Revisión lingüística parcial; fórmulas repetidas y léxico de cestas | WLC; Sefaria; léxicos y versiones antiguas pendientes | Pendiente |
-| Génesis 41 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 42 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 43 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 44 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 45 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 46 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 47 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 48 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 49 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 50 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 41 | Cotejo formal pendiente; 41:43 אַבְרֵךְ y 41:45 nombres egipcios analizados | Revisión lingüística parcial; hápax y etimologías no resueltos | WLC; NET; Encyclopaedia Judaica; ediciones críticas y testigos materiales pendientes | Pendiente |
+| Génesis 42 | Cotejo formal pendiente; sin variante manuscrita concreta demostrada en este lote | Revisión lingüística/narrativa parcial (42:6–8, 42:21–22) | WLC; versiones antiguas pendientes de colación | Pendiente |
+| Génesis 43 | Cotejo formal pendiente; lista botánica de 43:11 requiere léxicos | Revisión lingüística parcial (43:11, 43:32) | WLC; Sefaria; SP/LXX/Peshitta y léxicos históricos pendientes | Pendiente |
+| Génesis 44 | Cotejo formal pendiente; variaciones de recapitulación no clasificadas como variantes manuscritas | Revisión discursiva parcial (44:5, 44:15, 44:18–34) | WLC; estudio de memoria/oralidad; aparato crítico pendiente | Pendiente |
+| Génesis 45 | Cotejo formal pendiente; sin variante manuscrita concreta demostrada en este lote | Revisión sintáctica/semántica parcial (45:5–8) | WLC; recurso morfológico de BH; versiones antiguas pendientes | Pendiente |
+| Génesis 46 | Cotejo parcial prioritario (46:26–27: 66/70 MT y 75 LXX; 4QGen-Exodᵃ fragmentario y 4QExodᵇ en Ex 1:5) | Revisión lingüística parcial (46:26–27, 46:34); cómputo no cerrado | MT/WLC, LXX, 4QGen-Exodᵃ, 4QExodᵇ (locus distinto); ediciones primarias pendientes | Pendiente |
+| Génesis 47 | Cotejo parcial (47:31: misma secuencia consonántica מטה, vocalización MT «lecho» / lectura LXX «bastón») | Revisión lingüística parcial (47:9, 47:22, 47:29–31) | MT/WLC, LXX, NET, Tov; aparato primario pendiente | Pendiente |
+| Génesis 48 | Cotejo formal pendiente; sin variante manuscrita directa demostrada en 48:15–16, 48:22 | Revisión lingüística parcial; שְׁכֶם y הַמַּלְאָךְ הַגֹּאֵל abiertos | WLC, LXX, NET; códices y aparatos críticos pendientes | Pendiente |
+| Génesis 49 | Cotejo formal pendiente; 49:10 שִׁילֹה con propuestas de lectura/segmentación no resueltas | Revisión poética/lingüística parcial (49:1, 49:4, 49:10–12, 49:22, 49:26) | WLC; versiones antiguas; NET; aparatos críticos y Qumrán pendientes de verificación directa | Pendiente |
+| Génesis 50 | Cotejo formal pendiente; sin variante manuscrita concreta demostrada en este lote | Revisión lingüística/literaria parcial (50:10–11, 50:24–26) | WLC, Éxodo 13:19, Josué 24:32, Sefaria; aparato crítico pendiente | Pendiente |
 | Éxodo 1 | Diagnóstico inicial; cotejo formal pendiente | Pendiente | Pendiente | Pendiente |
 | Éxodo 2 | Pendiente | Pendiente | Pendiente | Pendiente |
 | Éxodo 3 | Pendiente | Pendiente | Pendiente | Pendiente |
@@ -277,3 +277,24 @@ Los 153 capítulos deberán alcanzar como mínimo «revisado internamente», con
 - Ninguno de los dos capítulos se declara revisado integralmente ni aprobado por especialista externo.
 
 **Límite común:** los avances son parciales. La colación completa de todos los testigos, la revisión lingüística versículo por versículo y la verificación directa de las ediciones primarias siguen pendientes.
+
+
+## Ampliación de hallazgos — Génesis 41–50 (01-01-2027)
+
+### Génesis 41–45
+- 41:43 אַבְרֵךְ: se registran propuestas semíticas, egipcias y acadias; ninguna queda demostrada. 41:45: se mantiene la incertidumbre de los nombres egipcios.
+- 42:6–8: se conserva la asimetría narrativa de reconocimiento; no se inventa una causa.
+- 43:11: se deja abierta la identificación botánica de varios productos; evitar equivalencias demasiado específicas.
+- 43:32: la separación de mesa se registra como explicación narrativa contextual, no como regla universal sobre Egipto.
+- 44:5, 15: la repetición del verbo de adivinación se conserva como discurso de la acusación escenificada.
+- 44:18–34: se distingue la recapitulación persuasiva de Judá de una variante manuscrita; las adaptaciones de memoria/discurso no son automáticamente variantes textuales.
+- 45:5–8: se mantienen juntas la acción de los hermanos y la interpretación providencial de José; la segunda no elimina la primera.
+
+### Génesis 46–50
+- 46:26–27: se precisó la diferencia 66/70 en MT y 75 en LXX. Se corrigió la identificación de testigos: 4QExodᵇ corresponde a Éxodo 1:5, no a Génesis 46; 4QGen-Exodᵃ es fragmentario y requiere revisión directa de edición y fotografías.
+- 47:31: MT vocaliza מִטָּה («lecho»); LXX interpreta las mismas consonantes como מַטֶּה («bastón»). Se clasifica como diferencia de vocalización/interpretación del texto consonántico, no como variante consonántica demostrada.
+- 48:22: שְׁכֶם admite «porción/hombro», «ladera» y el topónimo Siquem; no se cierra la ambigüedad.
+- 49:10: שִׁילֹה continúa como locus abierto; no se inserta una interpretación mesiánica o dinástica en el texto como certeza.
+- 50:10–11: se identifica el juego toponímico אָבֵל מִצְרַיִם; 50:24–26 enlaza literariamente con Éxodo 13:19 y Josué 24:32.
+
+**Límite común:** los diez capítulos continúan en revisión parcial. No se declara completada la colación integral de manuscritos, la revisión lingüística de cada versículo ni la validación externa especializada. No se modificó el texto bíblico publicado en este lote.
