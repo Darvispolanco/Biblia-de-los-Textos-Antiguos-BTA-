@@ -118,3 +118,32 @@ La unidad tiene paralelismo poético: «escuchen mi voz / presten oído a mi pal
 ## 7. Estado editorial
 
 Génesis 4:1–26 está completo como borrador público 0.1. La página presenta el texto, las notas y el aparato en tres apartados. La publicación no equivale a certificación académica: quedan pendientes la colación completa de los testigos, la revisión lexicográfica y la evaluación externa por especialistas. Las incertidumbres se conservan explícitamente en lugar de rellenarse con conjeturas.
+
+
+## 8. Ampliación del cotejo: Génesis 4:7, 4:8 y 4:26 (31-12-2026)
+
+### 8.1 Génesis 4:7 — no resolver la sintaxis por intuición
+
+La dificultad no se limita a traducir שְׂאֵת. La secuencia presenta un infinitivo/sustantivo sin complemento expreso, una discordancia de género entre חַטָּאת (femenino) y רֹבֵץ (masculino), y sufijos masculinos en תְּשׁוּקָתוֹ y תִּמְשָׁל־בּוֹ. La lectura «pecado agazapado» es viable como personificación, pero no es una construcción gramatical trivial. También se ha propuesto que רֹבֵץ funcione sustantivamente («un acechador») y que la referencia pronominal recaiga sobre esa figura; otra propuesta reordena חַטָּאת para obtener «remisión del pecado», pero es una reconstrucción sin apoyo manuscrito conocido en el orden propuesto. Mędala documenta las interpretaciones y advierte que el pasaje no soporta conclusiones dogmáticas excesivamente precisas.
+
+**Decisión BTA:** mantener la traducción actual como provisional; no insertar palabras como «rostro» ni reordenar el hebreo. En una edición futura, explicar con más claridad que «levantamiento» es una traducción formal deliberadamente abierta y no una equivalencia española natural ya resuelta.
+
+### 8.2 Génesis 4:8 — variante de discurso
+
+El MT conserva «Caín dijo a Abel, su hermano» y continúa con la escena en el campo sin reproducir el contenido del discurso. SP y LXX incluyen una invitación equivalente a «vamos al campo»; versiones antiguas adicionales también la reflejan. La explicación de una omisión por salto visual es posible, pero no queda demostrada solo por la existencia de la frase en las versiones. También se ha defendido que el silencio sea una elipsis narrativa intencional. La evidencia de versiones antiguas no permite reconstruir automáticamente una Vorlage hebrea; deben compararse sus formas concretas y la posibilidad de expansión explicativa.
+
+**Decisión BTA:** conservar el texto base masorético sin añadir la invitación al versículo. Registrar la variante y mantener abierta la evaluación entre omisión y explicitación narrativa. No atribuir la frase a 4QGenᵇ: el fragmento no conserva el locus necesario para confirmarla.
+
+### 8.3 Génesis 4:26 — הוּחַל לִקְרֹא בְּשֵׁם יְהוָה
+
+La forma הוּחַל se ha interpretado como pasivo de חלל en el sentido de «comenzar», pero la raíz חלל tiene otros valores, entre ellos «profanar». El infinitivo לִקְרֹא puede describir la invocación/proclamación del nombre de YHWH. La lectura «entonces se comenzó a invocar el nombre de YHWH» tiene apoyo en la interpretación tradicional y en el desarrollo narrativo, pero la discusión léxica no queda cerrada por ello. La alternativa «se comenzó a profanar» debe registrarse como propuesta interpretativa, no como variante manuscrita demostrada.
+
+**Decisión BTA:** mantener «se comenzó a invocar» como lectura provisional; no cambiar el texto principal sin análisis de la forma verbal en su corpus y de la historia de interpretación.
+
+### Fuentes añadidas y alcance
+
+- Stanisław Mędala, «Gen 4:7 in the Targums and Rabbinic Literature», *Analecta Cracoviensia* 16 (1984), pp. 381–383: https://czasopisma.upjp2.edu.pl/analectacracoviensia/article/download/3182/3047
+- Notas de crítica textual de Génesis 4:8 (NET Bible), útiles como mapa de alternativas, no como edición primaria: https://classic.biblegateway.com/passage/?search=Gen.2.4-Gen.4.26&tab=notes&version=NET
+- Se requiere cotejar la edición crítica de Göttingen para LXX, la edición del SP y los manuscritos/versiones pertinentes antes de cerrar 4:8.
+
+**Estado de este suplemento:** análisis bibliográfico y textual parcial. No equivale a colación completa del capítulo, inspección directa de manuscritos ni revisión externa especializada.
