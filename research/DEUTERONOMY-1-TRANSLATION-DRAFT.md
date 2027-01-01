@@ -30,7 +30,7 @@
 
 **10.** YHWH vuestro Dios os ha multiplicado, y hoy sois numerosos como las estrellas del cielo.
 
-**11.** Que YHWH, Dios de vuestros padres, os multiplique mil veces más y os bendiga, tal como os ha prometido.
+**11.** Que YHWH, Dios de vuestros padres, os multiplique mil veces más y os bendiga, tal como os ha dicho.
 
 **12.** ¿Cómo podré yo solo soportar vuestra carga, vuestro peso y vuestras disputas?
 
@@ -56,7 +56,7 @@
 
 **23.** La propuesta me pareció buena, y tomé de entre vosotros doce hombres, uno por cada tribu.
 
-**24.** Ellos se dirigieron hacia la región montañosa, subieron y llegaron al valle de Escol; exploraron la región.
+**24.** Se volvieron, subieron a la región montañosa y llegaron hasta el valle de Escol; la exploraron.
 
 **25.** Tomaron en sus manos parte del fruto de la tierra, lo trajeron hasta nosotros y nos dieron este informe: “La tierra que YHWH nuestro Dios nos está dando es buena”.
 
@@ -72,7 +72,7 @@
 
 **31.** También en el desierto habéis visto cómo YHWH tu Dios te llevó, como un hombre lleva a su hijo, durante todo el camino que recorristeis hasta llegar a este lugar.
 
-**32.** A pesar de esto, no confiáis en YHWH vuestro Dios,
+**32.** Pero, en este asunto, no confiáis en YHWH vuestro Dios,
 
 **33.** que iba delante de vosotros por el camino para buscaros un lugar donde acampar: de noche en el fuego, para mostraros el camino por el que debíais andar, y de día en la nube”.
 
@@ -96,7 +96,7 @@
 
 **43.** »Os hablé, pero no escuchasteis. Os rebelasteis contra la orden de YHWH y actuasteis con presunción: subisteis a la región montañosa.
 
-**44.** Entonces los amorreos que habitaban en aquella región montañosa salieron a vuestro encuentro, os persiguieron como hacen las abejas y os derrotaron desde Seír hasta Hormá.
+**44.** Entonces los amorreos que habitaban en aquella región montañosa salieron a vuestro encuentro, os persiguieron como hacen las abejas y os golpearon desde Seír hasta Hormá.
 
 **45.** Regresasteis y llorasteis delante de YHWH, pero YHWH no escuchó vuestra voz ni os prestó atención.
 
@@ -117,6 +117,29 @@
 11. **1:41 — ותהינו:** «os dispusisteis con presunción» es provisional; el verbo requiere verificación lexicográfica y comparación de versiones antiguas.
 12. **1:44 — דבורים:** se conserva la comparación con abejas sin añadir detalles zoológicos.
 13. **1:46:** «tantos como los días que allí habíais permanecido» mantiene la repetición temporal del hebreo sin asignar una duración numérica.
+
+## Variantes críticas ya identificadas — decisiones abiertas
+
+### Deuteronomio 1:1
+El hebreo MT y la tradición hebrea samaritana conservan עֲרָבָה ... מוֹל סוּף, «en la Arabá, frente a Suf». La LXX vierte la primera expresión como «hacia el oeste» y la segunda como «cerca del Mar Rojo». La diferencia se registra inicialmente como interpretación geográfica griega; no se presupone una Vorlage hebrea distinta sin evidencia adicional.
+
+### Deuteronomio 1:15
+MT y SP conservan «los jefes de vuestras tribus» y «oficiales para vuestras tribus». La LXX presenta «tomé de entre vosotros» y una expresión diferente para los funcionarios vinculados a los jueces. La dirección de la variante sigue discutida; el texto de trabajo conserva provisionalmente la lectura hebrea y la nota crítica no se considera cerrada.
+
+### Deuteronomio 1:25
+El texto MT contiene la cláusula וַיָּשִׁבוּ אֹתָנוּ דָּבָר, «nos trajeron un informe», ausente en la forma más antigua reconstruida de la LXX. La lectura larga cuenta con apoyo del SP, la Peshitta y los targumim; la Vulgata sigue la forma breve. Algunos manuscritos griegos posteriores incorporan una lectura equivalente a la hebrea. El estudio de Müller y Pakkala considera probable que la forma breve de la Old Greek refleje una Vorlage hebrea anterior, pero también registra alternativas. El borrador conserva la cláusula MT solo como lectura provisional; la decisión ecléctica requiere revisión.
+
+### Deuteronomio 1:35
+MT y SP incluyen הַדּוֹר הָרָע הַזֶּה, «esta generación malvada», junto con el apoyo de la Vulgata y los targumim. La Old Greek no contiene esa expresión; algunos manuscritos griegos posteriores parecen armonizar con la tradición proto-masorética. La bibliografía consultada favorece la posibilidad de que la forma breve de la Old Greek sea anterior y que la expresión hebrea sea una ampliación interpretativa, aunque existe una explicación alternativa basada en una omisión griega. Se mantiene la lectura MT en el texto de trabajo, pero queda expresamente sin decisión definitiva.
+
+### Deuteronomio 1:39
+Las tres tradiciones no forman una simple secuencia lineal:
+- MT: contiene ambas cláusulas relativas: «vuestros pequeños, de quienes dijisteis que serían presa» y «vuestros hijos, que hoy no conocen lo bueno ni lo malo».
+- SP: conserva la primera cláusula y «vuestros hijos», pero no la segunda cláusula relativa.
+- Old Greek: presenta «vuestros pequeños que hoy no conocen lo bueno ni lo malo», sin la primera cláusula ni el sustantivo adicional «vuestros hijos».
+- 4Q35: la lectura conservada coincide en este punto con la forma breve de la Old Greek; presenta el singular ידע frente al plural ידעו del MT. La reconstrucción del comienzo del versículo en el fragmento es parcial y no debe citarse como si todo el versículo estuviera conservado.
+
+Una hipótesis publicada propone que MT combina dos ampliaciones independientes; otra explicación posible es una omisión antigua por salto visual. La relación entre las formas no está resuelta. El borrador conserva provisionalmente la lectura MT completa, sin presentarla como texto original demostrado.
 
 ## Control crítico pendiente — obligatorio antes de aprobar
 
