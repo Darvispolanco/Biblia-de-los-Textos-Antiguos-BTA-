@@ -35,16 +35,16 @@
 | Génesis 18 | Cotejo directo no cerrado; 18:3 y 18:22 analizados como problemas interpretativos/tradición escribal, no variantes manuscritas demostradas | Revisión parcial (18:3, 18:19, 18:22; resto pendiente) | TorahResource; WLC; ediciones críticas pendientes | Pendiente |
 | Génesis 19 | Cotejo formal pendiente; loci lingüísticos y narrativos 19:5, 19:8, 19:29 identificados | Revisión parcial; capítulo completo pendiente | Arnold; WLC; SP/LXX/Peshitta por cotejar | Pendiente |
 | Génesis 20 | Cotejo parcial (20:16: MT/SP/Onkelos/Peshitta) | Revisión parcial (20:12–13, 20:16; resto pendiente) | Tanakh.info; WLC; edición crítica LXX/SP pendiente | Pendiente |
-| Génesis 21 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 22 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 23 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 24 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 25 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 26 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 27 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 28 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 29 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 30 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 21 | Cotejo parcial (21:8–21, 21:13, 21:25; diferencias MT/LXX/Targum registradas) | Revisión parcial (21:8–21, 21:31–33; resto pendiente) | Ad Fontes MT/LXX/SP/Targum; edición crítica primaria pendiente | Pendiente |
+| Génesis 22 | Cotejo parcial (22:2: MT/LXX; variantes de traducción, Vorlage no demostrado) | Revisión parcial (22:2, 22:13; resto pendiente) | Ad Fontes MT/LXX/Targum; Göttingen y testigos materiales pendientes | Pendiente |
+| Génesis 23 | Cotejo parcial (23:3: MT/LXX/Vulgata/Targum) | Revisión parcial (23:3–6, 23:15; resto pendiente) | Ad Fontes; WLC; SP y Göttingen pendientes | Pendiente |
+| Génesis 24 | Cotejo parcial (24:26–27, 24:43–49: diferencias MT/LXX/Targum/Vulgata) | Revisión parcial (repetición narrativa, 24:26–27, 24:43–49) | Ad Fontes; Göttingen y testigos materiales pendientes | Pendiente |
+| Génesis 25 | Cotejo parcial (25:1–4, 25:30: MT/LXX/Targum/Vulgata) | Revisión parcial (25:23, 25:26, 25:30; resto pendiente) | Ad Fontes; WLC; aparato crítico pendiente | Pendiente |
+| Génesis 26 | Cotejo manuscrito no cerrado; loci léxicos 26:5, 26:8, 26:20–22 identificados | Revisión lingüística parcial; revisión integral pendiente | WLC; ediciones SP/LXX/Peshitta pendientes | Pendiente |
+| Génesis 27 | Cotejo parcial (27:29b, 27:38: diferencia LXX/MT; no conservado en DSS según estudio) | Revisión parcial (27:28–40; resto pendiente) | Himbaza, estudio académico; WLC; aparato Göttingen pendiente | Pendiente |
+| Génesis 28 | Cotejo manuscrito no cerrado; loci léxicos/sintácticos 28:12–17 identificados | Revisión lingüística parcial; revisión integral pendiente | WLC; SP/LXX y léxicos académicos pendientes | Pendiente |
+| Génesis 29 | Cotejo manuscrito no cerrado; revisión léxica 29:17, 29:25, 29:32–35 | Revisión lingüística parcial; revisión integral pendiente | WLC; SP/LXX/Peshitta/Qumrán por verificar | Pendiente |
+| Génesis 30 | Cotejo manuscrito no cerrado; loci léxicos 30:3, 30:8, 30:11, 30:14 | Revisión lingüística parcial; revisión integral pendiente | WLC; versiones antiguas y léxicos académicos pendientes | Pendiente |
 | Génesis 31 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 32 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 33 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
