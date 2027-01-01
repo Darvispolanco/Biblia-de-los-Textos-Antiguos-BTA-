@@ -30,3 +30,18 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 ## 5. Límites del expediente
 
 Este documento registra decisiones provisionales y problemas abiertos; no equivale a una colación completa de manuscritos ni a una edición crítica. Las identificaciones históricas, geográficas y las variantes deben seguir verificándose contra testigos antiguos pertinentes. La traducción se publica en primera edición 1.0.
+
+
+## 6. Cotejo crítico complementario — lote 41–50 (01-01-2027)
+
+### Génesis 48:15–16 — הָרֹעֶה אֹתִי y הַמַּלְאָךְ הַגֹּאֵל
+La secuencia distingue la acción del Dios ante quien caminaron los antepasados, el Dios que pastorea a Jacob y el mensajero que lo rescata. La sintaxis y la coordinación deben conservarse sin colapsar automáticamente las tres expresiones en un solo título ni separarlas como tres seres independientes mediante interpretación añadida. La forma participial הַגֹּאֵל pertenece a la raíz גאל («redimir/rescatar»), cuyo matiz debe resolverse por contexto.
+
+### Génesis 48:22 — שְׁכֶם אַחַד
+שְׁכֶם puede relacionarse con «hombro/porción» y también con el topónimo Siquem. Las interpretaciones «una porción adicional», «una ladera/cordillera» y «Siquem» han sido defendidas. La referencia a la espada y el arco y la posterior sepultura de José en Siquem son datos narrativos relevantes, pero no deciden por sí solos la sintaxis. Mantener la ambigüedad en el aparato; no declarar una de las opciones certeza léxica.
+
+**Estado:** análisis semántico parcial; no se ha demostrado variante manuscrita directa en estos loci. Colación integral pendiente.
+
+## 7. Fuentes complementarias
+- NET Bible, nota a Génesis 48:22: https://classic.net.bible.org/verse.php?book=gen&chapter=48&verse=22
+- Translation commentary, Génesis 48:22: https://tips.translation.bible/story/translation-commentary-on-genesis-4822/
