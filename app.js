@@ -19,9 +19,10 @@ function showBook(book){
  chapterGrid.innerHTML=Array.from({length:chapters[book]},(_,i)=>'<button type="button" class="chapter" data-chapter="'+(i+1)+'" aria-label="Capítulo '+(i+1)+'">'+(i+1)+'</button>').join("");
  chapterGrid.querySelectorAll("[data-chapter]").forEach(btn=>btn.addEventListener("click",()=>{
    const number=Number(btn.dataset.chapter);
-   if(book==="Levítico"&&number<=36){window.location.href="levitico-"+number+".html";return;}
+   if(book==="Levítico"&&number<=27){window.location.href="levitico-"+number+".html";return;}
    if(book==="Éxodo"&&number<=40){window.location.href="exodo-"+number+".html";return;}
-   if(book==="Génesis"&&publishedGenesis.has(number)){window.location.href="genesis-"+number+".html";return;}\n   if(book==="Números"&&number<=27){window.location.href="numeros-"+number+".html";return;}
+   if(book==="Génesis"&&publishedGenesis.has(number)){window.location.href="genesis-"+number+".html";return;}
+   if(book==="Números"&&number<=36){window.location.href="numeros-"+number+".html";return;}
    readerStatus.textContent=book+" "+number+": pendiente de investigación textual y revisión lingüística.";
    chapterGrid.querySelectorAll(".chapter").forEach(c=>c.classList.toggle("selected",c===btn));
  }));
