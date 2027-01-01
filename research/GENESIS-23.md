@@ -53,3 +53,20 @@ Traducción de trabajo desde el hebreo. La forma masorética digital representad
 - Secciones narrativas: 4.
 - Notas: 20.
 - Borrador de trabajo 0.1; requiere colación crítica verso por verso y revisión externa independiente.
+
+## 7. Ampliación del cotejo crítico y lingüístico (01-01-2027)
+
+### 7.1. Génesis 23:3 — מֵעַל פְּנֵי מֵתוֹ
+La expresión hebrea es literalmente «de delante de su muerto». La LXX conserva una formulación cercana («de su muerto»), mientras la Vulgata la interpreta como apartarse de los deberes/ritos funerarios. La expansión latina es interpretación de la escena, no evidencia de una Vorlage hebrea distinta. La traducción española debe preservar el movimiento narrativo sin importar al texto hebreo la explicación latina.
+### 7.2. Génesis 23:4 — גֵּר־וְתוֹשָׁב
+La pareja nominal combina las ideas de extranjero/residente y habitante temporal. No debe reducirse a «extranjero» solamente si se pretende preservar ambos componentes. Revisar la traducción de cada sustantivo y su función legal-social en el diálogo.
+### 7.3. Génesis 23:6 — נְשִׂיא אֱלֹהִים
+La expresión puede funcionar como elogio intensivo («príncipe poderoso», «hombre eminente») y no obliga a entender que los hablantes declaran a Abraham un gobernante divino. La nota debe distinguir la forma hebrea de su fuerza idiomática contextual.
+### 7.4. Génesis 23:15 — cuatrocientos siclos
+La transacción emplea lenguaje comercial y una cifra de peso. No convertir «siclo» en moneda acuñada; es unidad de peso/valor en contexto antiguo. No añadir equivalencia monetaria moderna sin base metrológica y cronológica.
+### 7.5. Decisión
+No se modifica el texto principal. Se documentan los valores literales e idiomáticos y se evita tratar la paráfrasis latina como variante del hebreo.
+
+### Fuentes añadidas
+- Ad Fontes, Génesis 23:3, paralelo MT/LXX/Targum/Vulgata: https://adfonteslibrary.org/genesis-23
+- Texto hebreo WLC, Génesis 23: https://www.blueletterbible.org/wlc/gen/23/
