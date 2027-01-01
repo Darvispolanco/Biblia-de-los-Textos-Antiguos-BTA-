@@ -7,6 +7,7 @@ let testament="old";
 const grid=document.querySelector("#bookGrid"),search=document.querySelector("#bookSearch");
 const reader=document.querySelector("#bookReader"),readerTitle=document.querySelector("#readerTitle"),chapterGrid=document.querySelector("#chapterGrid"),readerStatus=document.querySelector("#readerStatus");
 function render(){
+ const staticLibrary=document.querySelector("#staticLibrary");if(staticLibrary)staticLibrary.hidden=true;
  const books=testament==="old"?oldBooks:newBooks,q=search.value.trim().toLocaleLowerCase("es"),filtered=books.filter(b=>b.toLocaleLowerCase("es").includes(q));
  grid.innerHTML=filtered.map((b)=>'<button class="book" type="button" data-book="'+b.replaceAll('"','&quot;')+'" aria-controls="bookReader"><span>'+b+'</span><small>'+chapters[b]+' cap.</small></button>').join("");
  document.querySelector("#emptyState").hidden=filtered.length!==0;
