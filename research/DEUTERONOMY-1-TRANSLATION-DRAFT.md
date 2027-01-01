@@ -58,7 +58,7 @@
 
 **24.** Se volvieron, subieron a la región montañosa y llegaron hasta el valle de Escol; la exploraron.
 
-**25.** Tomaron en sus manos parte del fruto de la tierra, lo bajaron hasta nosotros y nos dieron un informe, diciendo: “La tierra que YHWH nuestro Dios nos está dando es buena”.
+**25.** Tomaron en sus manos parte del fruto de la tierra, lo trajeron hasta nosotros y nos dieron un informe, diciendo: “La tierra que YHWH nuestro Dios nos está dando es buena”.
 
 **26.** »Pero vosotros no quisisteis subir y os rebelasteis contra la orden de YHWH vuestro Dios.
 
@@ -90,7 +90,7 @@
 
 **40.** En cuanto a vosotros, volveos y partid hacia el desierto, por el camino del mar de Suf”.
 
-**41.** »Entonces me respondisteis: “Hemos pecado contra YHWH. Nosotros subiremos y combatiremos, conforme a todo lo que YHWH nuestro Dios nos ha ordenado”. Cada uno se ciñó sus armas de guerra y os dispusisteis con presunción a subir a la región montañosa.
+**41.** »Entonces me respondisteis: “Hemos pecado contra YHWH. Nosotros subiremos y combatiremos, conforme a todo lo que YHWH nuestro Dios nos ha ordenado”. Cada uno se ciñó sus armas de guerra y os atrevisteis a subir a la región montañosa.
 
 **42.** Pero YHWH me dijo: “Diles: ‘No subáis ni combatáis, porque yo no estoy en medio de vosotros; no sea que seáis derrotados delante de vuestros enemigos’”.
 
@@ -114,9 +114,9 @@
 8. **1:24 — נחל אשכול:** «valle de Escol» evita presuponer un río permanente.
 9. **1:31:** el hebreo cambia a segunda persona singular («te llevó») dentro de un discurso dirigido colectivamente; se conserva el singular.
 10. **1:35:** la fórmula de juramento se vierte como prohibición de que alguien de esa generación vea la tierra; se revisará con la sintaxis completa y los testigos antiguos.
-11. **1:41 — ותהינו:** «os dispusisteis con presunción» es provisional; el verbo requiere verificación lexicográfica y comparación de versiones antiguas.
+11. **1:41 — ותהינו:** «os atrevisteis» es provisional: ותהינו es un verbo de interpretación discutida. La propuesta de Weinfeld se aproxima a «atreverse»; Rashi lo relaciona con הננו de Números 14:40 y entiende que se dispusieron a subir. No se ha resuelto aquí la cuestión etimológica. Véase https://mg.alhatorah.org/Full/Devarim/1/41 y https://gloss.ibc.oarc.science/en/4935 .
 12. **1:44 — דבורים:** se conserva la comparación con abejas sin añadir detalles zoológicos.
-13. **1:46:** «tantos como los días que allí habíais permanecido» mantiene la repetición temporal del hebreo sin asignar una duración numérica.
+13. **1:46:** «tantos como los días que allí habíais permanecido» mantiene la repetición temporal del hebreo sin asignar una duración numérica. La frase es difícil y no se debe completar con una cifra no expresada; véase https://www.sefaria.org/Deuteronomy.1.46 .
 
 ## Variantes críticas ya identificadas — decisiones abiertas
 
