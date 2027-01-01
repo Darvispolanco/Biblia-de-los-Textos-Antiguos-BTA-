@@ -25,16 +25,16 @@
 | Génesis 8 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 9 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 10 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 11 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 12 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 13 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 14 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 15 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 16 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 17 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 18 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 19 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 20 | Pendiente | Pendiente | Pendiente | Pendiente |
+| Génesis 11 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 12 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 13 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 14 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 15 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 16 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 17 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 18 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 19 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 20 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 21 | Pendiente | Pendiente | Pendiente | Pendiente |
 | Génesis 22 | Pendiente | Pendiente | Pendiente | Pendiente |
 | Génesis 23 | Pendiente | Pendiente | Pendiente | Pendiente |
