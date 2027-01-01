@@ -298,3 +298,12 @@ Los 153 capítulos deberán alcanzar como mínimo «revisado internamente», con
 - 50:10–11: se identifica el juego toponímico אָבֵל מִצְרַיִם; 50:24–26 enlaza literariamente con Éxodo 13:19 y Josué 24:32.
 
 **Límite común:** los diez capítulos continúan en revisión parcial. No se declara completada la colación integral de manuscritos, la revisión lingüística de cada versículo ni la validación externa especializada. No se modificó el texto bíblico publicado en este lote.
+
+
+## Consolidación maestra de Génesis 1–50 (01-01-2027)
+
+Se creó el expediente `research/CONSOLIDADO-CRITICO-GENESIS-01-50.md`, que reúne los hallazgos de los 50 capítulos, clasifica por separado variantes consonánticas, vocalización, interpretaciones de versiones, cuestiones lingüísticas y recepción/paráfrasis, y establece prioridades para la colación primaria.
+
+**Estado confirmado:** 50/50 expedientes de capítulo con observaciones parciales; 0/50 capítulos con colación integral cerrada; 0/50 con revisión lingüística integral cerrada; 0/50 aprobados editorialmente. Esta consolidación es documental: no modifica el texto bíblico publicado ni convierte avances parciales en aprobación.
+
+**Prioridades inmediatas:** Gn 1:9; 2:2; 4:8; 5 y 11:10–32; 6:3; 10:24; 14:22; 16:12; 17:14; 21:16,25; 27:29,38; 46:26–27; 47:31; 49:10. Las ediciones y fotografías primarias deben verificarse antes de cerrar las lecturas.
