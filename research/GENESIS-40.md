@@ -33,3 +33,17 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites
 Las interpretaciones de los sueños son parte del relato narrativo; no constituyen una técnica universal de predicción. Los títulos de los funcionarios se traducen funcionalmente sin reconstruir rangos modernos.
+
+
+## 6. Cotejo crítico complementario — lote 31–40 (01-01-2027)
+
+### Génesis 40:8 — פִּתְרֹנִים
+La pregunta de José atribuye a Dios las interpretaciones; no presenta una técnica autónoma ni un procedimiento replicable para interpretar sueños. La traducción debe preservar la forma interrogativa y la atribución divina expresada en el hebreo.
+
+### Génesis 40:13 y 40:19 — יִשָּׂא פַרְעֹה אֶת־רֹאשֶׁךָ
+La misma fórmula se aplica a los dos funcionarios, pero el añadido מֵעָלֶיךָ en 40:19 cambia el resultado de manera decisiva. Debe conservarse la repetición para que la inversión narrativa permanezca visible; no se debe homogeneizar ambos anuncios.
+
+### Génesis 40:16 — סַלֵּי חֹרִי
+La expresión de las cestas requiere revisión lexicográfica específica; no se fija una identificación técnica del material o tipo de cesta sin apoyo adicional. La descripción de los alimentos en la cesta superior debe traducirse según el texto, sin añadir detalles sobre la preparación egipcia que el versículo no expresa.
+
+**Estado del capítulo:** análisis semántico parcial; no se ha identificado en esta revisión una variante manuscrita concreta que justifique alterar el texto. Colación formal y verificación de ediciones críticas pendientes.
