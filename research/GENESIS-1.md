@@ -1209,3 +1209,21 @@ Se corrigió:
 La corrección distingue נֶפֶשׁ חַיָּה de רוּחַ y debe leerse en relación con los usos de נֶפֶשׁ חַיָּה en 1:20, 1:21 y 1:24. No implica que la discusión léxica esté cerrada ni sustituye la colación de las ediciones críticas.
 
 **Estado:** corrección léxica aplicada en la rama de revisión; colación crítica integral y revisión especializada independiente siguen pendientes.
+
+
+## 36. Revisión integral adicional del texto español — loci corregidos
+
+Se cotejó de nuevo la redacción española de los 31 versículos con las formas hebreas transcritas en este expediente. Se aplicaron cuatro ajustes en la página de lectura:
+
+1. **1:14 — אֹתֹת / מוֹעֲדִים.** La expresión contiene dos elementos coordinados: «señales» y «tiempos señalados». La versión anterior «señalar tiempos establecidos» comprimía la relación y no conservaba explícitamente el sustantivo אֹתֹת. Se corrigió a «que sirvan como señales, para tiempos señalados, días y años».
+2. **1:24 — חַיַּת הָאָרֶץ.** Se distinguió este grupo de בְּהֵמָה (ganado/bestias) mediante «animales silvestres», en vez del genérico «animales de la tierra». Es una equivalencia contextual, no una categoría zoológica moderna.
+3. **1:25 — חַיַּת הָאָרֶץ.** Se aplicó la misma distinción en la descripción de la ejecución.
+4. **1:26 — וְיִרְדּוּ.** Se aclaró el sujeto plural en español con «que ellos gobiernen», evitando que el lector relacione el verbo plural con un sujeto singular inmediato sin recuperar el referente colectivo.
+
+La auditoría también confirmó que la página contiene los 31 versículos en orden. Se revisaron especialmente las correspondencias de los bloques 1:1–5, 1:6–10, 1:11–19, 1:20–25 y 1:26–31. Las expresiones discutidas en 1:1–2, 1:6, 1:9, 1:20–21 y 1:30 conservan decisiones provisionales que no deben elevarse a certezas semánticas.
+
+### Límites de esta revisión
+
+Esta pasada permite corregir correspondencias lingüísticas claras, pero no convierte automáticamente el capítulo en una edición crítica certificada. La sintaxis de בְּרֵאשִׁית (1:1), el sentido contextual de רוּחַ אֱלֹהִים (1:2), la equivalencia de רָקִיעַ (1:6–8), la variante de 1:9, las diferencias de 1:14–15 y otros loci del aparato requieren decisión basada en los aparatos primarios y evidencia material. La evaluación semántica tampoco sustituye la revisión de un especialista independiente.
+
+**Resultado de la pasada:** correcciones lingüísticas aplicadas; 31/31 versículos presentes y secuenciales; aprobación crítica definitiva: **NO OTORGADA**.
