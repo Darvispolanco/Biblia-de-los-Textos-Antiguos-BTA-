@@ -41,3 +41,18 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 - Secciones narrativas: 4.
 - Notas: 15.
 - Borrador público 0.1. No es edición crítica final ni traducción certificada.
+
+## 7. Ampliación del cotejo crítico y lingüístico (01-01-2027)
+
+### 7.1. Génesis 28:12 — סֻלָּם
+El sustantivo סֻלָּם aparece aquí como término singular y no vuelve a aparecer en el texto bíblico hebreo. «Escalera» es una traducción tradicional; «rampa» o «escalinata» se han propuesto por comparación semítica y por la imagen de ascenso/descenso. La traducción no debe afirmar que el hebreo describe una escalera moderna ni una estructura arqueológica identificada.
+### 7.2. Génesis 28:13 — נִצָּב עָלָיו
+La frase puede entenderse como YHWH situado «sobre ella/él» o «junto a él», dependiendo del referente de עָלָיו y la escena. La ambigüedad del pronombre debe documentarse y no resolverse por teología sistemática. Revisar la referencia de Jacob, la escalera y el lugar.
+### 7.3. Génesis 28:17 — מַה־נּוֹרָא
+La expresión transmite temor reverencial/impresionante, no necesariamente terror psicológico. «Terrible» en español contemporáneo puede inducir una connotación distinta; evaluar «temible» o «sobrecogedor» según consistencia del proyecto.
+### 7.4. Testigos y decisión
+No se ha confirmado una variante manuscrita específica para estos loci en las fuentes consultadas. Se trata de cuestiones léxicas y sintácticas. No se cambia el texto principal en este lote; la revisión de versiones antiguas y de manuscritos físicos queda pendiente.
+
+### Fuentes añadidas
+- Texto hebreo WLC, Génesis 28: https://www.blueletterbible.org/wlc/gen/28/
+- Recursos de gramática hebrea citados en el protocolo metodológico general; análisis de léxico específico pendiente de edición lexicográfica académica.
