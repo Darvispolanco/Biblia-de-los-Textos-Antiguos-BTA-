@@ -873,3 +873,20 @@ También se verificó que **BHQ Génesis sí está publicada**: fascículo 1, ed
 - John W. Wevers, ed., *Genesis*, *Septuaginta: Vetus Testamentum Graecum* 1 (Göttingen: Vandenhoeck & Ruprecht, 1974).
 - L. F. Giron Blanc, ed., *Pentateuco Hebreo-Samaritano: Genesis. Edición crítica sobre la base de Manuscritos inéditos*, TE 15 (Madrid: Instituto Arias Montano, 1976).
 - Ronald S. Hendel, *The Text of Genesis 1–11: Textual Studies and Critical Edition* (Oxford: Oxford University Press, 1998), xii–xiii, 119–150.
+
+
+## 33. Revisión sintáctica focal — Génesis 10:11–12
+
+### 10:11 — אַשּׁוּר como sujeto o destino
+
+La secuencia hebrea es מִן־הָאָרֶץ הַהִוא יָצָא אַשּׁוּר וַיִּבֶן: «de aquella tierra salió Asur y edificó». La traducción anterior «salió hacia Asur» hacía explícita una relación direccional que no está marcada por una preposición en el hebreo. La LXX y la Vulgata representan a Assur como sujeto de «salió»; también la lectura directa de la secuencia hebrea permite ese análisis. Existe una alternativa interpretativa, muy extendida en traducciones modernas, que entiende a Nimrod como sujeto tácito y Asur/Asiria como destino. No se debe ocultar esta alternativa, pero tampoco introducir «hacia» como si estuviera escrito.
+
+**Corrección BTA aplicada:** «De aquella tierra salió Asur y edificó Nínive, Rejobot-Ir y Cálaj». Se mantiene el análisis alternativo en la nota, sin presentarlo como imposible.
+
+### 10:12 — הִוא הָעִיר הַגְּדֹלָה
+
+Se registra por separado la dificultad del referente de «ella es la gran ciudad». La proximidad sintáctica favorece Resén como antecedente inmediato, mientras que la identificación histórica de la gran ciudad con Nínive aparece en interpretaciones posteriores. No se sustituye el topónimo ni se armoniza la frase con una reconstrucción geográfica externa.
+
+**Fuentes de contraste:** el texto hebreo y las versiones paralelas de Génesis 10:11 en Tanakh.info/Sefaria; la discusión de alternativas en AlHaTorah; Douglas Petrovich, «Identifying Nimrod of Genesis 10 with Sargon of Akkad by Exegetical and Archaeological Means», *JETS* 56/2 (2013), pp. 273–305. Petrovich documenta la lectura de destino como opción y reconoce la dificultad gramatical de la falta de preposición; su propuesta histórica general no se adopta como criterio textual de BTA.
+
+**Estado:** corrección sintáctica aplicada en el texto de trabajo; el análisis de 10:11 no se considera cerrado hasta contrastar el comentario de BHQ y los testigos/versiones primarios de forma directa.
