@@ -899,9 +899,11 @@ En 1:29 Dios entrega a la humanidad las plantas que producen semilla y los árbo
 
 El texto presenta una asignación vegetal para la humanidad y para los animales. La traducción debe expresar lo que el pasaje dice sin convertirlo, por sí sola, en una reconstrucción exhaustiva de la dieta de todas las épocas narrativas posteriores. La relación con otros pasajes bíblicos pertenece al comentario intertextual, no a una interpolación en el texto traducido.
 
-### 23.4 רוּחַ חַיִּים
+### 23.4 נֶפֶשׁ חַיָּה
 
-רוּחַ tiene un campo semántico amplio: viento, aliento, espíritu. En 1:30 el contexto de criaturas vivientes y respiración favorece el campo de aliento/vida. No debe trasladarse automáticamente la lectura teológica de רוּחַ אֱלֹהִים en 1:2 a esta construcción distinta.
+La expresión de Génesis 1:30 es נֶפֶשׁ חַיָּה (*néfesh ḥayyāh*), no רוּחַ חַיִּים (*rúaj ḥayyim*). Por tanto, no debe describirse aquí como si contuviera el sustantivo רוּחַ («viento/aliento/espíritu»). נֶפֶשׁ puede designar un ser viviente, vida o la vida de una criatura según la construcción; חַיָּה expresa «viviente». En este contexto, la frase caracteriza a los seres que reciben alimento. La traducción «tiene aliento de vida» introducía «aliento», término que no aparece en esta cláusula, y podía confundirla con otras construcciones del capítulo. Se ajustó el texto de trabajo a «todo ser que se arrastra sobre la tierra y tiene vida».
+
+La expresión debe cotejarse además con נֶפֶשׁ חַיָּה en 1:20, 1:21 y 1:24 para mantener una terminología coherente sin borrar las diferencias sintácticas entre los versículos.
 
 ### 23.5 Estado textual y confianza
 
@@ -1194,3 +1196,16 @@ La primera diferencia afecta el sustantivo que sigue a «en un solo…»; la seg
 **Alcance:** las dos correcciones se aplicaron a `genesis-1.html` en la rama `review/cotejo-critico-pentateuco`. No modifican la lectura hebrea base ni resuelven variantes manuscritas. Son ajustes de correspondencia morfosintáctica entre el texto hebreo de referencia y la traducción española.
 
 **Estado:** control puntual aplicado. Génesis 1 sigue sin aprobación de colación crítica integral: continúan pendientes la consulta directa de los aparatos críticos completos, la verificación paleográfica de los fragmentos pertinentes y la revisión especializada independiente.
+
+
+## 35. Corrección léxica — Génesis 1:30
+
+En la revisión del texto y del expediente se detectó una identificación incorrecta de la expresión de Génesis 1:30. El hebreo contiene **נֶפֶשׁ חַיָּה** (*néfesh ḥayyāh*), no **רוּחַ חַיִּים** (*rúaj ḥayyim*). El expediente había usado por error el segundo rótulo y la traducción «aliento de vida» podía introducir un componente léxico —«aliento»— que no aparece en esta cláusula.
+
+Se corrigió:
+- el encabezado y el análisis de la sección 23.4 para identificar correctamente נֶפֶשׁ חַיָּה;
+- el texto de Génesis 1:30, que ahora dice «todo ser que se arrastra sobre la tierra y tiene vida».
+
+La corrección distingue נֶפֶשׁ חַיָּה de רוּחַ y debe leerse en relación con los usos de נֶפֶשׁ חַיָּה en 1:20, 1:21 y 1:24. No implica que la discusión léxica esté cerrada ni sustituye la colación de las ediciones críticas.
+
+**Estado:** corrección léxica aplicada en la rama de revisión; colación crítica integral y revisión especializada independiente siguen pendientes.
