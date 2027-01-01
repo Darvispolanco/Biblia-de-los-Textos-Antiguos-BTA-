@@ -820,3 +820,38 @@ Se realizó una lectura continua de los 46 versículos de Génesis 6–7, contra
 - No se certifican los capítulos 6 ni 7; siguen pendientes el cotejo integral de testigos, la revisión externa independiente y la validación final.
 
 **Resultado de este lote de control:** 46/46 versículos leídos en segunda pasada de traducción; 4 correcciones aplicadas (6:12, 6:13, 6:22 y 7:23). Esto no equivale a 2/2 capítulos definitivamente cotejados.
+
+
+## 31. Segunda pasada continua de traducción — Génesis 8–10
+
+Se realizó una lectura continua de los 83 versículos de Génesis 8–10, revisando la secuencia española, las formas verbales, las relaciones sintácticas y la coherencia de las notas con el texto que se muestra. Esta pasada no reemplaza la colación externa completa de cada testigo.
+
+### Correcciones aplicadas
+
+1. **Génesis 9:13 — נָתַתִּי.** Se cambió «pongo mi arco» por «he puesto mi arco». La forma hebrea es perfecto de primera persona; la traducción actual conserva el valor de acción establecida.
+2. **Génesis 9:26–27 — לָמוֹ.** Se cambió «su siervo» por «siervo de ellos», para reflejar el valor plural de la forma hebrea y evitar que el español sugiera un poseedor singular.
+3. **Génesis 9:27 — וְיִשְׁכֹּן.** Se explicitó «que Jafet habite» en lugar de dejar un sujeto español ambiguo, pues el sujeto implícito más inmediato es Jafet. La decisión queda registrada como análisis sintáctico del texto transmitido.
+4. **Génesis 9:4 — nota de traducción.** Se corrigió la nota para que ya no recomiende «es decir», eliminado previamente del texto. La nota actual reconoce la secuencia nominal compacta בָּשָׂר בְּנַפְשׁוֹ דָמוֹ.
+5. **Génesis 9:20 — nota de traducción.** Se actualizó la nota para que describa la redacción vigente «Noé, hombre del suelo» y no una formulación anterior que ya no aparece en el texto.
+
+### Control continuo por versículo
+
+- **Génesis 8:1–5:** se revisaron la fórmula וַיִּזְכֹּר, el valor contextual de רוּחַ, el cierre de las fuentes y la secuencia de fechas. Las diferencias cronológicas de 8:4 permanecen registradas por testigo y no se armonizan.
+- **Génesis 8:6–12:** se revisaron la construcción de cuarenta días, el movimiento del cuervo, el envío de la paloma, la hoja de olivo y las formas וַיָּחֶל / וַיִּיָּחֶל. La morfología de יחל sigue abierta; «esperó» es decisión semántica provisional.
+- **Génesis 8:13–19:** se revisaron las dos fechas de tierra seca, la retirada de la cubierta, la orden de salir y la lista de animales. Se mantiene anotada la diferencia entre 8:17 MT/SP y LXX, así como la transposición de 8:19 propuesta por Hendel; no se elevan a certeza sin revisar las ediciones críticas pertinentes.
+- **Génesis 8:20–22:** se revisaron el altar, los holocaustos, רֵיחַ הַנִּיחֹחַ, la cláusula de 8:21 y los pares temporales de 8:22. El valor concesivo de כִּי en 8:21 se mantiene como interpretación contextual; no se presenta como la única posibilidad sintáctica.
+- **Génesis 9:1–7:** se revisaron la bendición, los dos sustantivos de temor, la concesión de alimento, la secuencia carne/vida/sangre, la frase difícil de 9:5, בָּאָדָם en 9:6 y el imperativo de 9:7. La alternativa instrumental / de valor de בָּאָדָם sigue en el aparato.
+- **Génesis 9:8–17:** se revisaron las fórmulas de pacto, los referentes de «ustedes», el alcance de «toda carne», la señal del arco y las formas verbales. Se corrigió נָתַתִּי en 9:13; los pluses y diferencias de 9:10–16 continúan documentados como variantes de los testigos, no como meras diferencias de estilo.
+- **Génesis 9:18–29:** se revisaron la genealogía, אִישׁ הָאֲדָמָה, la secuencia narrativa de 9:21–24, el destinatario de la declaración sobre Canaán y el juego verbal de Jafet. Se ajustaron לָמוֹ en 9:26–27 y el sujeto implícito de וְיִשְׁכֹּן en 9:27. No se añade al texto ninguna conducta de Cam que el hebreo no exprese.
+- **Génesis 10:1–5:** se revisaron la fórmula תּוֹלְדֹת, las formas de 10:1, los nombres de Jafet, Rodanim/Dodanim y la sintaxis de 10:5. La forma «Rodanim» sigue siendo provisional; אִיֵּי admite «islas» o regiones costeras.
+- **Génesis 10:6–14:** se revisaron los nombres de Cam, Cus y Misráyim, las genealogías y la sintaxis de 10:11–12. La traducción «salió hacia Asur» sigue siendo una interpretación discutida de la relación entre Nimrod, Asur y las ciudades; no se trata como equivalencia literal indiscutible.
+- **Génesis 10:15–20:** se revisaron los nombres de Canaán, la secuencia de sus clanes y los límites territoriales. Las identificaciones geográficas se mantienen sin convertirlas en coordenadas modernas.
+- **Génesis 10:21–32:** se revisaron la relación sintáctica entre Sem y Jafet, los hijos de Sem y Aram, la genealogía de Arpacsad, Péleg, la lista de Joctán y las fórmulas de cierre. La inserción de Cainán en la LXX permanece separada de la lectura MT/SP.
+
+### Límites y estado
+
+- 83/83 versículos han recibido una segunda lectura continua de traducción y filología.
+- Se aplicaron tres ajustes al texto de Génesis 9:13 y 9:26–27; también se sincronizaron dos notas en ese capítulo.
+- La lectura continua no equivale a un aparato exhaustivo de todos los testigos ni a una aprobación de los capítulos.
+- Permanecen pendientes la verificación directa de BHQ, Göttingen, la edición crítica mayor del SP y los fragmentos pertinentes de Qumrán; también la revisión externa independiente.
+- Génesis 8–10 no se certifican como definitivos. El lote 6–10 continúa abierto.
