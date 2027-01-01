@@ -304,7 +304,7 @@ Hutzli distingue las diferencias entre testigos (MT, SP, LXX, siríaco, 4QCommGe
 
 **Fuente primaria de esta ampliación:** Jürg Hutzli, *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40* (Mohr Siebeck, 2023), pp. 103–106 y 134–136, DOI 10.1628/978-3-16-161641-9. El texto completo abierto fue consultado en formato digital.
 
-**Estado:** ampliación documental de loci seleccionados; no equivale a aparato exhaustivo de los 152 versículos del lote ni a cotejo directo de BHQ, Göttingen, edición crítica mayor del SP o DJD. No se certifica ningún capítulo.
+**Estado:** ampliación documental de loci seleccionados; no equivale a aparato exhaustivo de los 129 versículos del lote ni a cotejo directo de BHQ, Göttingen, edición crítica mayor del SP o DJD. No se certifica ningún capítulo.
 
 
 ## 15. Revisión morfológica versículo por versículo — Génesis 6 (primera pasada)
@@ -385,7 +385,7 @@ Hutzli distingue las diferencias entre testigos (MT, SP, LXX, siríaco, 4QCommGe
 
 La lectura morfológica anterior se formula sobre el texto hebreo de trabajo y debe contrastarse en la siguiente pasada con una edición diplomática identificada, léxicos y gramáticas de hebreo bíblico. La documentación de variantes del diluvio se contrasta con Jürg Hutzli, *The Origins of P* (Mohr Siebeck, 2023), pp. 103–107. Hutzli distingue explícitamente las diferencias entre testigos de las hipótesis sobre capas literarias; por ejemplo, su discusión de Génesis 8:6–7 clasifica el envío del cuervo como problema de atribución literaria debatida, no como variante manuscrita por sí misma. También analiza 9:1 y 9:7 como diferencias textuales específicas, sin que la hipótesis redaccional convierta automáticamente esas diferencias en lecturas manuscritas.
 
-**Control de honestidad:** esta pasada cubre morfología de 46/152 versículos (Génesis 6–7), no los 152. No se declara que cada forma haya sido aún verificada contra BHQ, Göttingen y la edición crítica mayor del SP. Las formas con análisis dudoso quedan marcadas para una segunda comprobación y no se presentan como dictamen definitivo.
+**Control de honestidad:** esta pasada cubre morfología de 46/129 versículos (Génesis 6–7), no los 152. No se declara que cada forma haya sido aún verificada contra BHQ, Göttingen y la edición crítica mayor del SP. Las formas con análisis dudoso quedan marcadas para una segunda comprobación y no se presentan como dictamen definitivo.
 
 
 ## 18. Revisión morfológica versículo por versículo — Génesis 8 (primera pasada)
@@ -471,7 +471,7 @@ La lectura morfológica anterior se formula sobre el texto hebreo de trabajo y d
 - Génesis 7: 24/24 versículos recorridos.
 - Génesis 8: 22/22 versículos recorridos.
 - Génesis 9: 29/29 versículos recorridos.
-- Total: 97/152 versículos (63,8 %) con primera pasada morfológica documentada.
+- Total: 97/129 versículos (63,8 %) con primera pasada morfológica documentada.
 - Pendiente de esta fase: Génesis 10, 32 versículos.
 - Pendiente después de la primera pasada: segunda revisión de formas dudosas, cotejo versículo por versículo con ediciones críticas, verificación de cobertura Qumrán y revisión lingüística integral.
 - Ningún capítulo del lote queda certificado como definitivo.
