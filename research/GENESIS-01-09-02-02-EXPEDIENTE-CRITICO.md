@@ -162,3 +162,21 @@ La explicación armonizadora para la lectura «sexto» es plausible: evita la im
 - *The Dead Sea Scrolls Study Edition*, vol. 1, inventario de 4QGenʰ¹ y 4QGenᵏ y sus loci conservados.
 
 **Límite de esta revisión:** se han verificado los registros oficiales de identificación y localización fotográfica y se ha contrastado bibliografía textual especializada. No se afirma haber completado una inspección paleográfica propia de todas las letras de las láminas DJD; esa verificación sigue abierta.
+
+
+## 8. Comprobación de la edición de Davila (DJD XII, pp. 61–62 y 77–78)
+
+Se consultó el texto digitalizado de la edición de 1994; su OCR hebreo es defectuoso y no sustituye la inspección de las fotografías. Fuente: https://www.scribd.com/document/929201148/Qumran-Cave-4-VII-Genesis-to-Numbers-Discoveries-in-the-Eugene-Ulrich-Frank-Moore-Cross-James-R-Davila-Jastram-WeLib-org
+
+### Gn 1:9
+- Davila, p. 62, registra מקוה frente a מקום en el tercer renglón de 4QGenʰ¹. Describe el fragmento como tres palabras de Gn 1:8–10; propone una datación paleográfica aproximada en el tercer cuarto del siglo I a. C. No se ha verificado aquí cada trazo sobre la lámina.
+- La lectura מקוה se distingue de מקום; la diferencia no autoriza a atribuir al fragmento toda la cláusula. El texto de 4QGenᵏ, fragmento 1, conserva parcialmente la expresión de cumplimiento; Davila discute en p. 77 la cláusula extensa y favorece su originalidad por la estructura narrativa, sin que toda ella esté físicamente conservada.
+- Aparato provisional: מקום (MT, SP, 4QGenᵇ) / מקוה (4QGenʰ¹; LXX ofrece equivalente semántico). La cláusula adicional debe registrarse por separado; la reconstrucción no es transcripción diplomática. Se mantiene la decisión editorial anterior sin atribuir letras no comprobadas.
+
+### Gn 2:2
+- Davila, p. 78, fragmento 4 de 4QGenᵏ, declara expresamente que la reconstrucción no permite decidir entre השביעי y הששי. Esta limitación procede del editor del manuscrito, no solo de la evaluación moderna.
+- Aparato: השביעי (MT) / הששי (SP, LXX, Peshitta, como equivalentes de la lectura); 4QGenᵏ: indeterminado en este punto. No utilizar el fragmento como voto a favor de ninguna de las dos lecturas.
+- Corrección de localización: 393 es un identificador de placa fotográfica PAM/IAA, no el número de lámina de DJD XII. El volumen ubica 4QGenʰ y 4QGenᵏ en la lámina XII; la ficha B-362097 identifica el fragmento fotográfico 6 de la placa 393. No confundir ese número fotográfico con el fragmento 4 de la edición de 4QGenᵏ.
+- Se conserva provisionalmente «séptimo día» en la traducción, sin atribuirlo a 4QGenᵏ.
+
+**Estado:** aparato documental actualizado; inspección paleográfica directa de las láminas y transcripción diplomática propia todavía pendientes. El OCR consultado invierte y deforma caracteres hebreos; no permite certificar letras visibles por cuenta propia. No se declara cerrado el aparato paleográfico.
