@@ -58,7 +58,7 @@
 
 **24.** Se volvieron, subieron a la región montañosa y llegaron hasta el valle de Escol; la exploraron.
 
-**25.** Tomaron en sus manos parte del fruto de la tierra, lo trajeron hasta nosotros y nos dieron este informe: “La tierra que YHWH nuestro Dios nos está dando es buena”.
+**25.** Tomaron en sus manos parte del fruto de la tierra, lo trajeron hasta nosotros y nos trajeron un informe, diciendo: “La tierra que YHWH nuestro Dios nos está dando es buena”.
 
 **26.** »Pero vosotros no quisisteis subir y os rebelasteis contra la orden de YHWH vuestro Dios.
 
