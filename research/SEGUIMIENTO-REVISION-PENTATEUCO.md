@@ -4,6 +4,13 @@
 **Regla:** no iniciar Deuteronomio hasta completar el cotejo y la revisión de estos cuatro libros, corregir los hallazgos y cerrar la validación editorial.  
 **Estado al abrir este expediente:** revisión iniciada; ningún capítulo tiene aprobación crítica y lingüística independiente.
 
+
+## Actualización de auditoría por lotes — 1 de enero de 2027
+
+Se consolidó una primera pasada crítica de los 50 capítulos de Génesis en diez expedientes de cinco capítulos cada uno (véase el índice en `GENESIS-PROGRESS.md`). Esta pasada organiza y amplía loci conocidos; no convierte el trabajo parcial en cotejo definitivo. El estado de Génesis sigue siendo **0/50 capítulos cerrados** en colación crítica integral y **0/50** en revisión lingüística integral. La revisión externa especializada continúa pendiente.
+
+Correcciones editoriales verificadas en esta pasada: Génesis 5 (dato de Lamec en la tabla SP: 53, no 63), Génesis 16:12 (lectura «habitará en presencia») y Génesis 18:10 (lectura «por este tiempo el año que viene»). Las correcciones de 16:12 y 18:10 están aplicadas en el HTML de la rama de investigación; aún requieren validación y publicación por el flujo editorial.
+
 ## Estados
 - **Pendiente:** no se ha completado la colación formal.
 - **En cotejo:** testigos y variantes comprobados locus por locus.
