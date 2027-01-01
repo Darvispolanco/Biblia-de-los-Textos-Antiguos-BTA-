@@ -353,3 +353,14 @@ Se añadió la cautela de que la lectura de 4QCommGenᵃ se cita desde el análi
 También se corrigió la nota de 7:16: el hebreo no contiene el sustantivo «puerta», por lo que la traducción de trabajo «YHWH cerró detrás de él» evita una explicitación innecesaria.
 
 **Estado formal:** segunda revisión filológica de Génesis 6–10 continúa en curso; 0/5 capítulos con colación crítica integral aprobada y 0/5 con revisión lingüística definitiva.
+
+
+### Decimoquinta ampliación — segunda pasada continua de Génesis 6–7
+
+Se completó una lectura continua de traducción y filología de los 46 versículos de Génesis 6–7. Se aplicaron cuatro correcciones en la rama de revisión:
+- 6:12: se recuperó «toda carne» y «su camino» para conservar בָּשָׂר y דֶּרֶךְ.
+- 6:13: se restituyó la construcción «El fin de toda carne ha llegado ante mí», en lugar de convertirla en «He decidido poner fin».
+- 6:22: se recuperó la repetición «hizo… así lo hizo».
+- 7:23: se retiró «YHWH» como sujeto explícito porque el nombre no aparece en esa cláusula; el verbo de tercera persona queda con sujeto implícito.
+
+La lectura continua cubre los 46 versículos para el control de traducción, pero no equivale a un aparato exhaustivo de todos los testigos. Génesis 6–7 siguen abiertos y no se certifican como definitivos. El siguiente bloque de trabajo continúa con Génesis 8–10, versículo por versículo.
