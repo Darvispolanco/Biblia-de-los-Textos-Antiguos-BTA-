@@ -39,11 +39,11 @@
 | Génesis 22 | Cotejo parcial (22:2: MT/LXX; variantes de traducción, Vorlage no demostrado) | Revisión parcial (22:2, 22:13; resto pendiente) | Ad Fontes MT/LXX/Targum; Göttingen y testigos materiales pendientes | Pendiente |
 | Génesis 23 | Cotejo parcial (23:3: MT/LXX/Vulgata/Targum) | Revisión parcial (23:3–6, 23:15; resto pendiente) | Ad Fontes; WLC; SP y Göttingen pendientes | Pendiente |
 | Génesis 24 | Cotejo parcial (24:26–27, 24:43–49: diferencias MT/LXX/Targum/Vulgata) | Revisión parcial (repetición narrativa, 24:26–27, 24:43–49) | Ad Fontes; Göttingen y testigos materiales pendientes | Pendiente |
-| Génesis 25 | Cotejo parcial (25:1–4, 25:30: MT/LXX/Targum/Vulgata) | Revisión parcial (25:23, 25:26, 25:30; resto pendiente) | Ad Fontes; WLC; aparato crítico pendiente | Pendiente |
-| Génesis 26 | Cotejo manuscrito no cerrado; loci léxicos 26:5, 26:8, 26:20–22 identificados | Revisión lingüística parcial; revisión integral pendiente | WLC; ediciones SP/LXX/Peshitta pendientes | Pendiente |
-| Génesis 27 | Cotejo parcial (27:29b, 27:38: diferencia LXX/MT; no conservado en DSS según estudio) | Revisión parcial (27:28–40; resto pendiente) | Himbaza, estudio académico; WLC; aparato Göttingen pendiente | Pendiente |
-| Génesis 28 | Cotejo manuscrito no cerrado; loci léxicos/sintácticos 28:12–17 identificados | Revisión lingüística parcial; revisión integral pendiente | WLC; SP/LXX y léxicos académicos pendientes | Pendiente |
-| Génesis 29 | Cotejo manuscrito no cerrado; revisión léxica 29:17, 29:25, 29:32–35 | Revisión lingüística parcial; revisión integral pendiente | WLC; SP/LXX/Peshitta/Qumrán por verificar | Pendiente |
+| Génesis 25 | Cotejo parcial (25:1–4, 25:29–30: MT/LXX/Onkelos/Vulgata; juego de raíz y explicitación griega separados) | Revisión parcial (25:23, 25:26, 25:29–30; resto pendiente) | Ad Fontes; WLC; aparato crítico y revisión integral pendientes | Pendiente |
+| Génesis 26 | Cotejo parcial de versiones (26:26: אֲחֻזַּת: nombre propio en Peshitta/Vulgata frente a interpretación de LXX/Onkelos); variante consonántica no demostrada | Revisión lingüística parcial (26:5, 26:8, 26:20–22, 26:26); integral pendiente | Ad Fontes MT/LXX/Onkelos/Peshitta/Vulgata; ediciones críticas pendientes | Pendiente |
+| Génesis 27 | Cotejo parcial (27:29b y 27:38: divergencia/expansión LXX frente a MT; origen de Vorlage no demostrado; locus DSS no conservado según estudio citado) | Revisión parcial (27:28–40; resto pendiente) | Ad Fontes; Himbaza; WLC; aparato Göttingen pendiente | Pendiente |
+| Génesis 28 | Cotejo parcial de versiones (28:8: variantes internas LXX y reformulación Vulgata; no se demuestra variante consonántica hebrea); 28:12–17 siguen abiertos | Revisión lingüística parcial; revisión integral pendiente | Ad Fontes MT/LXX/Onkelos/Vulgata; WLC; aparato crítico pendiente | Pendiente |
+| Génesis 29 | Cotejo parcial de versiones (29:9: explicitación LXX «hija de Labán» no demostrada como Vorlage; segmentación de versículos Vulgata separada de variantes textuales) | Revisión lingüística parcial (29:17, 29:25, 29:32–35); integral pendiente | Ad Fontes MT/LXX/Onkelos/Vulgata; WLC; SP/Qumrán y aparatos críticos pendientes | Pendiente |
 | Génesis 30 | Cotejo manuscrito no cerrado; loci léxicos 30:3, 30:8, 30:11, 30:14 | Revisión lingüística parcial; revisión integral pendiente | WLC; versiones antiguas y léxicos académicos pendientes | Pendiente |
 | Génesis 31 | Cotejo formal pendiente; loci 31:19, 31:47 y 31:53 identificados | Revisión lingüística parcial; terafim y fórmulas de juramento analizados | WLC; NET; bibliografía de Greenberg citada indirectamente; SP/LXX y Qumrán pendientes | Pendiente |
 | Génesis 32 | Cotejo formal pendiente; numeración 31:55/32:1 aclarada editorialmente | Revisión lingüística parcial; 32:25–30 y el nombre Israel abiertos | WLC; JPS/Sefaria; SP/LXX/Peshitta y Qumrán pendientes | Pendiente |
@@ -330,3 +330,14 @@ El inventario de *The Dead Sea Scrolls Study Edition*, pp. 242–243, ubica 4QGe
 ### Avance de cotejo — Gn 4:8
 
 Ampliado research/GENESIS-4.md con contraste bibliográfico de MT, SP y versiones antiguas. SP contiene נלכה השדה; la lectura breve del MT y la expansión de las versiones requieren evaluación de transmisión. 4QGenᵇ no conserva el discurso. Se mantiene provisionalmente el texto breve sin declarar prioridad demostrada. Pendiente cotejo directo de ediciones críticas y revisión integral del capítulo; no se ha aprobado el libro.
+
+
+### Ampliación de cotejo por lotes — Génesis 25–29 (01-01-2027)
+
+- **Génesis 25:** se añadió el análisis del juego de raíz זוד/נזיד en 25:29 y la repetición הָאָדֹם הָאָדֹם en 25:30. Se distinguió el recurso literario hebreo de las explicitaciones culinarias de las versiones.
+- **Génesis 26:** se documentó 26:26, אֲחֻזַּת מֵרֵעֵהוּ, con las distintas interpretaciones de LXX, Onkelos, Peshitta y Vulgata; se dejó abierta la cuestión de nombre propio/lectura colectiva.
+- **Génesis 27:** se precisaron 27:29b y 27:38 como diferencias de la tradición griega cuyo origen (Vorlage, traducción o transmisión) no queda demostrado.
+- **Génesis 28:** se registró la variación interna griega de 28:8 y la reformulación de la Vulgata, sin confundirlas con una variante consonántica hebrea.
+- **Génesis 29:** se documentó la explicitación «hija de Labán» en LXX 29:9 y se separó la distribución de frases/versículos de la Vulgata de las variantes textuales.
+
+**Límite del lote:** se actualizaron cinco expedientes con loci concretos y fuentes paralelas consultadas. No equivale a colación integral de todos los versículos, consulta completa de Göttingen/BHQ o ediciones primarias del SP, inspección directa de manuscritos ni aprobación lingüística/editorial. Ningún texto bíblico publicado fue modificado. Los capítulos 25–29 siguen en estado parcial.
