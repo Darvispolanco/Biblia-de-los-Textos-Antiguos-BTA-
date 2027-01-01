@@ -121,3 +121,61 @@ Fuente: https://adfonteslibrary.org/genesis-10.
 - Obtener revisión externa independiente de especialista humano.
 
 **Estado final del lote:** expedientes revisados y análisis crítico ampliado; 0/5 capítulos certificados como definitivos en esta entrega.
+
+
+## 9. Ampliación académica y cotejo de Génesis 10 (1 de enero de 2027)
+
+### 10:1 — וַיִּוָּלְדוּ / וַיּוֹלִידוּ: diferencia morfológica real
+
+Jürg Hutzli registra MT, LXX y siríaco con una forma pasiva/nifal equivalente a «les nacieron hijos», mientras que SP presenta ויולידו, forma causativa/activa: «engendraron». La diferencia cambia el sujeto sintáctico: en MT y las versiones pasivas, los hijos son el sujeto de la oración; en SP, los tres hijos de Noé pasan a ser el sujeto agente. Hutzli considera probable que la forma samaritana armonice con el uso del hifil en las genealogías sacerdotales de Génesis 5 y 11. Por tanto, no se debe presentar esta diferencia como simple ortografía: afecta morfología, voz y sintaxis. La hipótesis de armonización es explicación académica, no hecho material demostrado.
+
+**Consecuencia para BTA:** conservar en el texto principal la forma hebrea seleccionada tras el cotejo de la edición crítica mayor del SP y BHQ; en el aparato, registrar explícitamente las dos formas y sus consecuencias sintácticas. La decisión sigue abierta hasta revisar directamente ambas ediciones.
+
+### 10:2 — Elisha en la lista de hijos de Jafet
+
+Hutzli señala que LXX añade Ἐλισά (Elisha) en la lista de los hijos de Jafet, mientras MT y SP no lo incluyen allí; el nombre aparece en 10:4 como hijo de Javan. Propone, siguiendo la explicación de Tal, que pudo trasladarse por error desde el versículo 4. La adición no debe incorporarse al texto hebreo BTA sin evidencia de un testigo hebreo que la respalde. Registrar como plus griego y mantener abierta la explicación de su origen.
+
+### 10:4 — דֹדָנִים frente a רֹדָנִים / Ῥόδιοι
+
+La evidencia comparativa afinada por Hutzli (2023, pp. 135–136) permite precisar el registro anterior:
+- MT: ודדנים, vocalizado דֹדָנִים.
+- Manuscritos masoréticos alternativos (MTMS), SP y LXX: ורודנים / Ῥόδιοι.
+- 1 Crónicas 1:7: ורודנים en el texto masorético de Crónicas.
+- Ezequiel 27:15 MT apoya la forma Dodanim, aunque la LXX de Ezequiel no coincide.
+
+La diferencia consonántica inicial ד / ר es paleográficamente plausible, pero no decide por sí sola la dirección del cambio. Hutzli considera preferible «Rodios» por la coherencia geográfica con los otros nombres marítimos de la lista (Elisha, Tarshish y Kittim), y señala que la mayoría de especialistas citados favorece SP/LXX. También registra una postura minoritaria favorable a MT. La identificación con Rodas es una propuesta geográfica razonada, no certeza absoluta.
+
+**Corrección de precisión al expediente:** no decir simplemente «algunos manuscritos hebreos» sin especificar la sigla editorial. La referencia consultada dice MTMS; su lista exacta de manuscritos debe verificarse en BHQ Génesis, aparato que no estuvo disponible íntegramente en esta sesión.
+
+### 10:5 — posible omisión al final de la sección de Jafet
+
+Hutzli analiza la estructura de la tabla tripartita y observa que 10:5 conserva el cierre «por sus tierras, cada uno según su lengua, por sus familias, en sus naciones», pero carece de una fórmula introductoria equivalente a «estos son los hijos de Jafet», que aparece en los cierres de las secciones de Cam (10:20) y Sem (10:31). Presenta una reconstrucción conjetural de esa fórmula ausente y recoge la explicación de Hendel de una omisión temprana. Esto es una propuesta de reconstrucción literaria/textual, no una lectura conservada que deba insertarse como si estuviera en los manuscritos.
+
+**Decisión:** no añadir palabras al texto principal. Registrar la asimetría estructural y la conjetura en nota, identificándola como reconstrucción.
+
+### 10:22 y 10:24 — Cainán: dos inserciones griegas relacionadas, pero no idénticas
+
+Se amplía la nota previa de 10:24 para incorporar el dato de 10:22. Hutzli (2023, pp. 135–136) observa:
+- 10:22 MT/SP: «Aram»; LXX añade «y Cainán» al final de la lista de hijos de Sem. En esta ubicación Cainán aparece como hermano de Aram y Arpacsad.
+- 10:24 MT/SP: Arpacsad engendra a Sélaj; LXX inserta a Cainán entre ambos, como hijo de Arpacsad y padre de Sélaj.
+- 11:12–13 LXX: vuelve a insertar a Cainán en la genealogía de Sem, con una relación padre-hijo que corresponde a 10:24, no a la ubicación de 10:22.
+
+Por ello, no es exacto describir todos los Cainán griegos como una sola lectura genealógica uniforme. La tradición griega contiene inserciones relacionadas, pero su posición y función no coinciden por completo. Hutzli considera preferible la lectura más breve de MT/SP en 10:22 y conecta la inserción de 10:24 con la genealogía ampliada de 11:12–13.
+
+**Decisión provisional BTA:** mantener la secuencia MT en el texto principal de 10:22 y 10:24; registrar separadamente los pluses griegos. No importar el Cainán de Lucas ni usar la armonización entre genealogías como criterio para reconstruir el hebreo.
+
+### 10:10–12 y estructura literaria de la tabla
+
+Hutzli describe la tabla como una composición tripartita con listas nominales y fórmulas repetidas, pero advierte que la delimitación de estratos literarios y su relación cronológica siguen debatidas. En 10:11 la sintaxis de אַשּׁוּר sigue siendo una cuestión de interpretación; no se debe resolver únicamente mediante puntuación española. En 10:12, «la gran ciudad» se aplica a Resén en el texto transmitido, aunque la designación plantea una dificultad por su asociación en otros pasajes con Nínive. Se registra la dificultad sin sustituir el topónimo ni corregir el texto por conjetura.
+
+## 10. Fuentes y límites de esta ampliación
+
+Fuente académica principal añadida:
+- Jürg Hutzli, *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40*, Forschungen zum Alten Testament 164 (Tübingen: Mohr Siebeck, 2023), especialmente pp. 134–137, DOI: 10.1628/978-3-16-161641-9.
+
+Comprobación comparativa auxiliar:
+- Ad Fontes Library, «Genesis Parallel Texts», Génesis 10:1–32. La página identifica sus bases como WLC para el texto hebreo, Brenton para LXX, Vulgata Clementina y una tradición yemenita de Onkelos; por tanto, sirve para comparar esas formas y ubicar pasajes, pero no reemplaza BHQ, Göttingen ni la edición crítica mayor del SP. Su nota reconoce que Field no registra lectura distintiva para 10:24; eso significa ausencia de nota en esa edición de Field, no ausencia universal de variantes.
+
+**Límite:** esta ampliación se apoya en el estudio académico consultado y en una herramienta comparativa secundaria; no se ha inspeccionado directamente el aparato completo de BHQ, Göttingen ni la edición crítica mayor del SP, ni las imágenes de manuscritos. No se certifica Génesis 10 ni el lote 6–10.
+
+**Estado del lote:** análisis documental ampliado; 0/5 capítulos con colación crítica integral aprobada. Revisión lingüística completa y evaluación humana independiente siguen pendientes.
