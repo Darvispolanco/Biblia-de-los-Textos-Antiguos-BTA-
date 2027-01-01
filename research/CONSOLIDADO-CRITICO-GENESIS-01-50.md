@@ -183,3 +183,7 @@ Fuentes oficiales y académicas:
 - https://doi.org/10.1628/978-3-16-161641-9
 
 **Estado:** mejora documental y corrección de una inferencia anterior; no se cierra ninguno de los dos loci ni se modifica la traducción publicada.
+
+### Rectificación de referencia bibliográfica — 4QGenᵏ
+
+El inventario de *The Dead Sea Scrolls Study Edition*, pp. 242–243, ubica 4QGenʰ¹ (4Q8) en DJD XII, lámina XII, y 4QGenᵏ (4Q10) en lámina XIII. La placa fotográfica PAM 43.008 / ROC 393 no es una lámina editorial. Se corrige la referencia anterior a la lámina XII para 4QGenᵏ. La inspección visual independiente y la colación integral de Génesis permanecen pendientes; no se aprueba el libro por esta corrección. Fuente: https://superbook.org/AUDIOBOOK/SECRET/The_Dead_Sea_Scrolls_Study_Edition.pdf#page=268
