@@ -339,3 +339,17 @@ Se corrigieron dos inconsistencias del registro del lote 02:
 Se añadió una segunda revisión de 6:19–20 y de las variantes del nombre divino en 7:1 y 7:9, con las lecturas MT/SP/LXX/siríaco/Vulgata diferenciadas y la hipótesis de armonización samaritana identificada como explicación crítica, no como hecho material demostrado.
 
 **Estado formal sin cambios:** 0/5 capítulos de Génesis 6–10 con colación crítica integral aprobada; 0/5 con revisión lingüística definitiva; evaluación humana independiente pendiente.
+
+
+### Decimotercera ampliación — segunda comprobación de fechas y sintaxis en Génesis 7–8
+
+Se añadieron al texto de trabajo las variantes cronológicas que afectan 7:11, 8:4 y 8:14:
+- 7:11: MT/SP y Jubileos 5:23, «diecisiete del mes»; 4QCommGenᵃ, «diecisiete en él»; LXX, «veinte».
+- 8:4: MT/SP, «diecisiete del mes»; 4QCommGenᵃ, «diecisiete en el mes»; LXX, «veinte».
+- 8:14: MT/SP/LXX, «veintisiete»; 4QCommGenᵃ y Jubileos 5:31, «diecisiete».
+
+Se añadió la cautela de que la lectura de 4QCommGenᵃ se cita desde el análisis de Hutzli y no desde una inspección independiente del fragmento. La explicación de los calendarios y la preferencia de Hutzli por MT/SP se registran como argumento académico, no como dato indiscutible.
+
+También se corrigió la nota de 7:16: el hebreo no contiene el sustantivo «puerta», por lo que la traducción de trabajo «YHWH cerró detrás de él» evita una explicitación innecesaria.
+
+**Estado formal:** segunda revisión filológica de Génesis 6–10 continúa en curso; 0/5 capítulos con colación crítica integral aprobada y 0/5 con revisión lingüística definitiva.
