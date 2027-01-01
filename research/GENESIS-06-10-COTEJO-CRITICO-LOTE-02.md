@@ -629,3 +629,92 @@ Esta sección vuelve sobre las formas problemáticas y los loci textuales de Gé
 - Jang, Ki-Eun. “The Problems of Sons of Gods, Daughters of Humans, and the Nephilim in Genesis 6:1–4: A Reassessment.” *Religions* 16, n.º 8 (2025): 972. DOI: 10.3390/rel16080972.
 
 **Límite de acceso:** esta segunda pasada usa la discusión publicada y el aparato crítico reproducido por Hendel; no afirma haber inspeccionado directamente los códices masoréticos, manuscritos samaritanos, el ejemplar de Göttingen ni las fotografías de 4Q252. La verificación directa de esos objetos/ediciones sigue siendo necesaria antes de cerrar los capítulos.
+
+
+## 27. Segunda revisión filológica — Génesis 8–10 (lote de control 2)
+
+### Génesis 8:7 — el cuervo y el plus de la LXX
+
+- El texto MT/SP presenta el envío del cuervo y la construcción iterativa יָצוֹא וָשׁוֹב («saliendo/ir y volver»). No dice literalmente que el cuervo no regresara; esa conclusión es una interpretación posible del movimiento, no la forma explícita de la cláusula.
+- La LXX añade una frase equivalente a «para ver si las aguas habían disminuido», ausente en MT/SP. Hendel clasifica el plus como armonización con la finalidad explícita del envío de la paloma en 8:8.
+- **Decisión BTA:** mantener el texto breve; no insertar la finalidad de 8:8 en la frase del cuervo.
+
+### Génesis 8:10 y 8:12 — וַיָּחֶל / וַיִּיָּחֶל
+
+- En 8:10 MT/SP presentan וַיָּחֶל; la LXX y 4QCommGenᵃ apoyan una forma más larga וַיֵּיחֶל/וַיִּיחֶל, con segunda yod. Hendel explica la forma breve por haplografía de יי.
+- El análisis morfológico de la forma breve no debe fijarse sin más como hifil: la vocalización masorética plantea una dificultad formal, y Hendel observa que si fuera hifil se esperaría וַיּוֹחֶל. La forma larga de 8:12 suele analizarse como piel, aunque la vocalización masorética también es irregular.
+- **Decisión BTA:** «esperó» expresa el sentido contextual; la morfología queda abierta en el aparato hasta resolver la forma reconstruida y revisar la edición de Göttingen y 4QCommGenᵃ directamente.
+
+### Génesis 8:17 — omisión de וְשָׁרְצוּ בָאָרֶץ
+
+- MT/SP incluyen la cláusula וְשָׁרְצוּ בָאָרֶץ («y pululen/se multipliquen abundantemente sobre la tierra»); la LXX la omite.
+- Hendel considera que la cláusula fue añadida en la tradición proto-M/proto-SP por armonización con el mandato de 9:7, y prefiere el texto breve וּפָרוּ וְרָבוּ עַל־הָאָרֶץ. Esta propuesta tiene una explicación textual concreta, pero debe cotejarse con los aparatos de BHQ y Göttingen antes de elevarla a lectura definitiva.
+- **Decisión provisional aplicada en BTA:** se retiró «Que se extiendan por la tierra» y se dejó «Que sean fecundos y se multipliquen sobre la tierra». El aparato registra la cláusula MT/SP y la omisión griega; no se presenta la reconstrucción como indiscutible.
+
+### Génesis 8:19 — orden de la lista zoológica
+
+- Hendel observa que SP, LXX y siríaco conservan una secuencia coherente «todos los que se arrastran, los que se arrastran sobre la tierra», mientras MT presenta una inversión de los grupos «reptiles» y «aves» y una repetición menos clara.
+- Propone que el orden de SP/LXX/siríaco conserva mejor la secuencia original y que MT sufrió una transposición seguida de ajuste secundario. Es una reconstrucción textual, no un dato que pueda confirmarse por un fragmento de Qumrán en este expediente.
+- **Decisión provisional:** no se altera todavía la oración española; queda como locus abierto para la revisión integral de la sintaxis y la edición crítica.
+
+### Génesis 9:4 — בְּנַפְשׁוֹ דָּמוֹ
+
+- La construcción presenta dos sustantivos en relación estrecha: «su vida, su sangre». La expresión no incluye una conjunción explicativa equivalente a «es decir».
+- Se retiró de la traducción la glosa «es decir», que convertía una relación nominal compacta en una identificación interpretativa explícita. La redacción actual queda: «Pero no comerán carne con su vida, su sangre».
+- El alcance exacto de נֶפֶשׁ en esta cláusula sigue requiriendo nota; no se reduce automáticamente a «alma» en sentido filosófico.
+
+### Génesis 9:5 — אֶת־דִּמְכֶם לְנַפְשֹׁתֵיכֶם … מִיַּד אִישׁ אָחִיו
+
+- La frase inicial «vuestra sangre por vuestras vidas» presenta una relación preposicional compleja; la traducción «la sangre de sus vidas» es una opción interpretativa y no una equivalencia morfológica transparente.
+- El segmento מִיַּד אִישׁ אָחִיו («de la mano de un hombre, su hermano») tiene una dificultad sintáctica antigua. La LXX ofrece una construcción griega equivalente a «de la mano de un hombre, un hermano»; el SP y la Peshitta transmiten una forma distinta/regularizada del segmento. No se debe normalizar la frase sin exponer la evidencia.
+- **Decisión BTA:** conservar provisionalmente la estructura de reclamación repetida, pero marcar la frase para nueva traducción cuando se coteje el artículo de Lust (1991), la LXX de Göttingen y el aparato de BHQ. No se afirma que la traducción actual sea definitiva.
+
+### Génesis 9:6 — בָּאָדָם
+
+- La preposición ב admite al menos dos análisis relevantes: instrumental («por medio de un ser humano») y de valor/precio («a cambio de una vida humana»). La primera lectura es la más extendida en traducciones, pero la segunda cuenta con apoyo en la interpretación de la LXX, que expresa «a cambio de su sangre» y no representa de forma directa un agente humano en ese punto.
+- La Vulgata tampoco expresa un equivalente directo de בָּאָדָם. La diferencia no demuestra por sí sola que la LXX tuviera una Vorlage hebrea distinta: puede ser una decisión de traducción.
+- **Decisión BTA:** «por el ser humano será derramada su sangre» conserva la lectura instrumental del hebreo consonántico; se añade al aparato la alternativa de bet pretii. La traducción no debe convertirse en una norma jurídica más detallada de lo que dice la cláusula.
+
+### Génesis 9:7 — שִׁרְצוּ בָאָרֶץ
+
+- MT/SP leen שִׁרְצוּ בָאָרֶץ («pululen/proliferen sobre la tierra»); la LXX ofrece πληρώσατε τὴν γῆν («llenad la tierra»), armonizando con Génesis 1:28 según la explicación de Hendel.
+- **Decisión BTA:** conservar el verbo «proliferen/pululen» del texto hebreo, sin reemplazarlo por «llenad».
+
+### Génesis 10:4 — דֹדָנִים / רֹדָנִים
+
+- MT conserva דֹדָנִים (Dodanim); SP, LXX y la forma en 1 Crónicas 1:7 apoyan רֹדָנִים (Rodanim), mientras que la tradición siríaca registra otra forma cercana a Dodanim.
+- Hendel explica la forma MT por confusión gráfica entre ד y ר y posible anticipación del topónimo Dedán que aparece en 10:7; prefiere רֹדָנִים.
+- **Decisión provisional aplicada en BTA:** «Rodanim», con aparato que registra «Dodanim» de MT y la explicación propuesta. La identificación geográfica no se usa como prueba única.
+
+### Génesis 10:5 — fórmula ausente «אֵלֶּה בְּנֵי יֶפֶת»
+
+- MT, SP y LXX carecen de la fórmula de cierre «estos son los hijos de Jafet», que aparece en los cierres paralelos de las listas de Cam (10:20) y Sem (10:31).
+- Hendel registra la propuesta de reconstruirla por parablepsis, apoyada en la regularidad de las fórmulas, pero la fórmula no está atestiguada por los principales testigos en este versículo.
+- **Decisión BTA:** no insertar la fórmula en el texto principal. Puede mencionarse como conjetura en aparato, nunca como lectura manuscrita.
+
+### Génesis 10:11–12 — אַשּׁוּר / הִוא הָעִיר הַגְּדֹלָה
+
+- En 10:11 la secuencia מִן־הָאָרֶץ הַהִוא יָצָא אַשּׁוּר admite debate sobre la función de אַשּׁוּר: puede leerse como sujeto pospuesto («Asur salió») o como referencia territorial en una construcción cuyo sujeto se recupera del contexto de Nimrod. La traducción BTA «salió hacia Asur» explicita la segunda lectura; no se cambia hasta que el análisis sintáctico y la historia de interpretación se contrasten con más de un comentario filológico.
+- En 10:12 הִוא הָעִיר הַגְּדֹלָה contiene pronombre femenino y sustantivo femenino. La identificación exacta de «la gran ciudad» con Resén, Nínive o el conjunto urbano requiere análisis discursivo; no se fija una identificación histórica externa en el texto.
+- **Decisión BTA:** conservar provisionalmente el texto actual y mantener ambas cuestiones abiertas.
+
+### Génesis 10:22 y 10:24 — Cainán en la LXX
+
+- La LXX añade καὶ Καινάν al final de 10:22 y amplía 10:24 con «a Cainán; y Cainán engendró…». MT/SP no contienen esas adiciones.
+- Hendel las clasifica como revisión editorial y armonización con las genealogías de Génesis 5 y 11. La repetición de Cainán en distintos lugares de la genealogía griega no debe convertirse en una lectura hebrea demostrada.
+- **Decisión BTA:** mantener la lista MT/SP sin Cainán en 10:22–24 y registrar el plus griego en el aparato.
+
+### Balance de segunda revisión — capítulos 8–10
+
+- Loci con cotejo ampliado: 8:7, 8:10, 8:12, 8:17, 8:19, 9:4–7, 10:4–5, 10:11–12 y 10:22–24.
+- Cambios aplicados en esta rama: 8:17 (lectura breve provisional) y 10:4 (Rodanim, con aparato pendiente).
+- Cuestiones no resueltas: morfología de יחל en 8:10–12; orden zoológico en 8:19; sintaxis de 9:5; valor de ב en 9:6; sintaxis de 10:11–12.
+- Ningún capítulo queda certificado.
+
+## 28. Balance global de la segunda revisión filológica
+
+Se han iniciado dos lotes de control de la segunda pasada:
+- Génesis 6–7: revisión ampliada de siete grupos de loci, además de las comprobaciones de morfología y sintaxis.
+- Génesis 8–10: revisión ampliada de once grupos de loci, con aparato comparativo y decisiones provisionales.
+
+Esto no significa que los 129 versículos hayan superado ya la segunda pasada completa. La fase continúa abierta y deberá volver a cada versículo para comprobar la traducción completa, no solo los loci más difíciles.
