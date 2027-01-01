@@ -33,3 +33,20 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites
 Las categorías sociales expresadas por זוֹנָה y קְדֵשָׁה no deben colapsarse en una sola equivalencia. El capítulo no se usa para formular normas contemporáneas fuera de su contexto literario.
+
+
+## 6. Cotejo crítico complementario — lote 31–40 (01-01-2027)
+
+### Génesis 38:8–10 — יַבֵּם y זֶרַע
+El verbo pertenece al campo de la obligación de cuñado y la expresión «levantar descendencia para el hermano» describe la función familiar del acto. No debe proyectarse sin matices toda la regulación de Deuteronomio 25 sobre la situación narrativa anterior; el capítulo no formula aquí un código jurídico completo.
+
+### Génesis 38:18 — חוֹתָם, פְּתִיל, מַטֶּה
+Los tres objetos funcionan como señales de identificación/garantía: sello, cordón y bastón. El comentario de la USCCB identifica el sello como probablemente cilíndrico y llevado mediante cordón, pero esa reconstrucción material es explicativa, no información explícita de cada detalle en el hebreo. Se conserva la traducción de los tres objetos sin añadir una descripción arqueológica al texto.
+
+### Génesis 38:21–22 — קְדֵשָׁה
+Debe mantenerse la distinción léxica con זוֹנָה de 38:15 y 38:24. La relación de קְדֵשָׁה con lo consagrado no demuestra automáticamente que la mujer ejerciera una función cultual; la equivalencia social exacta sigue discutida.
+
+**Estado del capítulo:** análisis léxico parcial con apoyo de notas histórico-contextuales; falta colación manuscrita integral. No se modifica el texto publicado.
+
+## 7. Fuente complementaria
+- USCCB, notas a Génesis 38:8, 18, 21 y 29–30: https://bible.usccb.org/bible/genesis/38
