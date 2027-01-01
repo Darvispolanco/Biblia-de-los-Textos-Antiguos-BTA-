@@ -364,3 +364,15 @@ Se completó una lectura continua de traducción y filología de los 46 versícu
 - 7:23: se retiró «YHWH» como sujeto explícito porque el nombre no aparece en esa cláusula; el verbo de tercera persona queda con sujeto implícito.
 
 La lectura continua cubre los 46 versículos para el control de traducción, pero no equivale a un aparato exhaustivo de todos los testigos. Génesis 6–7 siguen abiertos y no se certifican como definitivos. El siguiente bloque de trabajo continúa con Génesis 8–10, versículo por versículo.
+
+
+### Decimosexta ampliación — segunda pasada continua de Génesis 8–10
+
+Se completó la lectura continua de los 83 versículos de Génesis 8–10. Se aplicaron tres ajustes de texto en Génesis 9:
+- 9:13: נָתַתִּי se refleja ahora como «he puesto mi arco».
+- 9:26–27: לָמוֹ se traduce «siervo de ellos», conservando el valor plural.
+- 9:27: se identifica a Jafet como sujeto de «habite» para evitar una ambigüedad creada por el español.
+
+También se sincronizaron las notas de 9:4 y 9:20 con el texto vigente. Las lecturas de 8:17, 8:19, 9:5–6, 9:10–16 y 10:4–5, 10:11–12 y 10:22–24 siguen abiertas en los puntos que dependen de cotejo directo de ediciones críticas.
+
+**Balance de segunda pasada continua:** 129/129 versículos de Génesis 6–10 han recibido lectura continua de traducción y filología (46 en Génesis 6–7 y 83 en Génesis 8–10). Esto no significa que los 129 tengan aparato crítico exhaustivo ni que los cinco capítulos estén aprobados. Estado de colación crítica integral y revisión lingüística definitiva: pendiente.
