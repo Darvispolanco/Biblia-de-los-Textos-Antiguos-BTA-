@@ -718,3 +718,48 @@ Se han iniciado dos lotes de control de la segunda pasada:
 - Génesis 8–10: revisión ampliada de once grupos de loci, con aparato comparativo y decisiones provisionales.
 
 Esto no significa que los 129 versículos hayan superado ya la segunda pasada completa. La fase continúa abierta y deberá volver a cada versículo para comprobar la traducción completa, no solo los loci más difíciles.
+
+
+## 29. Barrido suplementario del aparato crítico — Génesis 8:22 y 9:1–21
+
+La segunda pasada se amplía con las diferencias adicionales que Hendel registra en el aparato de Génesis 1–11. Se anotan incluso cuando la traducción BTA ya coincide con la lectura preferida, para que el expediente no dependa solo de los loci inicialmente problemáticos.
+
+### Génesis 8:22 — עוֹד
+
+MT/SP incluyen עוֹד al inicio de la promesa; LXX y Vulgata lo omiten. Hendel considera probable que sea una glosa explicativa influida por la construcción «no… más» de 8:21. La traducción BTA «mientras exista la tierra, no cesarán…» expresa el límite temporal sin forzar «nunca más» como adverbio independiente. No se modifica.
+
+### Génesis 9:1 — plus final de la LXX
+
+La LXX añade al final una cláusula equivalente a «y dominen sobre ella», ausente en MT/SP. Hendel la clasifica como armonización con Génesis 1:28 y con la bendición paralela de 9:7. BTA no incluye ese plus y se mantiene conforme a MT/SP.
+
+### Génesis 9:10 — expansiones explicativas
+
+- En el primer segmento, MT/SP incluyen un segundo אֶתְכֶם («con ustedes») que falta en LXX/Vulgata; Hendel lo considera una aclaración secundaria.
+- Al final del versículo, MT/SP incluyen una frase equivalente a «a todos los animales de la tierra», ausente en LXX. Hendel la considera una expansión explicativa que vuelve más confusa la secuencia de complementos.
+- La traducción BTA conserva los elementos del texto largo MT/SP. No se elimina ninguno en esta fase porque el dictamen exige contrastar BHQ, Göttingen y el aparato del SP antes de adoptar el texto breve.
+
+### Génesis 9:11 — לשחת / להשחית y «aguas»
+
+- MT y LXX presentan לשחת; SP presenta להשחית, una forma lingüísticamente modernizada (Hiphil) según Hendel.
+- La LXX añade «de agua» después de «diluvio», probablemente por armonización con 6:17 y 9:15.
+- La forma más breve MT/LXX se conserva en el texto principal BTA; la variante del SP y el plus griego se registran como datos de transmisión, no como lecturas equivalentes sin matiz.
+
+### Génesis 9:12 — «a Noé»
+
+La LXX añade «a Noé» después de «Dios dijo», y la tradición siríaca presenta una expansión semejante. Hendel la clasifica como aclaración o armonización con 9:17. BTA no la inserta porque el destinatario ya está indicado por el contexto.
+
+### Génesis 9:14 — הַקֶּשֶׁת / קַשְׁתִּי
+
+MT/SP leen «el arco»; LXX, Vulgata y LAB 3:12 reflejan «mi arco». Hendel interpreta el posesivo como armonización con 9:13, donde aparece «mi arco». BTA conserva «el arco», siguiendo el texto MT/SP.
+
+### Génesis 9:16 — בֵּין אֱלֹהִים / בֵּינִי
+
+MT/SP leen literalmente «entre Dios»; la LXX lee «entre mí», probablemente por armonización con 9:15 y las fórmulas de 9:12 y 9:17. BTA mantiene «entre Dios», sin convertir el cambio de persona gramatical en una diferencia meramente estilística.
+
+### Génesis 9:21 — אָהֳלָה / אָהֳלוֹ
+
+El aparato masorético conserva una diferencia ketiv/qere en la terminación del sustantivo «tienda»; otros testigos presentan la forma modernizada con mater final ו. Hendel clasifica el fenómeno como modernización ortográfica, no como cambio del referente. La traducción española «su tienda» no permite mostrar la diferencia; se registra en aparato sin alterar el texto.
+
+### Resultado del barrido suplementario
+
+Se amplía el inventario textual de Génesis 8–9 y se comprueba que varias diferencias ya no requieren cambios en la traducción principal: el texto BTA conserva la lectura breve en 9:1, 9:12, 9:14 y 9:16, mientras registra las expansiones como variantes. Permanecen pendientes las decisiones de texto base en 8:19 y 9:10, que no se resuelven solo por preferencia automática por el texto breve.
