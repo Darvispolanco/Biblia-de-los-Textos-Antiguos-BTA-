@@ -279,3 +279,19 @@ Se comparó la primera pasada morfológica con el texto de los capítulos y se c
 - **Génesis 10:5:** «se poblaron las costas» se corrigió a «se separaron las islas», porque נִפְרְדוּ deriva de פרד («separarse/dividirse»), no de un verbo de poblar.
 
 Los cambios se aplicaron únicamente en `genesis-9.html` y `genesis-10.html` de `review/cotejo-critico-pentateuco`; no se publicaron en `main`. El expediente explica la base lingüística y deja abierta la alternativa «regiones costeras» para אִיֵּי según el contexto geográfico.
+
+
+### Novena ampliación — segunda revisión filológica de Génesis 6–7
+
+Se abrió la segunda pasada de control y se revisaron en profundidad los loci problemáticos de Génesis 6–7:
+- 6:3: יָדוֹן y בְּשַׁגַּם; se documentan la derivación de דור, la propuesta de *דנן y la propuesta alternativa de בְּשַׁגַּם como sustantivo arcaico.
+- 6:4: forma qal וְיָלְדוּ en MT frente al hifil וַיּוֹלִידוּ del SP; sujeto y objeto implícito no se dan por resueltos.
+- 6:14: campo semántico de קִנִּים y relación de כָּפַר con כֹּפֶר.
+- 6:16: sentido de צֹהַר, sintaxis de la medida y plus explicativo הַתֵּבָה en MT/SP frente a su ausencia en LXX.
+- 7:2: valor distributivo de שִׁבְעָה שִׁבְעָה.
+- 7:16: sufijo en בַּעֲדוֹ y repetición secundaria de זָכָר וּנְקֵבָה.
+- 7:19–20: MT/SP גָּבְרוּ frente a la lectura griega de altura; se registra la reconstrucción de Hendel como propuesta, no como lectura hebrea de Qumrán.
+
+**Corrección aplicada en esta rama:** Génesis 7:16, «YHWH cerró la puerta detrás de él» pasó a «YHWH cerró detrás de él», retirando un objeto no expresado por el hebreo.
+
+La segunda revisión de Génesis 6–7 sigue incompleta en el resto de los versículos; no se certifican los capítulos.
