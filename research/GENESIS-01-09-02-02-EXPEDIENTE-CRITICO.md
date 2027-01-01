@@ -80,7 +80,7 @@ La edición de Florentin y Tal explica que SP cambia el primer «séptimo» por 
 
 La lectura «sexto» cuenta con apoyo de SP y de dos versiones antiguas; la lectura «séptimo» cuenta con MT y con el testimonio hebreo de 4QGenᵏ. La motivación armonizadora de SP está documentada por Florentin y Tal. Esto hace plausible que «sexto» sea una corrección para armonizar el relato con la idea de que el trabajo terminó antes del descanso, pero la explicación de una motivación escribal no reemplaza el análisis de la evidencia.
 
-**Decisión provisional:** conservar «séptimo día» en el texto principal por ahora, con nota explícita de la variante «sexto día». La coincidencia de 4QGenᵏ con MT es especialmente relevante porque ofrece evidencia hebrea antigua para «séptimo»; no obstante, no se declarará la cuestión cerrada sin verificar el fragmento y su lectura en la edición primaria.
+**Decisión provisional:** conservar «séptimo día» en el texto principal por ahora, con nota explícita de la variante «sexto día». La presencia de 4QGenᵏ en el tramo 2:1–3 no prueba por sí sola qué numeral leía en 2:2: las letras decisivas requieren verificación paleográfica. No se atribuye al fragmento una lectura que no esté físicamente comprobada.
 
 ---
 
@@ -109,3 +109,56 @@ La lectura «sexto» cuenta con apoyo de SP y de dos versiones antiguas; la lect
 4. Tov, Emanuel. “Criteria for Evaluating Textual Readings: The Limitations of Textual Rules.” *Harvard Theological Review* 75, n.º 4 (1982): 429–448. https://doi.org/10.1017/S0017816000031540. Discusión explícita de la variante de Génesis 2:2.
 5. VanderKam, James C. “The Textual Picture.” En *The Cambridge Companion to the Hebrew Bible/Old Testament*. Cambridge University Press, 2016. https://api.pageplace.de/preview/DT0400.9781316578643_A27168550/preview-9781316578643_A27168550.pdf. Contextualiza la diversidad textual de Qumrán y la variante de Génesis 1:9.
 6. Israel Antiquities Authority, Dead Sea Scrolls Digital Library, registro de 4QGenᵇ: https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q2-1. Se utilizará como punto de acceso al archivo oficial de manuscritos; no sustituye la edición diplomática de cada fragmento.
+
+
+## 6. Revisión de fuentes primarias y ajuste crítico — 01-01-2027
+
+### 6.1 Identificación documental de 4QGenh¹ (4Q8)
+
+El catálogo de la Biblioteca Digital Leon Levy de la Autoridad de Antigüedades de Israel identifica 4Q8 como 4QGenʰ¹, procedente de la cueva 4 de Qumrán, manuscrito bíblico en hebreo, escritura cuadrada y soporte de pergamino. La ficha oficial presenta fotografías del fragmento y remite a Davila, *DJD* XII, pp. 61–64. El inventario de la edición *The Dead Sea Scrolls Study Edition* delimita su cobertura a Génesis 1:8–10. Esto permite fijar el alcance documental del testigo, pero la ficha catalográfica no sustituye la lectura diplomática de la lámina.
+
+La lectura מקוה en Gn 1:9 está reportada en el fragmento por Hutzli y por estudios de crítica textual que comparan MT/SP/4QGenᵇ (מקום) con 4QGenʰ¹ (מקוה) y la LXX (συναγωγή). La evidencia hebrea confirma que מקוה no es únicamente una retroversión hipotética desde el griego. El fragmento es muy pequeño: no se debe reconstruir desde él la oración completa ni asignarle letras no visibles.
+
+**Estado material y datación:** fragmento único, muy reducido; Qumrán, cueva 4; hebreo, escritura cuadrada, pergamino. La ficha oficial consultada no proporciona en el texto accesible una fecha paleográfica individual. La datación exacta queda pendiente de la descripción paleográfica de DJD XII y no se infiere por la fecha general de Qumrán.
+
+### 6.2 4QGenᵏ (4Q10): dos loci distintos
+
+La ficha fotográfica oficial B-362097 identifica una imagen infrarroja del recto de 4QGenᵏ, tomada en julio de 2012 por Shai Halevi, placa 393, fragmento 6. El catálogo y la edición de estudio sitúan en 4QGenᵏ fragmentos de Gn 1:9, 1:14–16, 1:27–28, 2:1–3 y 3:1–2. Su cobertura es, por tanto, fragmentaria y no equivale a un texto continuo de esos capítulos.
+
+- **Gn 1:9:** Hutzli transcribe en el fragmento la secuencia parcial ותרא היב[שה, con daño/restauración al final, y la relaciona con la cláusula de cumplimiento también reflejada por la LXX. La reconstrucción más extensa ויקוו המים מתחת השמים אל מקויהם ותרא היבשה no debe imprimirse como transcripción visible íntegra de 4QGenᵏ. Se mantiene como reconstrucción crítica sustentada por fragmentos y versión griega.
+- **Gn 2:2:** aunque 4QGenᵏ contiene material de 2:1–3, no se ha demostrado con la documentación revisada que las letras decisivas de la primera expresión «en el [sexto/séptimo] día» estén físicamente conservadas. Una transcripción digital que presenta «séptimo» no basta para demostrar que el lexema completo se ve en el fragmento. La imagen oficial está localizada, pero la lectura paleográfica del segmento decisivo debe cotejarse con la lámina de DJD XII, placa 393, fragmento 6.
+
+**Corrección de criterio:** se retira la afirmación categórica de que 4QGenᵏ confirma la lectura «séptimo» en Gn 2:2. Hasta inspeccionar y documentar las letras conservadas, 4QGenᵏ se registra como testigo de la sección 2:1–3, pero no como apoyo directo decisivo para השביעי ni para הששי.
+
+### 6.3 Gn 2:2 — balance textual revisado
+
+- MT: ביום השביעי, «en el séptimo día».
+- SP: ביום הששי, «en el sexto día», lectura presente en los manuscritos hebreos samaritanos conocidos.
+- LXX: «en el sexto día».
+- Peshitta: «en el sexto día».
+- Targumim y Vulgata: testimonian la lectura «séptimo» en las tradiciones consultadas.
+- 4QGenᵏ: contiene fragmentos del pasaje, pero el valor probatorio del término que distingue sexto/séptimo no queda establecido con la información paleográfica actualmente verificada.
+
+La explicación armonizadora para la lectura «sexto» es plausible: evita la impresión de que Dios terminó su obra durante el séptimo día. Sin embargo, Emanuel Tov advierte que no se puede determinar con certeza si la LXX tradujo una Vorlage hebrea הששי o si la lectura surgió independientemente por armonización exegética. Stefan Schorch documenta además diversidad interna en la tradición samaritana: un manuscrito del Tárgum samaritano conserva «séptimo», lo que apunta a una Vorlage hebrea de esa lectura en una rama de transmisión. Por tanto, no se debe describir el SP como una tradición absolutamente uniforme a lo largo de toda su historia.
+
+**Decisión provisional:** conservar «séptimo día» en el texto principal por ahora, pero no justificarlo diciendo que 4QGenᵏ lo confirma. La decisión se apoya provisionalmente en MT y en la transmisión targúmica/vulgata consultada, frente a SP/LXX/Peshitta; la evaluación final requiere aparato completo y revisión directa del fragmento de 4QGenᵏ.
+
+### 6.4 Próximas comprobaciones obligatorias
+
+1. Inspeccionar la imagen oficial B-362097 en alta resolución junto con la lámina 393, fragmento 6 de DJD XII.
+2. Transcribir únicamente las letras visibles de 4QGenᵏ en Gn 2:1–3 y marcar cualquier restitución con corchetes.
+3. Cotejar la edición crítica griega de Génesis 1:9 y 2:2; distinguir el texto de la LXX de una retroversión hebrea.
+4. Verificar la transcripción diplomática y el aparato del SP, incluyendo la diversidad interna de sus manuscritos y targumim.
+5. Obtener la datación paleográfica individual de 4QGenh¹ y 4QGenᵏ desde DJD XII; no inferir fechas específicas a partir de una etiqueta general.
+
+## 7. Fuentes de esta revisión
+
+- Israel Antiquities Authority, Leon Levy Dead Sea Scrolls Digital Library, ficha de 4QGenʰ¹ (4Q8): https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q8-2?locale=en_US
+- Israel Antiquities Authority, imagen B-362097, 4QGenᵏ, placa 393, fragmento 6: https://www.deadseascrolls.org.il/explore-the-archive/image/B-362097
+- Davila, J. R., ed. *Qumran Cave 4: VII. Genesis to Numbers*. DJD XII. Oxford: Clarendon Press, 1994, pp. 61–64 (4QGenʰ¹) y expediente de 4QGenᵏ; consultar láminas originales.
+- Hutzli, Jürg. *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40*. FAT 164. Tübingen: Mohr Siebeck, 2023, pp. 40–42. https://doi.org/10.1628/978-3-16-161641-9
+- Tov, Emanuel. *The Text-Critical Use of the Septuagint in Biblical Research*. 3.ª ed. Winona Lake: Eisenbrauns, 2015, p. 88.
+- Schorch, Stefan. “The Samaritan Pentateuch and Its Textual Diversity.” En *The Samaritan Pentateuch: An English Translation with a Parallel Annotated Hebrew Text*, discusión de la transmisión interna del SP. https://doi.org/10.11647/OBP.0415
+- *The Dead Sea Scrolls Study Edition*, vol. 1, inventario de 4QGenʰ¹ y 4QGenᵏ y sus loci conservados.
+
+**Límite de esta revisión:** se han verificado los registros oficiales de identificación y localización fotográfica y se ha contrastado bibliografía textual especializada. No se afirma haber completado una inspección paleográfica propia de todas las letras de las láminas DJD; esa verificación sigue abierta.
