@@ -406,3 +406,8 @@ Se documentó la diferencia entre el numeral simple en 6:19–20 y la repetició
 ### Vigésima segunda ampliación — cronología del diluvio
 
 El expediente, sección 37, compara las fechas de 7:11 y 8:4–5,13–14 entre MT, LXX y la reelaboración de 4Q252. Se distingue la cronología del comentario de Qumrán de una lectura directa de un manuscrito de Génesis. Se mantiene el texto de trabajo sin armonizar las fechas. La colación directa de los testigos y la revisión independiente siguen pendientes.
+
+
+### Ampliación — Génesis 11
+
+El expediente del lote 11–15, sección 9, registra el contraste adicional de 11:1–2, 8–9 y 32. Se distinguen las lecturas paralelas accesibles de la colación directa de las ediciones críticas. No se certifica el capítulo ni se modifica el texto publicado. Sigue pendiente la comprobación del aparato de Göttingen y de los demás testigos pertinentes.
