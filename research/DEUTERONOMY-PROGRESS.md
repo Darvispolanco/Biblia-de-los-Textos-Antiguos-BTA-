@@ -3,7 +3,7 @@
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
 **Estado general:** investigación iniciada; no hay capítulos de Deuteronomio aprobados ni publicados en esta rama.  
 **Base de trabajo:** hebreo bíblico; cotejo con testigos antiguos y versiones antiguas como evidencia indirecta.  
-**Última actualización:** 1 de enero de 2027.
+**Última actualización:** 1 de enero de 2027 (borrador de traducción del capítulo 1 añadido).
 
 ## 1. Principios que rigen el libro
 
@@ -91,10 +91,10 @@ Para cada versículo se abrirá una ficha con estas columnas:
 
 | Capítulo | Investigación | Colación crítica | Análisis lingüístico | Traducción | Revisión | Publicación |
 |---:|---|---|---|---|---|---|
-| 1 | En curso | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
+| 1 | En curso | Pendiente | Análisis preliminar | Borrador completo (46 versículos), no aprobado | Pendiente | Pendiente |
 | 2–34 | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente | Pendiente |
 
-**No se declara ningún capítulo terminado.** La siguiente unidad de trabajo es completar la colación y el análisis lingüístico de Deuteronomio 1 en lotes amplios, comenzando por 1:1–18 y continuando con 1:19–46.
+**No se declara ningún capítulo terminado.** Se añadió `research/DEUTERONOMY-1-TRANSLATION-DRAFT.md`, con una primera versión española de los 46 versículos de Deuteronomio 1 desde el hebreo WLC. Es un borrador no publicable: falta cotejo crítico completo, revisión lingüística independiente y aprobación. La secuencia de trabajo continúa desde el capítulo 1, cerrando sus controles antes de avanzar por los capítulos 2–34.
 
 ## 6. Bibliografía de trabajo
 
