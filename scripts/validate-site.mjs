@@ -335,7 +335,7 @@ for (const [chapter, expected] of Object.entries(batch46to50)) {
   assert.ok(page.includes('class="chapter-navigation"'), "Génesis " + chapter + ": falta navegación");
   assert.ok(page.includes('href="genesis-' + (Number(chapter)-1) + '.html"'), "Génesis " + chapter + ": falta capítulo anterior");
   if (Number(chapter) < 50) assert.ok(page.includes('href="genesis-' + (Number(chapter)+1) + '.html"'), "Génesis " + chapter + ": falta capítulo siguiente");
-  else assert.ok(page.includes('aria-disabled="true"'), "Génesis 50 debe deshabilitar el siguiente capítulo");
+  else assert.ok(page.includes('href="exodo-1.html"'), "Génesis 50 debe enlazar con Éxodo 1");
   assert.ok(page.indexOf("event-heading") < page.indexOf('class="verse"'), "Génesis " + chapter + ": títulos fuera de orden");
 }
 assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe conectar Génesis 1–50");
