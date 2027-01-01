@@ -439,3 +439,24 @@ El expediente del lote 11–15, sección 9, registra el contraste adicional de 1
 5. Obtener dictamen independiente de especialista humano antes de cambiar el estado a definitivo.
 
 **Estado al cierre de esta actualización:** 0/10 capítulos aprobados como definitivos. Se corrigió una inconsistencia entre el texto publicado y su expediente, pero no se afirma haber terminado la colación integral ni la revisión externa. La primera edición publicada permanece intacta; el trabajo continúa en esta rama de revisión.
+
+
+### Actualización específica — Génesis 1 (1 de enero de 2027)
+
+Se realizó una nueva pasada de los 31 versículos publicados y se corrigieron en `genesis-1.html`:
+- 1:14: restitución explícita de «señales» (אֹתֹת), diferenciada de «tiempos señalados» (מוֹעֲדִים).
+- 1:24–25: «animales silvestres» para חַיַּת הָאָרֶץ, distinguiéndolo de בְּהֵמָה y רֶמֶשׂ.
+- 1:26: explicitación «que ellos gobiernen» para reflejar וְיִרְדּוּ.
+- Se mantienen las correcciones anteriores de 1:26, 1:30 y 1:31, ya incorporadas y documentadas.
+
+**Control técnico:** 31/31 versículos detectados, numerados consecutivamente y presentes una sola vez en la página. La revisión de correspondencia española produjo correcciones concretas, pero no certifica la crítica textual.
+
+**Estado formal de Génesis 1:**
+- Texto español revisado en una nueva pasada: realizado.
+- Correcciones lingüísticas claras de esta pasada: incorporadas.
+- Colación directa y completa de BHQ Génesis, Göttingen LXX y edición crítica mayor del Pentateuco Samaritano: pendiente de consulta de sus aparatos.
+- Verificación directa de cada fragmento pertinente en DJD/fotografías: pendiente.
+- Revisión independiente por especialista: pendiente.
+- **Certificación crítica definitiva: NO APROBADA.**
+
+No se cambiará este estado a «definitivo» hasta completar esas comprobaciones. Los catálogos editoriales, los índices comparativos y las transcripciones digitales son herramientas de localización, no sustitutos de los aparatos críticos primarios.
