@@ -460,3 +460,12 @@ Se realizó una nueva pasada de los 31 versículos publicados y se corrigieron e
 - **Certificación crítica definitiva: NO APROBADA.**
 
 No se cambiará este estado a «definitivo» hasta completar esas comprobaciones. Los catálogos editoriales, los índices comparativos y las transcripciones digitales son herramientas de localización, no sustitutos de los aparatos críticos primarios.
+
+
+### Auditoría de cierre solicitada — Génesis 1 (1 de enero de 2027)
+
+Se revisó de nuevo el estado de la rama y la página genesis-1.html. Se aplicaron dos correcciones editoriales verificables: (1) cierre de comillas en Génesis 1:29; (2) sincronización de la nota de 1:30 con נֶפֶשׁ חַיָּה, retirando el rótulo obsoleto «aliento de vida». También se corrigieron en el expediente tres frases que afirmaban que no había traducción española publicada, cuando existe una primera edición de trabajo visible.
+
+Se verificaron las fichas oficiales/editoriales de BHQ Génesis, Göttingen Génesis y la edición crítica mayor del Pentateuco Samaritano. Esto confirma la identidad y el alcance declarado de las ediciones, pero no acredita la consulta directa de sus aparatos. Se localizaron descripciones de fragmentos de Qumrán, pero no se completó la comprobación paleográfica de todos los loci.
+
+**Resultado:** 31/31 versículos presentes y secuenciales; correcciones editoriales aplicadas; colación crítica integral de BHQ/Göttingen/SP pendiente de consulta directa; verificación integral de Qumrán pendiente; dictamen independiente pendiente. **Génesis 1 no recibe certificación crítica definitiva.** No se altera main ni se publica una nueva edición.
