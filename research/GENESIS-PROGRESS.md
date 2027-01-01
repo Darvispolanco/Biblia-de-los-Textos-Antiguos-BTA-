@@ -166,3 +166,19 @@ El expediente [GENESIS-05-COLOFON-GENEALOGIA-NUMERICA.md](GENESIS-05-COLOFON-GEN
 - transición segmentada de la genealogía en 5:32.
 
 Fuente académica añadida: Michaela Bauks, ZAW 131/2 (2019), pp. 177–193, DOI 10.1515/zaw-2019-2001. El análisis literario no reemplaza el cotejo de testigos ni certifica el capítulo.
+
+
+### Tercera ampliación especializada — Génesis 6–10
+
+Se amplió [GENESIS-06-10-COTEJO-CRITICO-LOTE-02.md](GENESIS-06-10-COTEJO-CRITICO-LOTE-02.md) con un análisis académico más preciso de Génesis 10, basado principalmente en Jürg Hutzli (2023), pp. 134–137:
+
+- 10:1: diferencia morfológica y sintáctica MT/LXX frente a SP (forma pasiva/nifal frente a causativa/activa); se registra la posible armonización samaritana como hipótesis.
+- 10:2: plus de «Elisha» en LXX, ausente de MT/SP y posiblemente trasladado desde 10:4.
+- 10:4: aparato precisado: MT ודדנים frente a MTMS/SP/LXX ורודנים/Ῥόδιοι; se documenta también el apoyo de Ezequiel 27:15 MT y el debate sobre Dodona/Rodas.
+- 10:5: asimetría estructural y reconstrucción conjetural de una fórmula ausente; no se añade al texto.
+- 10:22 y 10:24: se distingue el Cainán griego como hermano en 10:22 y como generación intermedia en 10:24; se relaciona con 11:12–13 sin fingir que las ubicaciones son idénticas.
+- 10:10–12: se mantienen abiertas las dificultades de sintaxis y geografía; no se corrige el texto mediante conjeturas.
+
+Fuente principal: Jürg Hutzli, *The Origins of P* (Mohr Siebeck, 2023), DOI 10.1628/978-3-16-161641-9. La herramienta paralela consultada se identifica expresamente como WLC/Brenton/Vulgata/Onkelos y no sustituye las ediciones críticas de BHQ, Göttingen ni la edición crítica mayor del SP.
+
+**Estado formal sin cambios:** Génesis 6–10 continúa con 0/5 capítulos aprobados para colación crítica integral; revisión lingüística completa y evaluación humana independiente pendientes. La ampliación documental no equivale a cierre definitivo.
