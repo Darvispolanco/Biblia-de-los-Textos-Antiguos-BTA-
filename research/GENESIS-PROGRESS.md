@@ -229,7 +229,7 @@ El expediente [GENESIS-06-10-COTEJO-CRITICO-LOTE-02.md](GENESIS-06-10-COTEJO-CRI
 
 La revisión documental de Hutzli (2023), pp. 103–107, se mantiene separada del análisis morfológico: sus hipótesis de estratificación literaria no se registran como variantes manuscritas.
 
-**Estado formal:** el lote Génesis 6–10 continúa abierto; 0/5 capítulos certificados como definitivos. Esta ampliación cubre 46/152 versículos desde el punto de vista morfológico preliminar, no los 152.
+**Estado formal:** el lote Génesis 6–10 continúa abierto; 0/5 capítulos certificados como definitivos. Esta ampliación cubre 46/129 versículos desde el punto de vista morfológico preliminar, no los 152.
 
 
 ### Séptima ampliación especializada — revisión morfológica de Génesis 8–9
@@ -237,7 +237,7 @@ La revisión documental de Hutzli (2023), pp. 103–107, se mantiene separada de
 Se amplió el expediente del lote 02 con el recorrido morfológico individual de Génesis 8 y 9:
 - Génesis 8: 22/22 versículos; formas wayyiqtol, infinitivos, participios, imperativos, concordancia y construcciones iterativas.
 - Génesis 9: 29/29 versículos; imperativos, participios, nifal, weqatal, cláusulas de pacto, fórmulas de bendición/maldición y juegos léxicos.
-- Balance de primera pasada morfológica: 97/152 versículos (63,8 %).
+- Balance de primera pasada morfológica: 97/129 versículos (63,8 %).
 - Restan 32 versículos de Génesis 10 para completar esta primera pasada.
 - Las formas dudosas quedan señaladas para una segunda verificación filológica. No se modificó el texto público ni se certificó ningún capítulo.
 
@@ -328,3 +328,14 @@ Se añadieron al registro las variantes de:
 - 9:21 (variante ketiv/qere y modernización ortográfica).
 
 Se dejó explícito que las lecturas cortas no se prefieren automáticamente: 9:10 permanece pendiente de una decisión crítica global. No se modificó el texto público en este barrido.
+
+
+### Duodécima ampliación — control de cómputo y variantes en Génesis 6–7
+
+Se corrigieron dos inconsistencias del registro del lote 02:
+- El total correcto de Génesis 6–10 es **129 versículos** (22 + 24 + 22 + 29 + 32), no 152. Las métricas históricas de primera pasada se recalculan sobre 129: 46/129 para Génesis 6–7 y 97/129 para Génesis 6–9.
+- Se alineó la decisión provisional de Génesis 10:4: el texto HTML de trabajo conserva «Rodanim»; el expediente registra «Dodanim» como lectura MT y explica la base documental de la preferencia provisional por Rodanim. Ninguna de las dos formas se elimina del aparato.
+
+Se añadió una segunda revisión de 6:19–20 y de las variantes del nombre divino en 7:1 y 7:9, con las lecturas MT/SP/LXX/siríaco/Vulgata diferenciadas y la hipótesis de armonización samaritana identificada como explicación crítica, no como hecho material demostrado.
+
+**Estado formal sin cambios:** 0/5 capítulos de Génesis 6–10 con colación crítica integral aprobada; 0/5 con revisión lingüística definitiva; evaluación humana independiente pendiente.
