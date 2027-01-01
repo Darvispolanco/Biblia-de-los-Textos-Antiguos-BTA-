@@ -15,7 +15,7 @@ Se presenta una traducción de trabajo desde el hebreo bíblico. El texto princi
 - 10:6–14: Los descendientes de Cam y la línea de Cus.
 - 10:15–20: Los clanes de Canaán.
 - 10:21–31: Los descendientes de Sem.
-- 10:32–32: La distribución de los pueblos.
+- 10:32: La distribución de los pueblos.
 
 ## 3. Decisiones de traducción y cuestiones abiertas
 
@@ -34,7 +34,7 @@ Se presenta una traducción de trabajo desde el hebreo bíblico. El texto princi
 - 10:19 — La descripción de límites territoriales contiene topónimos cuya ubicación precisa es debatida. No se convierten en coordenadas modernas.
 - 10:21 — La expresión sobre Sem y Jafet tiene una sintaxis debatida: «hermano mayor de Jafet» es la lectura adoptada aquí, pero el orden puede interpretarse de otra manera según la relación de הַגָּדוֹל.
 - 10:22–23 — Los nombres de los hijos de Sem y Aram se transliteran. Algunos reaparecen en tradiciones geográficas y genealógicas posteriores, pero no se equiparan automáticamente.
-- 10:24 — La genealogía de Arpacsad presenta diferencias entre el texto masorético y las tradiciones griega y samaritana en algunos eslabones/edades. Esta traducción mantiene la forma masorética en el texto principal; el aparato comparativo completo queda pendiente.
+- 10:24 — La Septuaginta incluye a Cainán entre Arpacsad y Sélaj, mientras que el MT y los Targumes consultados conservan la secuencia directa Arpacsad–Sélaj. La lectura del SP queda pendiente de cotejo directo; no se le atribuye una variante sin verificar su edición.
 - 10:25 — פֶּלֶג / נִפְלְגָה. El nombre Péleg se relaciona en el relato con la división de la tierra. Es una explicación narrativa del nombre, no una demostración etimológica histórica.
 - 10:26–29 — Los nombres de Joctán son difíciles de localizar con certeza. Se conservan en forma transliterada.
 - 10:30 — הַר הַקֶּדֶם. «Montaña del oriente» conserva la orientación expresada sin identificar un macizo específico.
@@ -57,3 +57,38 @@ Se presenta una traducción de trabajo desde el hebreo bíblico. El texto princi
 - Secciones narrativas: 5.
 - Notas de traducción: 20.
 - Borrador público 0.1; no es una edición crítica final ni una traducción certificada.
+
+
+## 6. Cotejo textual y sintáctico ampliado: Génesis 10:4, 10:11, 10:21 y 10:24 (31-12-2026)
+
+### 6.1 10:4 — דֹדָנִים / רֹדָנִים
+
+El texto masorético de Génesis 10:4 tiene דֹדָנִים (Dodanim). La Septuaginta traduce Ῥόδιοι («rodios»), es decir, interpreta el nombre como los habitantes de Rodas. En 1 Crónicas 1:7 aparece רוֹדָנִים (Rodanim), con resh en lugar de dalet. La confusión gráfica entre ד y ר es paleográficamente posible, pero no basta por sí sola para decidir qué forma es anterior: deben evaluarse la distribución de testigos, la lectura de cada manuscrito y la posible interpretación geográfica del traductor griego.
+
+**Decisión BTA:** conservar «Dodanim» en el texto principal masorético y registrar «Rodanim/rodios» como variante de tradición. No convertir la traducción griega «rodios» en prueba automática de que su Vorlage hebrea leyera רוֹדָנִים.
+
+### 6.2 10:11–12 — sujeto de וַיֵּצֵא
+
+La frase וּמִן־הָאָרֶץ הַהִוא יָצָא אַשּׁוּר puede entenderse «de aquella tierra salió Asur» o «de aquella tierra salió hacia Asur», según la función atribuida a אַשּׁוּר y la continuidad del sujeto Nimrod. La lectura que hace de Asur el destino de Nimrod es una interpretación sintáctica; la lectura que toma Asur como sujeto produce otra relación genealógico-geográfica. El hebreo no añade una preposición inequívoca equivalente a «hacia» antes de Asur.
+
+**Decisión BTA:** conservar la solución actual solo como lectura provisional. No presentar la expansión «hacia» como palabra explícita del texto. El asunto requiere cotejo con la sintaxis narrativa y la tradición antigua, no una identificación geográfica aislada.
+
+### 6.3 10:21 — הַגָּדוֹל
+
+La secuencia puede traducirse «Sem, hermano mayor de Jafet» o entenderse de modo que Jafet sea el hermano mayor. La nota gramatical de NET argumenta que, en una cadena de sustantivo en constructo seguido de nombre propio y adjetivo definido, el adjetivo suele modificar el sustantivo en constructo; esto favorece que Sem sea el mayor. Es un argumento sintáctico relevante, pero debe comprobarse con una gramática hebrea y ejemplos paralelos, no adoptarse solo por la autoridad de una traducción.
+
+**Decisión BTA:** mantener «hermano mayor de Jafet» y anotar que la alternativa existe; no cambiar el orden de nacimiento en otros pasajes basándose únicamente en este versículo.
+
+### 6.4 10:24 — inclusión de Cainán en la LXX
+
+El texto masorético lee: Arpacsad engendró a Sélaj; Sélaj engendró a Éber. La Septuaginta añade entre Arpacsad y Sélaj a Καινάν (Cainán). Los Targumes consultados siguen la secuencia sin ese nombre. La evidencia comparativa disponible en el paralelo digital registra esta diferencia, pero la decisión definitiva requiere consultar el aparato de la edición crítica de Göttingen y verificar la distribución de los manuscritos griegos. La presencia de Cainán en la genealogía griega de Lucas 3:36 pertenece a la historia de recepción de esta forma genealógica; no constituye por sí sola un testigo hebreo antiguo de Génesis.
+
+**Corrección de precisión:** la nota anterior decía de forma imprecisa que había diferencias «entre MT, griego y samaritano» en este eslabón. Se corrige: el dato comprobado en esta consulta es la inclusión de Cainán en la LXX frente al MT y los Targumes consultados; no se atribuye aquí esa lectura al SP sin cotejo directo de su edición.
+
+### Fuentes añadidas
+
+- Paralelo MT/LXX/Targum/Peshitta/Vulgata de Génesis 10:4 y 10:24: https://adfonteslibrary.org/genesis-10
+- Texto hebreo y nota Dodanim/Rodanim: https://www.sefaria.org/Genesis.10.4
+- Nota sintáctica sobre Génesis 10:21: https://classic.net.bible.org/passage.php?passage=Gen+10%3A21
+
+**Estado:** suplemento parcial. La tabla de pueblos conserva el texto masorético como base, con variantes explícitas y sin armonizar la genealogía con otras listas.
