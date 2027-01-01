@@ -1,8 +1,8 @@
 # Deuteronomio 1:19–46 — expediente de análisis textual y lingüístico
 
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
-**Rama de trabajo:** `work/deuteronomy-1-19-46`  
-**Estado:** análisis preliminar de la transcripción hebrea WLC; cotejo de testigos antiguos y traducción española pendientes.  
+**Rama de trabajo:** `work/deuteronomy-translation`  
+**Estado:** análisis preliminar de WLC; variante de 1:39 comparada en fuentes publicadas; cotejo integral y traducción definitiva pendientes.  
 **Base de lectura consultada:** Westminster Leningrad Codex (WLC), Deuteronomio 1:19–46.  
 **Fecha de apertura:** 1 de enero de 2027.
 
@@ -26,7 +26,7 @@ Se ha ampliado el cotejo y ahora existe una variante documentada en 1:39: MT, SP
 | D | 1:34–40 | Juramento de YHWH, exclusión de la generación y encargo a Caleb y Josué |
 | E | 1:41–46 | Confesión tardía, intento no autorizado, derrota y regreso a Cades |
 
-La segmentación es de trabajo y no pretende resolver por sí sola la historia de composición del pasaje.
+La segmentación es de trabajo y no pretende resolver por sí sola la historia de composición del pasaje. La cláusula de informe en 1:25 y las variantes de 1:35 y 1:39 se desarrollan en el expediente comparativo del capítulo.
 
 ## 3. Análisis lingüístico y decisiones que deben conservarse abiertas
 
