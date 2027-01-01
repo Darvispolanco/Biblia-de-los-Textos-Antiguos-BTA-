@@ -204,3 +204,45 @@ Fuentes de contraste:
 - Se distinguió variante hebrea, testimonio indirecto de versión, retroversión y reconstrucción.
 - No se modificó el texto publicado de Génesis 1–5 en esta ampliación.
 - No se certifica ningún capítulo como definitivamente cotejado: los aparatos críticos completos, la verificación material de fragmentos y la revisión lingüística integral siguen pendientes.
+
+
+## 11. Ampliación filológica — Génesis 1:1–3 y 3:15
+
+### Génesis 1:1 — בְּרֵאשִׁית: vocalización y sintaxis
+
+Este locus no debe registrarse como variante consonántica: la discusión se centra en la vocalización masorética, el análisis morfológico de בְּרֵאשִׁית y la relación sintáctica entre 1:1, 1:2 y 1:3.
+
+Robert D. Holmstedt (2022) vuelve a evaluar la gramática de la primera palabra y la sintaxis de 1:2; concluye que hay dos análisis lingüísticamente plausibles y que la traducción tradicional no se deriva sin discusión de la gramática. Su artículo anterior (2008) defiende una construcción restrictiva para 1:1. Brent A. Strawn (2022), por otra parte, propone que la vocalización masorética puede reflejar una lectura exegética asociada con la Sabiduría y no necesariamente un error gramatical.
+
+**Clasificación:** cuestión de vocalización/interpretación masorética y sintaxis, no variante consonántica demostrada.
+
+**Decisión editorial:** no cambiar בְּרֵאשִׁית ni traducir una construcción subordinada como certeza sin dejar constancia de la alternativa sintáctica. La traducción BTA debe escoger una estructura española coherente, pero la nota debe mostrar por qué no se considera indiscutible.
+
+Fuentes:
+- Robert D. Holmstedt, “The Syntax of Genesis 1:1–3” (2022): https://doi.org/10.25159/2663-6573/11647.
+- Robert D. Holmstedt, “The Restrictive Syntax of Genesis i 1” (2008): https://www.thehebrewcafe.com/articles/cook-holmstedt-articles/Holmstedt_GenesisRelative_VT2008.pdf.
+- Brent A. Strawn, “bĕ-rēʾšît, ‘With Wisdom,’ in Genesis 1.1 (MT)” (2022): https://doi.org/10.1177/03090892211032244.
+
+### Génesis 1:2 — וְרוּחַ אֱלֹהִים מְרַחֶפֶת
+
+El expediente mantiene abiertas las posibilidades «viento de Dios», «espíritu de Dios» y otras formulaciones contextuales. La morfología de מְרַחֶפֶת como participio femenino singular concuerda con רוּחַ; esa concordancia no resuelve por sí sola la acepción léxica de רוּחַ ni el tipo de relación genitiva con אֱלֹהִים.
+
+**Clasificación:** problema semántico y sintáctico, no variante textual documentada en este expediente.
+
+**Decisión editorial:** no convertir una elección léxica española en una afirmación de que el hebreo tiene una lectura manuscrita distinta. Mantener la alternativa en la nota hasta cerrar el análisis del contexto y de los paralelos semíticos.
+
+### Génesis 3:15 — שׁוּף y la interpretación de la LXX
+
+El hebreo repite שׁוּף en los dos miembros. Su significado exacto es discutido; se han propuesto sentidos relacionados con golpear, morder, aplastar o movimientos de ataque. La LXX usa τηρέω, verbo relacionado con observar, vigilar o guardar. Gregory R. Lanier (2019) estudia expresamente la decisión del traductor griego y los compromisos entre correspondencia léxica y sentido.
+
+**Clasificación:** diferencia de traducción/interpretación antigua. La elección de τηρέω no demuestra por sí misma una Vorlage hebrea con otro lexema. La repetición del mismo verbo hebreo en ambos miembros debe conservarse como dato formal.
+
+**Decisión editorial:** evitar que la traducción española imponga dos verbos hebreos diferentes sin evidencia. La nota debe explicar el rango semántico incierto y distinguir la lectura griega de la forma hebrea.
+
+Fuentes:
+- Gregory R. Lanier, “‘You Shall Observe His Heel’: On the Use of τηρέω in Greek Genesis 3:15b” (2019): https://doi.org/10.2143/JSCS.52.0.3287091.
+- John William Wevers, *Notes on the Greek Text of Genesis* (1993), nota a Génesis 3:15; extracto bibliográfico y comparación de la lectura griega: https://intertextual.bible/read/genesis-3.15/lxx-genesis-3.15.
+
+### Estado después de la ampliación
+
+Se añadieron análisis con referencias académicas para Génesis 1:1–2 y 3:15. Son problemas filológicos distintos de la colación de manuscritos. No se ha cambiado el texto de lectura ni se ha elevado el estado editorial de ningún capítulo. Sigue pendiente la revisión integral de todos los versículos y el cotejo directo de los aparatos críticos.
