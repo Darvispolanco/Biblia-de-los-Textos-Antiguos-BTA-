@@ -940,3 +940,14 @@ La comparación cronológica distingue el texto bíblico de la reelaboración de
 La secuencia del MT se conserva en el texto de trabajo. La coincidencia de 4Q252 con algunas fechas no demuestra por sí sola que reproduzca una forma anterior de Génesis: puede intervenir una interpretación calendárica. Las reconstrucciones de un calendario de 364 días y las hipótesis de error de copia son propuestas que deben distinguirse de los datos transmitidos. No se ha inspeccionado aquí el manuscrito ni el aparato completo de las ediciones críticas.
 
 Fuentes consultadas: J. T. A. G. M. van Ruiten, estudio de la narración del diluvio en MT, LXX y Jubileos; Krzysztof Napora, «The Chronology in the Flood Narrative (Gen 6–9)», tabla comparativa; discusión de 4Q252 en Harvard Theological Review, «A Response to the Alleged Fallacy of Jaubert’s Hypothesis». Se emplean como informes secundarios; las fechas de 4Q252 no se etiquetan como variantes directas del texto de Génesis.
+
+
+## 38. Control de alcance — Génesis 6:9–9:29
+
+La delimitación literaria del relato no equivale a la delimitación de una variante textual. La hipótesis de fuentes y la comparación de testigos son operaciones distintas: la primera propone una historia de composición; la segunda requiere lecturas concretas y su procedencia.
+
+- 6:9–10: la fórmula תולדת introduce la sección de Noé; el nacimiento de sus tres hijos no obliga a traducir la fórmula exclusivamente como una lista genealógica.
+- 6:11–13: la repetición de la corrupción de la tierra y de la violencia forma parte del texto transmitido; no se elimina por redundancia narrativa.
+- 9:18–29: la narración posterior al diluvio debe distinguirse del cierre del pacto en 9:17. La continuidad literaria no autoriza a trasladar ni suprimir versículos.
+
+Fuentes de contraste: Bill T. Arnold, Genesis (New Cambridge Bible Commentary), comentario a 6:9–9:29; R. W. L. Moberly, The Theology of the Book of Genesis (2009), capítulo 6. Estas fuentes son comentarios secundarios, no sustitutos de una edición crítica. No se certifica aquí una nueva lectura manuscrita ni una revisión integral de los capítulos.
