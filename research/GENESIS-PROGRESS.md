@@ -230,3 +230,15 @@ El expediente [GENESIS-06-10-COTEJO-CRITICO-LOTE-02.md](GENESIS-06-10-COTEJO-CRI
 La revisión documental de Hutzli (2023), pp. 103–107, se mantiene separada del análisis morfológico: sus hipótesis de estratificación literaria no se registran como variantes manuscritas.
 
 **Estado formal:** el lote Génesis 6–10 continúa abierto; 0/5 capítulos certificados como definitivos. Esta ampliación cubre 46/152 versículos desde el punto de vista morfológico preliminar, no los 152.
+
+
+### Séptima ampliación especializada — revisión morfológica de Génesis 8–9
+
+Se amplió el expediente del lote 02 con el recorrido morfológico individual de Génesis 8 y 9:
+- Génesis 8: 22/22 versículos; formas wayyiqtol, infinitivos, participios, imperativos, concordancia y construcciones iterativas.
+- Génesis 9: 29/29 versículos; imperativos, participios, nifal, weqatal, cláusulas de pacto, fórmulas de bendición/maldición y juegos léxicos.
+- Balance de primera pasada morfológica: 97/152 versículos (63,8 %).
+- Restan 32 versículos de Génesis 10 para completar esta primera pasada.
+- Las formas dudosas quedan señaladas para una segunda verificación filológica. No se modificó el texto público ni se certificó ningún capítulo.
+
+**Estado formal:** 0/5 capítulos de Génesis 6–10 con colación crítica integral aprobada; revisión lingüística definitiva y revisión humana independiente pendientes.
