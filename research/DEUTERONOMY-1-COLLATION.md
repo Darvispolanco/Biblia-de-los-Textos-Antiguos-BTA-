@@ -32,7 +32,7 @@ El estudio de Germany limita expresamente su examen del límite entre Números y
 
 ### 2.3 Pentateuco Samaritano
 
-La transcripción consultada en Fontes identifica como base los manuscritos Chester Beatty 751 y Garizim 1, transcritos para la edición crítica de Stefan Schorch. El texto está sin vocales y representado en caracteres hebreos cuadrados; la escritura manuscrita samaritana no debe confundirse con esta representación tipográfica. Para las variantes decisivas se cotejará la edición crítica completa, no solo la página digital.
+La transcripción consultada en Fontes identifica como base Chester Beatty 751 para Deuteronomio 1; Garizim 1 se emplea desde Deuteronomio 32:36b. La traducción inglesa paralela se basa en Nablus 6 y puede diferir del texto hebreo mostrado. El conjunto de datos se ofrece bajo CC BY-NC 4.0; comprobar permisos antes de redistribuir material protegido. El texto está sin vocales y representado en caracteres hebreos cuadrados; la escritura manuscrita samaritana no debe confundirse con esta representación tipográfica. Para las variantes decisivas se cotejará la edición crítica completa, no solo la página digital.
 
 ### 2.4 Septuaginta
 
