@@ -53,3 +53,20 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 - Secciones narrativas: 6.
 - Notas: 25.
 - Borrador público 0.1. No es edición crítica final ni traducción certificada.
+
+## 7. Ampliación del cotejo crítico y lingüístico (01-01-2027)
+
+### 7.1. Génesis 30:3 — בְּרָכַי
+La expresión «sobre mis rodillas» puede describir una acción simbólica vinculada al reconocimiento de descendencia. No debe convertirse sin evidencia en una descripción obstétrica literal. La traducción conservará la imagen y la nota explicará la función cultural propuesta como hipótesis.
+### 7.2. Génesis 30:8 — נַפְתּוּלֵי אֱלֹהִים
+La expresión es difícil: puede entenderse como luchas/contiendas extraordinarias o como luchas con Dios, según la fuerza del genitivo y el juego con el nombre Neftalí. La decisión debe preservar la ambigüedad cuando sea posible y evitar que la traducción imponga una interpretación teológica.
+### 7.3. Génesis 30:11 — בָּגָד
+El nombre Gad se explica mediante el juego בָּגָד, cuya segmentación y sentido son discutidos. La forma publicada «¡Qué buena fortuna!» es interpretación posible, pero debe cotejarse con la segmentación «בָּא גָד» («ha venido la fortuna») y con las tradiciones antiguas. No se debe presentar una segmentación alternativa como si fuera una variante consonántica probada.
+### 7.4. Génesis 30:14 — דּוּדָאִים
+La identificación botánica de las mandrágoras no debe darse por absolutamente demostrada solo por traducciones antiguas. Mantener el nombre tradicional con nota de incertidumbre botánica.
+### 7.5. Decisión
+No se modifica el texto principal. Los loci 30:8 y 30:11 requieren revisión léxica y de las versiones antiguas; 30:14 requiere cautela etnobotánica. La colación manuscrita integral sigue pendiente.
+
+### Fuentes añadidas
+- Texto hebreo WLC, Génesis 30: https://www.blueletterbible.org/wlc/gen/30/
+- Recursos metodológicos de léxico hebreo ya consignados en el protocolo; fuentes lexicográficas específicas pendientes de verificación.
