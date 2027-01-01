@@ -15,8 +15,8 @@
 ## Registro por capítulo
 | Capítulo | Estado textual | Estado lingüístico | Fuentes | Estado editorial |
 |---|---|---|---|---|
-| Génesis 1 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 2 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 1 | Cotejo parcial documentado (1:9); resto del capítulo pendiente | Pendiente | 4QGenh¹, 4QGenᵏ, MT, SP y LXX identificados; ver expediente | Pendiente |
+| Génesis 2 | Cotejo parcial documentado (2:2); resto del capítulo pendiente | Pendiente | MT, SP, LXX, Peshitta y 4QGenᵏ identificados; ver expediente | Pendiente |
 | Génesis 3 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 4 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 5 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
