@@ -18,9 +18,9 @@
 | Génesis 1 | Cotejo parcial (1:9); análisis lingüístico parcial (1:1–3, 1:26); resto pendiente | En revisión parcial; falta revisión integral | MT, SP, LXX y fragmentos de Qumrán por verificar en edición primaria; ver expedientes | Pendiente |
 | Génesis 2 | Cotejo parcial (2:2); análisis lingüístico parcial (2:6, 2:18–22); resto pendiente | En revisión parcial; falta revisión integral | MT, SP, LXX, Peshitta y 4QGenᵏ identificados; ver expedientes | Pendiente |
 | Génesis 3 | Análisis parcial (3:8, 3:15); cotejo manuscrito completo pendiente | En revisión parcial; falta revisión integral | LXX y bibliografía filológica; verificar SP y manuscritos en ediciones primarias | Pendiente |
-| Génesis 4 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 5 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 6 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 4 | Cotejo parcial (4:7, 4:8, 4:26); colación integral pendiente | Revisión lingüística parcial (4:7, 4:26); resto pendiente | MT/WLC, SP, LXX, versiones antiguas; Mędala 1984; confirmar ediciones primarias | Pendiente |
+| Génesis 5 | Cotejo comparativo parcial MT/SP/LXX de cifras (Steinmann 2021); variantes internas LXX y verificación primaria pendientes | Revisión lingüística parcial (5:1–32); revisión integral pendiente | BHQ, von Gall, Göttingen LXX; Steinmann 2021 | Pendiente |
+| Génesis 6 | Cotejo parcial de 6:3 mediante 4Q252 (testimonio comentarial/parafrástico); resto pendiente | Revisión lingüística parcial (6:2–4, 6:14, 6:16); revisión integral pendiente | MT/SP, 4Q252, LXX; Doedens 2013; verificar DJD 22 | Pendiente |
 | Génesis 7 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 8 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 9 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
@@ -213,3 +213,23 @@ La inspección inicial de las páginas no basta para concluir que carezcan de va
 
 ## Condición para continuar con Deuteronomio
 Los 153 capítulos deberán alcanzar como mínimo «revisado internamente», con el dictamen externo registrado como pendiente o recibido de forma explícita. Las variantes irresueltas permanecerán visibles en el aparato.
+
+
+## Ampliación de hallazgos — Génesis 4–6 (31-12-2026)
+
+### Génesis 4
+- **4:7:** documentada la discordancia de género חַטָּאת / רֹבֵץ y las alternativas para שְׂאֵת; se conserva la traducción provisional sin reordenar el texto.
+- **4:8:** MT omite el contenido del discurso; SP y LXX incluyen invitación al campo. No se atribuye la frase a 4QGenᵇ; decisión provisional: mantener MT en texto y registrar la variante.
+- **4:26:** הוּחַל לִקְרֹא sigue siendo discutido; «se comenzó a invocar» se mantiene provisionalmente, sin declarar inexistente la alternativa léxica relacionada con חלל.
+
+### Génesis 5
+- Se incorporó la tabla MT/SP/LXX de cifras publicada por Steinmann (2021), con X/Y/Z separados.
+- Se registró expresamente que las cifras X no equivalen necesariamente al año exacto de nacimiento y que la tradición griega tiene variantes manuscritas internas.
+- No se modificaron las edades del texto publicado. El aparato numérico completo sigue abierto.
+
+### Génesis 6
+- 4Q252 ofrece la forma לא ידור רוחי באדם לעולם en un comentario/paráfrasis de Génesis y relaciona los 120 años con el plazo hasta el diluvio. Se registra como testimonio antiguo indirecto, no como copia bíblica continua ni como variante definitivamente demostrada.
+- La interpretación de los 120 años (límite de vida o plazo previo al diluvio) continúa abierta.
+- Se amplió la bibliografía sobre בני האלהים y נפלים; se mantiene la traducción no interpretativa.
+
+**Límite común:** estos avances son parciales. Ninguno de los capítulos 4–6 se declara revisado integralmente, aprobado ni validado por especialista externo.
