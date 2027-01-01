@@ -30,3 +30,17 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 ## 5. Límites del expediente
 
 Este documento registra decisiones provisionales y problemas abiertos; no equivale a una colación completa de manuscritos ni a una edición crítica. Las identificaciones históricas, geográficas y las variantes deben seguir verificándose contra testigos antiguos pertinentes. La traducción se publica en primera edición 1.0.
+
+
+## 6. Cotejo crítico complementario — lote 41–50 (01-01-2027)
+
+### Génesis 47:31 — מִטָּה / מַטֶּה
+El texto consonántico מטה permite dos vocalizaciones y sentidos: מִטָּה («lecho/cama») en el texto masorético y מַטֶּה («bastón/vara») en la lectura reflejada por la Septuaginta. El traductor griego interpretó las mismas consonantes como «bastón»; Hebreos 11:21 sigue esa forma griega. Esto no demuestra por sí solo que el traductor tuviera un manuscrito hebreo consonánticamente distinto. El verbo וַיִּשְׁתַּחוּ puede indicar inclinarse/postrarse; el gesto y su destinatario exacto siguen siendo discutidos.
+
+**Decisión provisional:** mantener «lecho» conforme a la vocalización masorética y registrar la lectura griega «bastón» como interpretación antigua de la misma secuencia consonántica, no como variante consonántica probada.
+
+**Estado:** análisis textual comparativo parcial; falta verificar manuscritos y aparatos críticos directamente. No se modifica el texto publicado.
+
+## 7. Fuentes complementarias
+- NET Bible, Génesis 47:31 y nota textual: https://classic.net.bible.org/verse.php?book=Gen&chapter=47&verse=31
+- Emanuel Tov, discusión de la traducción de Génesis 47:31 en LXX: https://intertextual.bible/read/genesis-47.31/lxx-genesis-47.31
