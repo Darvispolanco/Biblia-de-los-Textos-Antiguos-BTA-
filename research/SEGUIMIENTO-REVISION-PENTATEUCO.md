@@ -21,10 +21,10 @@
 | Génesis 4 | Cotejo parcial (4:7, 4:8, 4:26); colación integral pendiente | Revisión lingüística parcial (4:7, 4:26); resto pendiente | MT/WLC, SP, LXX, versiones antiguas; Mędala 1984; confirmar ediciones primarias | Pendiente |
 | Génesis 5 | Cotejo comparativo parcial MT/SP/LXX de cifras (Steinmann 2021); variantes internas LXX y verificación primaria pendientes | Revisión lingüística parcial (5:1–32); revisión integral pendiente | BHQ, von Gall, Göttingen LXX; Steinmann 2021 | Pendiente |
 | Génesis 6 | Cotejo parcial de 6:3 mediante 4Q252 (testimonio comentarial/parafrástico); resto pendiente | Revisión lingüística parcial (6:2–4, 6:14, 6:16); revisión integral pendiente | MT/SP, 4Q252, LXX; Doedens 2013; verificar DJD 22 | Pendiente |
-| Génesis 7 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 8 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 9 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 10 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 7 | Cotejo parcial (7:2–3, 7:11, 7:16); colación integral pendiente | Revisión lingüística parcial; resto pendiente | MT/WLC, LXX; paralelo textual digital; ediciones primarias pendientes | Pendiente |
+| Génesis 8 | Cotejo parcial (8:7, 8:4, 8:14); variantes de versiones registradas | Revisión lingüística parcial (8:7, 8:13–14); resto pendiente | MT, SP, LXX, Targum, Vulgata; verificar ediciones primarias | Pendiente |
+| Génesis 9 | Cotejo parcial (9:4–6); comparación MT, LXX, SP, Targum | Revisión lingüística parcial (9:4–6); resto pendiente | MT/WLC, LXX, SP, Onkelos; fuentes paralelas y morfológicas | Pendiente |
+| Génesis 10 | Cotejo parcial (10:4, 10:24); variantes Dodanim/Rodanim y Cainán LXX | Revisión lingüística parcial (10:11, 10:21); resto pendiente | MT, LXX, Targum, 1 Crónicas 1:7; verificar SP y Göttingen | Pendiente |
 | Génesis 11 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 12 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 13 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
@@ -233,3 +233,28 @@ Los 153 capítulos deberán alcanzar como mínimo «revisado internamente», con
 - Se amplió la bibliografía sobre בני האלהים y נפלים; se mantiene la traducción no interpretativa.
 
 **Límite común:** estos avances son parciales. Ninguno de los capítulos 4–6 se declara revisado integralmente, aprobado ni validado por especialista externo.
+
+
+## Ampliación de hallazgos — Génesis 7–10 (31-12-2026)
+
+### Génesis 7
+- 7:2–3: «siete parejas» es explicitación contextual de la repetición distributiva hebrea; se declara la decisión, no se confunde con un sustantivo hebreo para pareja.
+- 7:16: בַּעֲדוֹ admite matiz de «detrás de él» o «por él/a su favor»; se conserva la lectura publicada como provisional.
+- 7:11: se documenta el paralelismo de fuentes del abismo y aberturas de los cielos.
+
+### Génesis 8
+- 8:7: MT expresa movimiento repetido del cuervo; LXX transmite una lectura «no volvió». Se mantiene el texto principal masorético y la variante griega en aparato.
+- 8:4 y 8:14: se mantienen los días 17 y 27 respectivamente; no se armonizan.
+
+### Génesis 9
+- 9:4–5: se explicita la dificultad de la relación carne/vida/sangre y la construcción «sangre de vuestras vidas».
+- 9:6: se identifica בָּאָדָם como punto sintáctico abierto; «por el ser humano» se conserva como lectura instrumental posible, sin insertar un procedimiento judicial.
+
+### Génesis 10
+- 10:4: MT Dodanim; 1 Crónicas 1:7 Rodanim; LXX interpreta «rodios». No se equipara automáticamente la traducción griega a un Vorlage hebreo demostrado.
+- 10:11: se registra la ambigüedad sintáctica de אַשּׁוּר y se evita presentar «hacia» como preposición explícita.
+- 10:21: la lectura «hermano mayor de Jafet» se conserva con nota de alternativa.
+- 10:24: se corrige la afirmación previa sobre SP; el dato comprobado en esta consulta es Cainán en LXX frente a MT y Targumes consultados. El SP queda pendiente de cotejo directo.
+- Se corrigió en el HTML el encabezado defectuoso «Versículos 32–32» a «Versículo 32».
+
+**Límite común:** los cuatro capítulos continúan en revisión parcial. No se declara completada la colación integral, la revisión lingüística de todos los versículos ni la validación externa.
