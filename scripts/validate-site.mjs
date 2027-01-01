@@ -358,7 +358,7 @@ for (let chapter = 1; chapter <= 50; chapter++) {
   const expectedVerses = genesisVerseCounts[chapter - 1];
   const verseNumbers = [...page.matchAll(/class="verse"><sup class="n">(\d+)<\/sup>/g)]
     .map(match => Number(match[1]));
-  const headings = [...page.matchAll(/class="event-heading"[\s\S]*?<span>Versículos\s+(\d+)\s*[–-]\s*(\d+)<\/span>/g)]
+  const headings = [...page.matchAll(/class="event-heading"[\s\S]*?<span>Versículos?\s+(\d+)\s*[–-]\s*(\d+)<\/span>/g)]
     .map(match => [Number(match[1]), Number(match[2])]);
 
   assert.equal(verseNumbers.length, expectedVerses, `Génesis ${chapter}: cantidad de versículos incorrecta`);
