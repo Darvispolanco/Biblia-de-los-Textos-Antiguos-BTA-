@@ -50,3 +50,24 @@ Traducción de trabajo desde el hebreo bíblico. El texto base provisional es la
 - Notas de traducción: 17.
 - Borrador público 0.1; no es edición crítica final ni traducción certificada.
 - Revisión externa independiente pendiente.
+
+
+## 7. Ampliación del cotejo crítico y lingüístico (31-12-2026)
+
+### 7.1. Génesis 17:10–14 — mandato y señal del pacto
+El texto masorético ordena la circuncisión de todo varón y describe la señal como בְּרִית («pacto»). La comparación disponible de MT, LXX, Targumim y SP permite revisar el vocabulario, pero las equivalencias griegas y arameas son traducciones y no deben confundirse con variantes hebreas.
+La LXX de 17:14 explicita «en el día octavo» en su formulación; en el texto masorético la referencia al octavo día aparece en 17:12, no en la cláusula de 17:14. Esta diferencia puede ser expansión/armonización del traductor o reflejar otra Vorlage; no se decide sin aparato crítico griego y hebreo.
+### 7.2. Génesis 17:15–16 — שָׂרַי / שָׂרָה
+El cambio de nombre se expresa mediante una forma nominal y una explicación narrativa. No traducir ambos nombres como si fueran dos palabras comunes; conservar Saray y Sara, y dejar la explicación etimológica en nota si se desarrolla. La comparación digital del SP muestra la misma secuencia consonántica básica en 17:15.
+### 7.3. Génesis 17:17 — וַיִּצְחָק
+El verbo está vinculado literariamente con el nombre יצחק (Isaac). En este contexto Abraham se ríe; en 18:12 Sara también ríe. Mantener el juego narrativo entre risa y nombre sin introducir un motivo psicológico no expresado.
+### 7.4. Qumrán: 8QGen (8Q1)
+El paralelo de Textorah identifica fragmentos de 8QGen (8Q1), procedentes de la cueva 8, en 17:12–15, y reporta coincidencia con MT en los segmentos transcritos. Esta información debe tratarse con cautela: la página es un recurso de comparación, no sustituye la edición DJD ni la inspección de la fotografía/placa. No asignar a 8QGen la preservación de todo el capítulo; solo los fragmentos y líneas especificados en la fuente.
+### 7.5. Decisión provisional
+No se modifica el texto bíblico principal. Se registra la expansión griega de 17:14 como diferencia de traducción/transmisión pendiente de colación; 8QGen se registra como testigo físico fragmentario para loci concretos, no como testigo completo. Falta comprobar edición primaria, paleografía y estado físico de cada letra.
+
+### Fuentes añadidas
+- Textorah, Génesis 17, paralelos MT/SP/LXX y referencia a 8QGen (8Q1): https://textorah.org/genesis/17/
+- Ad Fontes Library, Génesis 17:10–14, MT/LXX/Targumim: https://adfonteslibrary.org/genesis-17
+- Samaritan Torah, Génesis 17:10, texto samaritano y masorético: https://samaritantorah.com/gn17-10
+- Texto hebreo WLC, Génesis 17: https://www.blueletterbible.org/wlc/gen/17/
