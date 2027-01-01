@@ -58,3 +58,17 @@ No se modifica el texto principal. La colación de las listas genealógicas y la
 - Ad Fontes, Génesis 25:30, MT/LXX/Targumim: https://adfonteslibrary.org/genesis-25-polyglot
 - Ad Fontes, Génesis 25, lista genealógica y versiones antiguas: https://adfonteslibrary.org/genesis-25-workspace
 - Texto hebreo WLC, Génesis 25: https://www.blueletterbible.org/wlc/gen/25/
+
+
+## 7.6. Colación adicional — Génesis 25:29–34 (01-01-2027)
+
+### 7.6.1. Génesis 25:29 — זָז / נָזִיד
+El hebreo enlaza el verbo וַיָּזֶד y el sustantivo נָזִיד mediante la misma raíz consonántica, creando una repetición sonora: Jacob «prepara/cocina» un guiso. La LXX reproduce el juego con ἥψησε … ἕψημα, mientras Onkelos y la Vulgata explicitan el alimento como preparación culinaria. Esto es correspondencia léxica y estilística entre traducciones, no una variante manuscrita demostrada. Mantener visible el juego hebreo en nota y no retrovertir el griego como Vorlage.
+
+### 7.6.2. Génesis 25:30 — הָאָדֹם הָאָדֹם
+La repetición del adjetivo «rojo» forma parte de la motivación narrativa del nombre Edom. La versión griega y las versiones arameas hacen más explícita la referencia al guiso; no constituyen por sí solas evidencia de que el texto hebreo tuviera otro sustantivo. El expediente debe distinguir el doblete hebreo de la explicitación culinaria de las versiones.
+
+### 7.6.3. Decisión
+No se modifica el texto principal. La comparación consultada es de versiones alineadas; falta verificar el aparato crítico de la LXX y las ediciones críticas hebreas para cualquier afirmación sobre variantes de manuscritos.
+
+**Fuente de cotejo:** Ad Fontes, Génesis 25:29–30, MT/LXX/Onkelos/Vulgata: https://adfonteslibrary.org/genesis-25
