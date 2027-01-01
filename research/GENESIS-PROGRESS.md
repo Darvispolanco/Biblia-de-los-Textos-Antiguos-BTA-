@@ -197,3 +197,21 @@ El expediente [GENESIS-06-10-COTEJO-CRITICO-LOTE-02.md](GENESIS-06-10-COTEJO-CRI
 **Límite:** las lecturas de 4QCommGenᵃ se han tomado del estudio académico consultado, no de inspección directa de fotografías ni de la edición DJD. BHQ, Göttingen y la edición crítica mayor del SP siguen pendientes de cotejo directo. El avance no certifica capítulos.
 
 **Estado formal:** Génesis mantiene 0/50 capítulos con colación crítica integral aprobada y 0/50 con revisión lingüística integral aprobada.
+
+
+### Quinta ampliación especializada — precisión de variantes en Génesis 6–10
+
+Se consultó el texto digital abierto de Jürg Hutzli, *The Origins of P* (2023), pp. 103–106 y 134–136, y se afinó el expediente del lote 02:
+
+- 7:1: se añadió la variante del nombre divino: MT יהוה frente a SP אלהים; se separó de la variante inversa de 7:9.
+- 6:19–20: se precisó que MT/SP leen שנים y LXX/siríaco reflejan שנים שנים; la explicación de armonización queda identificada como hipótesis crítica.
+- 7:11; 8:4; 8:14: se corrigieron y detallaron las lecturas atribuidas a MT, SP, LXX, 4QCommGenᵃ y Jubileos, dejando claro que la transcripción de 4Q procede del estudio y no de inspección directa de la fotografía/DJD.
+- 9:1 y 9:7: se separó el plus de LXX en 9:1 de las variantes de la LXX minúscula en 9:7; la retroversión hebrea se identifica como reconstrucción, no como manuscrito hebreo conservado.
+- 10:4: se precisó la sigla MTMS y el contraste con Ezequiel 27:15.
+- 10:22 y 10:24: se confirmó que las inserciones griegas de Cainán no ocupan exactamente la misma posición genealógica.
+
+También se corrigió una frase hebrea imprecisa en la nota de 6:19–20.
+
+**Fuente:** Hutzli, DOI 10.1628/978-3-16-161641-9. El texto abierto permite consultar el análisis académico, pero no sustituye los aparatos completos de BHQ/Göttingen/SP ni la inspección directa de los fragmentos DJD.
+
+**Estado formal:** 0/50 capítulos de Génesis con colación crítica integral aprobada; 0/50 con revisión lingüística integral aprobada. El lote 6–10 sigue abierto.
