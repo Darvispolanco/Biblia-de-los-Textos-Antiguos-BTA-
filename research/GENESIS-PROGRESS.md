@@ -215,3 +215,18 @@ También se corrigió una frase hebrea imprecisa en la nota de 6:19–20.
 **Fuente:** Hutzli, DOI 10.1628/978-3-16-161641-9. El texto abierto permite consultar el análisis académico, pero no sustituye los aparatos completos de BHQ/Göttingen/SP ni la inspección directa de los fragmentos DJD.
 
 **Estado formal:** 0/50 capítulos de Génesis con colación crítica integral aprobada; 0/50 con revisión lingüística integral aprobada. El lote 6–10 sigue abierto.
+
+
+### Sexta ampliación especializada — revisión morfológica de Génesis 6–7
+
+El expediente [GENESIS-06-10-COTEJO-CRITICO-LOTE-02.md](GENESIS-06-10-COTEJO-CRITICO-LOTE-02.md) incorpora una primera pasada morfológica individual de los 46 versículos de Génesis 6–7. Se registran formas verbales, estados constructos, participios, infinitivos, concordancia, voz y construcciones distributivas; quedan señaladas las formas ambiguas para una segunda comprobación filológica.
+
+- Génesis 6: revisión morfológica preliminar 22/22 versículos.
+- Génesis 7: revisión morfológica preliminar 24/24 versículos.
+- Loci que requieren verificación adicional: 6:3, 6:4, 6:13, 6:16, 6:18, 7:16 y 7:19.
+- Cotejo integral de testigos y revisión lingüística definitiva: siguen pendientes.
+- No se modificó el texto público en esta pasada.
+
+La revisión documental de Hutzli (2023), pp. 103–107, se mantiene separada del análisis morfológico: sus hipótesis de estratificación literaria no se registran como variantes manuscritas.
+
+**Estado formal:** el lote Génesis 6–10 continúa abierto; 0/5 capítulos certificados como definitivos. Esta ampliación cubre 46/152 versículos desde el punto de vista morfológico preliminar, no los 152.
