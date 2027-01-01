@@ -911,3 +911,17 @@ Se contrastó el análisis de וְיִשְׁכֹּן con la nota de la *Cambridg
 La decisión no se presenta como variante textual: los testigos citados conservan la misma secuencia consonántica; la cuestión es de referencia sintáctica y traducción. Se mantiene registrada la posibilidad alternativa de entender a Dios como sujeto, pero no es la opción preferida en el texto de trabajo.
 
 Fuente secundaria consultada: *Cambridge Bible for Schools and Colleges*, comentario a Génesis 9:27. No sustituye el aparato crítico ni la revisión de gramáticas especializadas.
+
+
+## 36. Control de variantes — Génesis 6:19–20; 7:1, 9, 15
+
+### Número distributivo
+En 6:19–20 el texto masorético y el samaritano presentan el número שנים una sola vez; la LXX y la Peshitta reflejan la repetición distributiva. En 7:9 y 7:15 la repetición שנים שנים está presente en el texto masorético. La diferencia no exige añadir una repetición en 6:19–20: el valor distributivo puede recuperarse por el contexto. La armonización con 7:9,15 es una explicación posible de la expansión griega y siríaca, defendida por Hutzli; no se convierte en certeza sobre su origen. La traducción puede expresar la distribución sin fingir que se repite el numeral hebreo.
+
+### Nombres divinos
+En 7:1 el texto masorético presenta יהוה y el samaritano אלהים; en 7:9 el masorético presenta אלהים y el samaritano יהוה, según la comparación publicada por Hutzli. En 7:9 la LXX coincide con el masorético en θεός; la Vulgata ofrece Dominus. No se igualan los nombres entre versículos: BTA conserva «YHWH» en 7:1 y «Dios» en 7:9. El nombre de la Vulgata no demuestra por sí solo cuál fue su texto hebreo de partida. La coincidencia de testigos tampoco resuelve por sí sola la historia de la variante.
+
+### Alcance
+Se contrastaron las lecturas mediante la discusión de Hutzli y los textos paralelos accesibles de 7:9. La información del samaritano y la Peshitta procede aquí del informe publicado, no de inspección independiente de sus manuscritos. No se atribuye a Qumrán una lectura no comprobada. Se mantiene pendiente la consulta del aparato completo de las ediciones críticas.
+
+Fuentes: Jürg Hutzli, The Origins of P, sección 3.2, «Significant Differences between the Main Textual Witnesses» (2023), DOI 10.1628/978-3-16-161641-9; Ad Fontes Library, Genesis 7:9, textos paralelos. La propuesta sobre desarrollo literario de los estratos es una hipótesis distinta de la constatación de las variantes.
