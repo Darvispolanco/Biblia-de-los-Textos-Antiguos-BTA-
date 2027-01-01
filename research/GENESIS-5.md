@@ -111,7 +111,7 @@ Las cifras se presentan en el orden MT / SP / LXX. X = edad indicada cuando enge
 | Jared | 162 / 62 / 162 | 800 / 785 / 800 | 962 / 847 / 962 |
 | Enoc | 65 / 65 / 165 | 300 / 300 / 200 | 365 / 365 / 365 |
 | Matusalén | 187 / 67 / 167 | 782 / 653 / 802 | 969 / 720 / 969 |
-| Lamec | 182 / 63 / 188 | 595 / 600 / 565 | 777 / 653 / 753 |
+| Lamec | 182 / 53 / 188 | 595 / 600 / 565 | 777 / 653 / 753 |
 | Noé | 500 / 500 / 500 | — | — |
 
 ### 8.2 Consecuencias metodológicas
