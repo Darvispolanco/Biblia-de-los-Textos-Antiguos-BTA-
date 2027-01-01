@@ -315,3 +315,10 @@ Se creó el expediente `research/CONSOLIDADO-CRITICO-GENESIS-01-50.md`, que reú
 - Corrección: no atribuir a 4QGenᵏ confirmación directa de «séptimo» en Gn 2:2 hasta comprobar que las letras del numeral se conservan. La cobertura del pasaje no equivale a legibilidad del término.
 - Gn 2:2: se documenta diversidad interna de la tradición samaritana según Schorch; un manuscrito del Tárgum samaritano conserva «séptimo». La motivación armonizadora de «sexto» es plausible, no una demostración concluyente del origen de la variante.
 - Los dos loci siguen abiertos. No se modifica el texto bíblico publicado.
+
+
+### Control adicional de la edición DJD XII — Gn 1:9 y 2:2
+- Consultado el texto digitalizado de Davila (1994), pp. 61–62 y 77–78. Para 4QGenʰ¹ el editor fecha la escritura aproximadamente en el tercer cuarto del siglo I a. C.; registra מקוה en 1:9. El OCR no permite verificar independientemente todos los trazos.
+- Para 4QGenᵏ, fragmento 4, p. 78, el editor declara imposible determinar por reconstrucción si 2:2 decía «séptimo» o «sexto». El testigo no decide esta variante.
+- Corrección de referencia: lámina XII de DJD, no «lámina 393»; 393 es la placa fotográfica PAM/IAA. La numeración fotográfica no equivale a la numeración editorial de fragmentos.
+- Aparato documental ampliado en GENESIS-01-09-02-02-EXPEDIENTE-CRITICO.md. Inspección visual directa y transcripción diplomática propia pendientes; no se declara cerrado el cotejo paleográfico. Sin cambios al texto bíblico.
