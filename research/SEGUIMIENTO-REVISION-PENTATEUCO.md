@@ -25,8 +25,8 @@
 | Génesis 8 | Cotejo parcial (8:7, 8:4, 8:14); variantes de versiones registradas | Revisión lingüística parcial (8:7, 8:13–14); resto pendiente | MT, SP, LXX, Targum, Vulgata; verificar ediciones primarias | Pendiente |
 | Génesis 9 | Cotejo parcial (9:4–6); comparación MT, LXX, SP, Targum | Revisión lingüística parcial (9:4–6); resto pendiente | MT/WLC, LXX, SP, Onkelos; fuentes paralelas y morfológicas | Pendiente |
 | Génesis 10 | Cotejo parcial (10:4, 10:24); variantes Dodanim/Rodanim y Cainán LXX | Revisión lingüística parcial (10:11, 10:21); resto pendiente | MT, LXX, Targum, 1 Crónicas 1:7; verificar SP y Göttingen | Pendiente |
-| Génesis 11 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 12 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 11 | Cotejo parcial: 11:10–26 (MT/SP/LXX), Cainán LXX; 11:31–32 (MT/SP/LXX y 4Q252 indirecto); colación integral pendiente | Revisión parcial: 11:1–9, 11:26, 11:28–32; resto pendiente | Tov 2013; Steinmann 2021; Hendel 1998; 4Q252 pendiente de DJD XXII | Pendiente |
+| Génesis 12 | Cotejo parcial: 12:6, 12:10–11; 4Q8b paráfrasis de 12:4–5; colación integral pendiente | Revisión parcial: 12:1–3, 12:5–6, 12:10–20; resto pendiente | DJD XII (4Q8b); LXX; SP 12:10; Ad Fontes; estudio de terminología LXX | Pendiente |
 | Génesis 13 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 14 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 15 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
@@ -258,3 +258,22 @@ Los 153 capítulos deberán alcanzar como mínimo «revisado internamente», con
 - Se corrigió en el HTML el encabezado defectuoso «Versículos 32–32» a «Versículo 32».
 
 **Límite común:** los cuatro capítulos continúan en revisión parcial. No se declara completada la colación integral, la revisión lingüística de todos los versículos ni la validación externa.
+
+
+## Ampliación de hallazgos — Génesis 11–12 (31-12-2026)
+
+### Génesis 11
+- Se documentó la divergencia genealógica y cronológica entre MT, SP y LXX en 11:10–26. La LXX añade Cainán entre Arpacsad y Sélaj; se separa esta variante de las diferencias numéricas.
+- Se precisó que 4Q252 es un comentario/paráfrasis y testimonio indirecto de interpretación cronológica, no una copia bíblica continua de Génesis 11.
+- Se registró la variante de 205 años (MT/LXX) frente a 145 (SP) para Taré en 11:32, sin armonizar el texto principal.
+- 11:2, מִקֶּדֶם, continúa abierto entre valor de procedencia y dirección; la lectura publicada no se declara inequívoca.
+
+### Génesis 12
+- Se identificó 4QGenʰ-para (4Q8b) como paráfrasis de Génesis 12:4–5, no como copia bíblica continua. 1QapGen es una reelaboración aramea y tampoco sustituye al texto hebreo.
+- Se registró en 12:6 la ampliación interpretativa de la LXX sobre el recorrido de Abram y su traducción de אֵלוֹן מוֹרֶה; no se presupone una Vorlage hebrea distinta.
+- Se registró la omisión griega de הִנֵּה־נָא en 12:11 como posible decisión de traducción, no como variante hebrea probada.
+- Se corrigió provisionalmente 12:1 «lugar de nacimiento» por «parentela» para מוֹלַדְתְּךָ.
+- Se corrigió provisionalmente 12:2 «serás una bendición» por «sé una bendición», atendiendo a la forma imperativa וֶהְיֵה; la lectura consecutiva queda documentada como alternativa.
+- Ninguno de los dos capítulos se declara revisado integralmente ni aprobado por especialista externo.
+
+**Límite común:** los avances son parciales. La colación completa de todos los testigos, la revisión lingüística versículo por versículo y la verificación directa de las ediciones primarias siguen pendientes.
