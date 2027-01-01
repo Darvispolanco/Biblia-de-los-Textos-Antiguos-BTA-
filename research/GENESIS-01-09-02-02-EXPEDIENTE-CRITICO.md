@@ -176,7 +176,11 @@ Se consultó el texto digitalizado de la edición de 1994; su OCR hebreo es defe
 ### Gn 2:2
 - Davila, p. 78, fragmento 4 de 4QGenᵏ, declara expresamente que la reconstrucción no permite decidir entre השביעי y הששי. Esta limitación procede del editor del manuscrito, no solo de la evaluación moderna.
 - Aparato: השביעי (MT) / הששי (SP, LXX, Peshitta, como equivalentes de la lectura); 4QGenᵏ: indeterminado en este punto. No utilizar el fragmento como voto a favor de ninguna de las dos lecturas.
-- Corrección de localización: 393 es un identificador de placa fotográfica PAM/IAA, no el número de lámina de DJD XII. El volumen ubica 4QGenʰ y 4QGenᵏ en la lámina XII; la ficha B-362097 identifica el fragmento fotográfico 6 de la placa 393. No confundir ese número fotográfico con el fragmento 4 de la edición de 4QGenᵏ.
+- Corrección de localización: 393 es un identificador de placa fotográfica PAM/IAA, no el número de lámina de DJD XII. El volumen ubica 4QGenʰ¹ en la lámina XII y 4QGenᵏ en la lámina XIII; la ficha B-362097 identifica el fragmento fotográfico 6 de la placa 393. No confundir ese número fotográfico con el fragmento 4 de la edición de 4QGenᵏ.
 - Se conserva provisionalmente «séptimo día» en la traducción, sin atribuirlo a 4QGenᵏ.
 
 **Estado:** aparato documental actualizado; inspección paleográfica directa de las láminas y transcripción diplomática propia todavía pendientes. El OCR consultado invierte y deforma caracteres hebreos; no permite certificar letras visibles por cuenta propia. No se declara cerrado el aparato paleográfico.
+
+## 9. Rectificación bibliográfica
+
+El inventario de *The Dead Sea Scrolls Study Edition*, pp. 242–243, distingue 4Q8 (4QGenʰ¹), DJD XII, lámina XII, de 4Q10 (4QGenᵏ), DJD XII, lámina XIII. La placa PAM 43.008 / ROC 393 corresponde a 4Q10. La referencia a la lámina XII para 4QGenᵏ en notas anteriores era incorrecta. La ubicación bibliográfica no equivale a inspección de la fotografía. Fuente: https://superbook.org/AUDIOBOOK/SECRET/The_Dead_Sea_Scrolls_Study_Edition.pdf#page=268
