@@ -33,3 +33,14 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites
 La identificación histórica de todos los clanes, topónimos y cargos no se deduce únicamente de la genealogía. El término יֵמִם de 36:24 sigue siendo incierto.
+
+
+## 6. Cotejo crítico complementario — lote 31–40 (01-01-2027)
+
+### Génesis 36:24 — יֵמִם
+La glosa «aguas termales» no debe presentarse como traducción establecida. El vocablo es raro y la identificación con aguas termales depende de interpretación léxica y de versiones/explicaciones antiguas; no equivale a una lectura alternativa de manuscrito demostrada. Se mantiene el término como locus abierto hasta cotejar de forma directa las versiones antiguas y los estudios lexicográficos pertinentes.
+
+### Génesis 36:31–39 — lista de reyes
+La fórmula «antes de que reinara un rey sobre Israel» se registra como dato interno del texto, sin utilizarla por sí sola para fijar fecha de composición. La sucesión de reyes y sus fórmulas de muerte/entierro requieren comparación con la tradición genealógica de Edom fuera del capítulo; no se presupone una dinastía hereditaria uniforme.
+
+**Estado del capítulo:** revisión léxica y literaria parcial. No se ha completado cotejo MT/SP/LXX ni se ha identificado aquí un testigo manuscrito antiguo directo para los loci indicados. No se modifica el texto publicado.
