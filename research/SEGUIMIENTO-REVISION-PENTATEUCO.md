@@ -16,7 +16,7 @@
 | Capítulo | Estado textual | Estado lingüístico | Fuentes | Estado editorial |
 |---|---|---|---|---|
 | Génesis 1 | Cotejo parcial (1:9); análisis lingüístico parcial (1:1–3, 1:26); resto pendiente | En revisión parcial; falta revisión integral | MT, SP, LXX y fragmentos de Qumrán por verificar en edición primaria; ver expedientes | Pendiente |
-| Génesis 2 | Cotejo parcial documentado (2:2); resto del capítulo pendiente | Pendiente | MT, SP, LXX, Peshitta y 4QGenᵏ identificados; ver expediente | Pendiente |
+| Génesis 2 | Cotejo parcial (2:2); análisis lingüístico parcial (2:6, 2:18–22); resto pendiente | En revisión parcial; falta revisión integral | MT, SP, LXX, Peshitta y 4QGenᵏ identificados; ver expedientes | Pendiente |
 | Génesis 3 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 4 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 5 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
