@@ -1167,3 +1167,17 @@ El capítulo se incorpora a la web como página independiente `genesis-1.html`, 
 ## 32. Corrección lingüística posterior a la publicación
 
 En Génesis 1:29 se ajustó «les doy» a **«les he dado»** para conservar el aspecto perfecto de נָתַתִּי (Qal perfecto, primera persona singular). La corrección se incorporó al texto público y se añadió una nota para hacer visible el fundamento morfológico. Esta decisión no afecta la base textual, pero mejora la correspondencia formal con el hebreo.
+
+
+## 33. Aclaración del aparato de Génesis 1:9
+
+La nota de publicación distingue ahora dos diferencias que no deben fusionarse:
+
+1. **מָקוֹם frente a מִקְוֶה:** MT, SP y algunos testigos hebreos leen «lugar»; la Septuaginta y el fragmento 4QGenh¹ respaldan una lectura «reunión/acumulación». La evidencia y la historia de esta variante deben verificarse en la edición crítica y en el fragmento correspondiente.
+2. **Frase de cumplimiento:** la Septuaginta y 4QGenᵏ conservan palabras sobre la reunión de las aguas y la aparición de la tierra seca. Esta frase falta en MT y SP y en otros testigos de Qumrán. Su presencia puede reflejar una forma hebrea distinta; también se debe considerar la posibilidad de expansión o armonización. No se presenta la hipótesis de omisión como certeza.
+
+La primera diferencia afecta el sustantivo que sigue a «en un solo…»; la segunda afecta la presencia de una cláusula narrativa adicional. Deben ocupar entradas separadas en el aparato crítico.
+
+**Estado:** aclaración editorial incorporada en la página de lectura. El análisis crítico definitivo y la inspección paleográfica independiente siguen pendientes.
+
+**Referencias de contraste:** Hendel, *The Text of Genesis 1–11* (Oxford University Press, 1998), pp. 24–26; Cook, «The text-critical and exegetical value of the Dead Sea Scrolls», *HTS*; y el fragmento 4QGenᵏ reproducido y comentado por la Biblical Archaeology Society: https://library.biblicalarchaeology.org/sidebar/genesis-19/
