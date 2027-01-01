@@ -1,5 +1,20 @@
 # Protocolo de cotejo crítico y revisión lingüística — BTA
 
+> **Principio rector obligatorio:** traducir directamente desde la lengua original del pasaje y dar prioridad crítica a la evidencia manuscrita antigua realmente conservada. No traducir el texto principal desde una traducción antigua (griega, aramea, latina u otra) ni desde una versión española. La lengua fuente del pasaje determina la lengua de trabajo.
+
+## Regla prioritaria: manuscrito conservado y lengua original
+1. Para cada pasaje se identificará el testigo manuscrito más antiguo que efectivamente conserve sus letras, sin confundir la fecha del manuscrito con la fecha de composición de la obra.
+2. Se transcribirá y analizará la lectura en su lengua original: hebreo para los pasajes hebreos, arameo para los pasajes arameos y griego para los pasajes griegos.
+3. Los manuscritos hebreos de Qumrán, el Pentateuco Samaritano y los códices masoréticos se cotejarán directamente cuando conserven el locus. La WLC/Códice de Leningrado es un testigo medieval completo de la tradición masorética, no el manuscrito hebreo físicamente más antiguo.
+4. No se reconstruirá una lectura como si estuviera visible en un fragmento roto. Se distinguirá entre letras legibles, restituciones editoriales, lagunas y conjeturas.
+5. Si el testigo hebreo más antiguo conservado no cubre un pasaje, se indicará expresamente. Se utilizará el testigo original más antiguo disponible para ese locus y se describirá la limitación; no se afirmará que existe un manuscrito completo más antiguo cuando no lo hay.
+6. La antigüedad física es un dato importante, pero no decide automáticamente la lectura. Se evaluarán también la calidad, independencia, distribución y posibles relaciones genealógicas de los testigos. No se impondrá una lectura solo por ser la del fragmento más antiguo.
+7. Las traducciones antiguas (LXX, Peshitta, Tárgumes, Vulgata) son evidencia indirecta de una Vorlage o de la interpretación antigua. Se registrarán como testimonios secundarios y nunca sustituirán por sí solas el texto original en la traducción principal.
+8. Cuando una versión antigua parezca reflejar una Vorlage original distinta, se explicará esa posibilidad como reconstrucción crítica, no como lectura directamente conservada en un manuscrito de la lengua fuente.
+9. Cada decisión conservará la forma original pertinente —con consonantes, vocalización y variantes ortográficas claramente diferenciadas— y ofrecerá una transliteración y análisis gramatical cuando ayude a justificar la traducción.
+10. Si dos testigos originales antiguos discrepan, el aparato expondrá ambas lecturas, la evidencia de cada una y la razón de la decisión provisional. No se ocultará una variante para producir una falsa uniformidad.
+
+
 ## A. Base textual
 La WLC/Códice de Leningrado funciona como texto hebreo de referencia inicial, no como autógrafo ni como texto crítico ecléctico. Se evaluarán las tradiciones pertinentes sin asumir superioridad automática de la lectura masorética, samaritana, griega o de Qumrán.
 
