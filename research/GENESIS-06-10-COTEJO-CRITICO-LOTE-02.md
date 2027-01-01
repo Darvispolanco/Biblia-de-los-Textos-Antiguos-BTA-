@@ -855,3 +855,21 @@ Se realizó una lectura continua de los 83 versículos de Génesis 8–10, revis
 - La lectura continua no equivale a un aparato exhaustivo de todos los testigos ni a una aprobación de los capítulos.
 - Permanecen pendientes la verificación directa de BHQ, Göttingen, la edición crítica mayor del SP y los fragmentos pertinentes de Qumrán; también la revisión externa independiente.
 - Génesis 8–10 no se certifican como definitivos. El lote 6–10 continúa abierto.
+
+
+## 32. Verificación bibliográfica de las ediciones críticas de referencia
+
+Se comprobó la bibliografía de la edición de Hendel para evitar referencias genéricas o atribuciones imprecisas. En sus abreviaturas y fuentes, Hendel declara que:
+- La LXX de Génesis se cita desde John William Wevers, *Genesis*, Göttingen Septuagint, volumen 1 (1974).
+- El texto samaritano se cita desde L. F. Giron Blanc, ed., *Pentateuco Hebreo-Samaritano: Genesis. Edición crítica sobre la base de Manuscritos inéditos* (1976).
+- Los fragmentos de Qumrán se citan desde las ediciones *Discoveries in the Judaean Desert* correspondientes: DJD 1 para 1QGen, DJD 3 para 6QpaleoGen, DJD 12 para los fragmentos 4QGen y DJD 22 para 4QCommGenᵃ / 4Q252.
+
+También se verificó que **BHQ Génesis sí está publicada**: fascículo 1, editado por Abraham Tal, publicado en 2016. Su aparato incluye colación de fragmentos de Qumrán y del desierto de Judea, otros códices tiberienses y testimonios pretiberianos relevantes. Por tanto, el pendiente no es su inexistencia, sino la consulta directa de ese fascículo y su comentario.
+
+**Límite de esta verificación:** se consultó la ficha bibliográfica y la introducción/abreviaturas accesibles de Hendel, además de la ficha editorial de BHQ. No se afirma haber consultado físicamente o en formato digital íntegro el aparato de BHQ, la edición de Wevers o la edición crítica samaritana. Las variantes ya registradas desde Hendel siguen identificadas como datos transmitidos por su aparato, no como cotejo directo independiente de esas ediciones.
+
+### Referencias verificadas
+- Abraham Tal, ed., *Biblia Hebraica Quinta*, fasc. 1: *Genesis* (Stuttgart: Deutsche Bibelgesellschaft, 2016).
+- John W. Wevers, ed., *Genesis*, *Septuaginta: Vetus Testamentum Graecum* 1 (Göttingen: Vandenhoeck & Ruprecht, 1974).
+- L. F. Giron Blanc, ed., *Pentateuco Hebreo-Samaritano: Genesis. Edición crítica sobre la base de Manuscritos inéditos*, TE 15 (Madrid: Instituto Arias Montano, 1976).
+- Ronald S. Hendel, *The Text of Genesis 1–11: Textual Studies and Critical Edition* (Oxford: Oxford University Press, 1998), xii–xiii, 119–150.
