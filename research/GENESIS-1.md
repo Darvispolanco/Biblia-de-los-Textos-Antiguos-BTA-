@@ -56,7 +56,7 @@ https://cris.huji.ac.il/en/publications/genesis-2/
 - Verificar los identificadores de cada fragmento de Qumrán y consultar fotografías/transcripciones académicas autorizadas.
 - Preparar una tabla por versículo: lectura masorética, testigos hebreos de Qumrán disponibles, evidencia samaritana, evidencia de la Septuaginta, tipo de variante y evaluación.
 - Analizar por separado morfología, sintaxis y semántica del hebreo.
-- Redactar un borrador solo cuando las decisiones textuales estén documentadas.
+- Revisar la primera edición española publicada y mantener como provisionales las decisiones que aún no estén documentadas mediante testigos y análisis suficientes.
 - Someter el borrador a revisión independiente antes de marcarlo como revisado o publicado.
 
 ## 5. Bibliografía inicial
@@ -142,7 +142,7 @@ Referencia: Hendel, *The Text of Genesis 1–11: Textual Studies and Critical Ed
 
 ## 8. Estado editorial
 
-**Investigación documental preliminar.** No equivale a capítulo traducido, texto establecido ni revisión académica final. Las referencias y datos bibliográficos deben verificarse de nuevo al preparar el aparato crítico completo.
+**Investigación documental preliminar.** La página pública contiene una primera edición española de trabajo; este expediente no demuestra todavía que el texto hebreo esté establecido mediante colación crítica completa ni que exista revisión académica final. Las referencias y datos bibliográficos deben verificarse de nuevo al preparar el aparato crítico completo.
 
 
 ## 9. Expediente textual — Génesis 1:2
@@ -1227,3 +1227,31 @@ La auditoría también confirmó que la página contiene los 31 versículos en o
 Esta pasada permite corregir correspondencias lingüísticas claras, pero no convierte automáticamente el capítulo en una edición crítica certificada. La sintaxis de בְּרֵאשִׁית (1:1), el sentido contextual de רוּחַ אֱלֹהִים (1:2), la equivalencia de רָקִיעַ (1:6–8), la variante de 1:9, las diferencias de 1:14–15 y otros loci del aparato requieren decisión basada en los aparatos primarios y evidencia material. La evaluación semántica tampoco sustituye la revisión de un especialista independiente.
 
 **Resultado de la pasada:** correcciones lingüísticas aplicadas; 31/31 versículos presentes y secuenciales; aprobación crítica definitiva: **NO OTORGADA**.
+
+
+## 37. Auditoría de cierre solicitada — 1 de enero de 2027
+
+Se intentó cerrar la certificación de Génesis 1 mediante una revisión de los requisitos documentales y de las fuentes críticas identificables.
+
+### 37.1 Fuentes críticas identificadas y disponibilidad comprobada
+
+- **BHQ, Génesis, Abraham Tal (2016):** se verificó la ficha editorial, el alcance del aparato y la inclusión de fragmentos de Qumrán. La ficha editorial no equivale a consulta del aparato de Génesis 1.
+- **Septuaginta de Göttingen, Génesis, John William Wevers (1974):** se verificaron la ficha del proyecto académico de Göttingen y la existencia de un volumen de aparato separado. No se obtuvo acceso verificable a las páginas del aparato para cotejar Génesis 1.
+- **Pentateuco Samaritano, A Critical Editio Maior, Génesis, Stefan Schorch (2021):** se verificó la descripción editorial de una edición diplomática basada en treinta manuscritos samaritanos y comparada con MT, Qumrán y LXX. No se consultaron directamente las entradas del aparato para cada versículo de Génesis 1.
+- **Qumrán:** se localizaron descripciones y reproducciones digitales de fragmentos de Génesis, incluido 4QGenᵍ. Una transcripción secundaria o imagen aislada no sustituye la identificación de cada fragmento, la lectura paleográfica completa y su aparato en DJD.
+
+### 37.2 Resultado de la revisión del texto publicado
+
+- Se detectó una nota de traducción obsoleta en la página: el texto de 1:30 ya no decía «aliento de vida», pero la nota seguía titulándose así. Se sincronizó la nota con נֶפֶשׁ חַיָּה y se explicitó que la revisión sintáctica sigue abierta.
+- Se corrigió el cierre de comillas de la declaración de 1:29.
+- Se corrigieron tres formulaciones del expediente que daban a entender que aún no existía una primera edición española publicada. La página sí contiene una primera edición de trabajo; lo que no está aprobado es su certificación crítica definitiva.
+
+### 37.3 Dictamen
+
+La revisión actual confirma que la página contiene 31 versículos secuenciales y que se han aplicado correcciones lingüísticas concretas. Sin embargo, no se dispone en esta ejecución de evidencia directa de las entradas completas de BHQ Génesis, del aparato de Göttingen ni de las entradas correspondientes de la edición crítica mayor samaritana. Tampoco existe un dictamen independiente de un especialista humano incorporado al expediente.
+
+Por tanto, **no es metodológicamente válido emitir la certificación crítica definitiva**. No se sustituye la consulta de los aparatos por catálogos editoriales, resúmenes secundarios o transcripciones digitales. Tampoco se inventan lecturas ni se atribuyen decisiones a testigos que no se hayan comprobado.
+
+**Estado final de esta auditoría:** 31/31 versículos presentes; revisión lingüística adicional aplicada; aparato crítico integral no demostrado; verificación paleográfica integral no demostrada; dictamen independiente pendiente; **CERTIFICACIÓN DEFINITIVA: NO APROBADA**.
+
+Este dictamen no declara defectuosa toda la traducción ni invalida la primera edición publicada. Delimita con precisión lo que se ha revisado y lo que todavía no puede certificarse.
