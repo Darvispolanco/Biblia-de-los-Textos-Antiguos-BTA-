@@ -242,3 +242,22 @@ Se amplió el expediente del lote 02 con el recorrido morfológico individual de
 - Las formas dudosas quedan señaladas para una segunda verificación filológica. No se modificó el texto público ni se certificó ningún capítulo.
 
 **Estado formal:** 0/5 capítulos de Génesis 6–10 con colación crítica integral aprobada; revisión lingüística definitiva y revisión humana independiente pendientes.
+
+
+### Octava ampliación especializada — primera pasada morfológica completa de Génesis 6–10
+
+Se completó el recorrido individual de los versículos de los cinco capítulos del lote:
+- Génesis 6: 22/22.
+- Génesis 7: 24/24.
+- Génesis 8: 22/22.
+- Génesis 9: 29/29.
+- Génesis 10: 32/32.
+- Total: **129/129 versículos**.
+
+**Corrección de cómputo:** el alcance correcto de Génesis 6–10 es 129 versículos, no 152. Se corrige el total en el expediente para evitar que las métricas posteriores se calculen sobre una cifra equivocada.
+
+Se registran formas verbales, participios, infinitivos, estados constructos, concordancia, voz, cláusulas weqatal, listas genealógicas y ambigüedades sintácticas. Se señalan para segunda revisión, entre otros, 6:3, 6:16, 7:16, 7:19, 8:7, 9:4–6, 9:20, 10:1, 10:11–12 y 10:21.
+
+**Límites:** primera pasada morfológica, no aprobación lingüística definitiva; no equivale a colación exhaustiva con BHQ, Göttingen, edición crítica mayor del SP ni DJD. No se modificó el texto público.
+
+**Estado formal:** 0/5 capítulos certificados como definitivos. La siguiente fase es una segunda pasada de control filológico y cotejo de cada decisión con las ediciones primarias disponibles.
