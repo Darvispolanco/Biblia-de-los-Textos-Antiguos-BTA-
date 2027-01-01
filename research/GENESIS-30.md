@@ -70,3 +70,17 @@ No se modifica el texto principal. Los loci 30:8 y 30:11 requieren revisión lé
 ### Fuentes añadidas
 - Texto hebreo WLC, Génesis 30: https://www.blueletterbible.org/wlc/gen/30/
 - Recursos metodológicos de léxico hebreo ya consignados en el protocolo; fuentes lexicográficas específicas pendientes de verificación.
+
+
+## 7.6. Colación adicional — Génesis 30:11 y 30:30 (01-01-2027)
+
+### 7.6.1. Génesis 30:11 — בָּגָד / בָּא גָד
+La tradición masorética registra aquí una pareja ketiv/qere: forma escrita בָּגָד y lectura בָּא גָד («ha venido Gad»). La LXX expresa el dicho con ἐν τύχῃ («por fortuna/felizmente»), y Onkelos presenta una formulación equivalente a «ha venido Gad». Debe conservarse la distinción entre consonantes escritas y lectura tradicional; no llamar a esto una variante entre manuscritos hebreos sin colación externa. El nombre Gad queda explicado por un juego narrativo.
+
+### 7.6.2. Génesis 30:30 — לְרַגְלִי
+La expresión literal «a mi pie» es interpretada por la LXX como «desde mi llegada» y por Onkelos en sentido causal («por mí»). La divergencia es principalmente idiomática y semántica: las versiones hacen explícita la relación temporal/causal que entienden en el hebreo. No prueba una lectura consonántica alternativa. Mantener el locus abierto hasta revisar léxicos y sintaxis contextual.
+
+### 7.6.3. Decisión
+No se modifica el texto principal. Se incorpora 30:11 al registro de ketiv/qere y 30:30 al de expresiones idiomáticas interpretadas por las versiones.
+
+**Fuente:** Ad Fontes, Génesis 30:11 y 30:30, MT/LXX/Onkelos/Vulgata: https://adfonteslibrary.org/genesis-30
