@@ -179,3 +179,69 @@ Comprobación comparativa auxiliar:
 **Límite:** esta ampliación se apoya en el estudio académico consultado y en una herramienta comparativa secundaria; no se ha inspeccionado directamente el aparato completo de BHQ, Göttingen ni la edición crítica mayor del SP, ni las imágenes de manuscritos. No se certifica Génesis 10 ni el lote 6–10.
 
 **Estado del lote:** análisis documental ampliado; 0/5 capítulos con colación crítica integral aprobada. Revisión lingüística completa y evaluación humana independiente siguen pendientes.
+
+
+## 11. Ampliación textual del relato del diluvio (Génesis 6–9)
+
+Se incorporan loci concretos del estudio de Jürg Hutzli (2023, pp. 103–107). Estos datos corrigen la impresión de que en Génesis 6–9 no se habían localizado variantes textuales relevantes.
+
+### 6:19–20 — שְׁנַיִם frente a שְׁנַיִם שְׁנַיִם
+
+- MT y SP presentan el numeral simple שְׁנַיִם («dos»).
+- LXX y siríaco reflejan la repetición distributiva «dos y dos».
+- La idea distributiva puede deducirse del contexto en MT/SP, pero las versiones la hacen explícita.
+- Hutzli argumenta que la repetición no debe restaurarse en el texto hebreo: aparece dos veces en la instrucción (6:19–20) y de nuevo en la sección de ejecución (7:9, 15), por lo que no parece una omisión accidental simple. Considera más antigua la forma breve MT/SP y entiende la forma repetida como desarrollo lingüístico posterior.
+
+**Decisión BTA provisional:** no duplicar «dos» en 6:19–20 por armonización con 7:9, 15. La traducción debe reflejar el numeral hebreo simple y explicar su valor distributivo en nota.
+
+### 7:9 — אֱלֹהִים frente a יהוה
+
+Hutzli registra:
+- MT y LXX: אֱלֹהִים / θεός.
+- SP y algunos manuscritos de la Vulgata: יהוה.
+
+El estudio propone que SP pudo armonizar 7:9 con 7:5, donde aparece YHWH en la instrucción previa. Hutzli observa que MT mantiene con mayor consistencia el patrón de nombres divinos en el relato del diluvio, aunque advierte que este versículo pertenece a una sección cuya clasificación literaria se discute y no debe juzgarse con prejuicio.
+
+**Decisión BTA provisional:** conservar la lectura אֱלֹהִים en el texto base mientras no se compruebe una evidencia manuscrita hebrea de mayor peso para יהוה; registrar la variante samaritana y la hipótesis de armonización.
+
+### 7:11; 8:4; 8:14 — fechas y sistemas calendáricos
+
+Hutzli registra la siguiente distribución de lecturas:
+
+| Locus | MT / SP | 4QCommGenᵃ | LXX | Jubileos |
+|---|---|---|---|---|
+| 7:11 | «diecisiete del mes» | «diecisiete de él» | «veinte» | «diecisiete» |
+| 8:4 | «diecisiete del mes» | «diecisiete en el mes» | «veinte» | — |
+| 8:14 | «veintisiete del mes» | «diecisiete del mes» | «veintisiete» | «diecisiete» |
+
+La tabla resume la lectura reportada por Hutzli, no una transcripción independiente de los fragmentos. 4QCommGenᵃ es un testimonio fragmentario; la forma exacta, las letras conservadas y las restituciones deben comprobarse en la edición DJD y en las imágenes del fragmento.
+
+Hutzli interpreta MT/SP como un sistema que permite expresar un año solar exacto mediante meses lunares e intercalación; las formas de LXX y 4QCommGenᵃ/Jubileos responden a otra organización cronológica y pueden representar armonización a un calendario sin días intercalares. Considera preferible la lectura difícil de MT/SP en conjunto. Esto no autoriza a borrar las diferencias ni a forzar una cronología moderna uniforme.
+
+**Decisión BTA provisional:** conservar las fechas del testigo hebreo elegido y exponer en aparato las variantes de LXX, 4QCommGenᵃ y Jubileos, distinguiendo lectura conservada de reconstrucción editorial.
+
+### 9:1 — plus de LXX equivalente a «y sométela»
+
+MT y SP contienen la bendición «fructificad, multiplicaos y llenad la tierra». LXX añade una cláusula equivalente a «y sometedla», que podría retrovertirse como וכבשה. Hutzli señala que la expresión griega suele representar כבש en el Pentateuco y que la retroversión podría relacionarse con Génesis 1:28; no obstante, los comentaristas que examina prefieren MT/SP y consideran el plus griego una armonización con la bendición de creación.
+
+**Decisión BTA provisional:** no añadir «sometedla» al texto principal sin corroboración hebrea; consignar el plus griego y su posible relación con 1:28.
+
+### 9:7 — repetición de רְבוּ y variantes griegas
+
+MT y SP repiten רבו («multiplicaos») en la secuencia final del versículo, aunque difieren en la conjunción inicial de la cláusula; LXX ofrece una formulación equivalente a «llenad la tierra» y algunos manuscritos griegos presentan una forma relacionada con «dominadla». Hutzli advierte que:
+- la lectura griega puede armonizar 9:7 con la bendición ampliada de 9:1 y 1:28;
+- la repetición hebrea también podría ser secundaria, porque rompe el patrón de cuatro imperativos;
+- la reconstrucción «dominad» no debe introducirse como si estuviera atestiguada por un manuscrito hebreo de Génesis.
+
+**Decisión BTA provisional:** conservar la lectura hebrea transmitida sin corregirla silenciosamente; anotar la dificultad y las propuestas de reconstrucción como hipótesis.
+
+### 12. Consecuencia metodológica para el lote
+
+1. Las diferencias entre MT, SP, LXX, siríaco y 4QCommGenᵃ se registran por locus, sin reducirlas a una lista de traducciones equivalentes.
+2. Las variantes de nombres divinos y calendarios se distinguen de las diferencias morfológicas y de los pluses interpretativos.
+3. La antigüedad de un fragmento no basta por sí sola para preferir su lectura: deben evaluarse integridad, lectura material, contexto, genealogía textual y posibles armonizaciones.
+4. Las atribuciones de capas literarias (P/J/redacción) se mantienen separadas de la crítica textual; una diferencia literaria no es automáticamente una variante de copia.
+
+**Fuente:** Jürg Hutzli, *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40* (Mohr Siebeck, 2023), pp. 103–107, DOI 10.1628/978-3-16-161641-9.
+
+**Límite:** no se han cotejado directamente en esta sesión las ediciones completas BHQ, Göttingen LXX, edición crítica mayor del SP ni las fotografías/edición DJD de 4QCommGenᵃ. Esta ampliación documental no equivale a colación integral ni a aprobación definitiva.
