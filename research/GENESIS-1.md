@@ -1181,3 +1181,16 @@ La primera diferencia afecta el sustantivo que sigue a «en un solo…»; la seg
 **Estado:** aclaración editorial incorporada en la página de lectura. El análisis crítico definitivo y la inspección paleográfica independiente siguen pendientes.
 
 **Referencias de contraste:** Hendel, *The Text of Genesis 1–11* (Oxford University Press, 1998), pp. 24–26; Cook, «The text-critical and exegetical value of the Dead Sea Scrolls», *HTS*; y el fragmento 4QGenᵏ reproducido y comentado por la Biblical Archaeology Society: https://library.biblicalarchaeology.org/sidebar/genesis-19/
+
+
+
+## 34. Corrección de concordancia y artículo — Génesis 1:26 y 1:31
+
+**Actualización: 1 de enero de 2027.** En la revisión de correspondencia entre el análisis morfológico ya documentado y el texto español publicado en la rama de trabajo se detectaron dos desajustes:
+
+1. **Génesis 1:26 — וְיִרְדּוּ.** La forma está identificada en la sección 21.2 como Qal yiqtol, tercera persona masculina plural. La redacción anterior «que gobierne» no reflejaba el número verbal hebreo. Se corrigió a **«que gobiernen»**, conservando el sujeto colectivo «el ser humano» en la primera parte de la oración y haciendo explícita en español la concordancia plural de la cláusula de gobierno.
+2. **Génesis 1:31 — יוֹם הַשִּׁשִּׁי.** La sección 24.2 ya registraba el artículo definido הַ־ en הַשִּׁשִּׁי y la sección 24.4 exigía mantenerlo. La redacción anterior «sexto día» no reflejaba ese rasgo. Se corrigió a **«el sexto día»**.
+
+**Alcance:** las dos correcciones se aplicaron a `genesis-1.html` en la rama `review/cotejo-critico-pentateuco`. No modifican la lectura hebrea base ni resuelven variantes manuscritas. Son ajustes de correspondencia morfosintáctica entre el texto hebreo de referencia y la traducción española.
+
+**Estado:** control puntual aplicado. Génesis 1 sigue sin aprobación de colación crítica integral: continúan pendientes la consulta directa de los aparatos críticos completos, la verificación paleográfica de los fragmentos pertinentes y la revisión especializada independiente.
