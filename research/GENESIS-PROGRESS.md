@@ -154,3 +154,15 @@ Expediente ampliado: [GENESIS-01-05-COTEJO-CRITICO-LOTE-01.md](GENESIS-01-05-COT
 Se creó [GENESIS-05-COLOFON-GENEALOGIA-NUMERICA.md](GENESIS-05-COLOFON-GENEALOGIA-NUMERICA.md), con una matriz comparativa de las cifras MT/SP/LXX, análisis separado de Jared (5:18), Matusalén (5:25–27) y Lamec (5:28–31), y tareas pendientes de cotejo con BHQ, Göttingen y la edición crítica mayor del SP. Se confirma que la cifra samaritana de Lamec al engendrar es 53, no 63. El documento identifica expresamente su tabla como sinopsis secundaria basada en Martin Rösel, no como transcripción directa de aparatos críticos.
 
 **Estado:** avance documental verificable en Génesis 5; no constituye aprobación definitiva. Continúa pendiente el cotejo primario de cada cifra y la revisión lingüística completa.
+
+
+### Segunda ampliación especializada de Génesis 5
+
+El expediente [GENESIS-05-COLOFON-GENEALOGIA-NUMERICA.md](GENESIS-05-COLOFON-GENEALOGIA-NUMERICA.md) se amplió con:
+- estructura de tres partes de las entradas genealógicas;
+- relación literaria de 5:1–3 con Génesis 1:26–28;
+- excepción de Enoc en 5:22–24, que no debe uniformarse con la fórmula «y murió»;
+- explicación del nombre de Noé en 5:29;
+- transición segmentada de la genealogía en 5:32.
+
+Fuente académica añadida: Michaela Bauks, ZAW 131/2 (2019), pp. 177–193, DOI 10.1515/zaw-2019-2001. El análisis literario no reemplaza el cotejo de testigos ni certifica el capítulo.
