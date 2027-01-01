@@ -475,3 +475,62 @@ La lectura morfológica anterior se formula sobre el texto hebreo de trabajo y d
 - Pendiente de esta fase: Génesis 10, 32 versículos.
 - Pendiente después de la primera pasada: segunda revisión de formas dudosas, cotejo versículo por versículo con ediciones críticas, verificación de cobertura Qumrán y revisión lingüística integral.
 - Ningún capítulo del lote queda certificado como definitivo.
+
+
+## 21. Revisión morfológica versículo por versículo — Génesis 10 (primera pasada)
+
+| Versículo | Forma o construcción hebrea | Observación morfológica y efecto traductológico |
+|---:|---|---|
+| 10:1 | וַיִּוָּלְדוּ … אַחַר הַמַּבּוּל | וַיִּוָּלְדוּ es wayyiqtol nifal tercera persona plural de ילד («les nacieron/fueron engendrados»). La forma samaritana וַיּוֹלִידוּ es hifil («engendraron») y cambia la voz y el sujeto gramatical. Es una diferencia morfológica real, no ortográfica; la decisión BTA requiere cotejo directo de las ediciones críticas. |
+| 10:2 | בְּנֵי יֶפֶת … גֹּמֶר … מָגוֹג | בְּנֵי es plural constructo de בֵּן; los nombres propios funcionan como miembros de una lista genealógica. La relación sintáctica depende de la fórmula «hijos de Jafet», no de verbos añadidos. |
+| 10:3 | וּבְנֵי גֹּמֶר … אַשְׁכְּנַז | וּבְנֵי repite la construcción nominal coordinada; los nombres propios se mantienen sin traducir ni convertir en nombres comunes. La repetición de la fórmula es un recurso estructural de la genealogía. |
+| 10:4 | וּבְנֵי יָוָן … תַּרְשִׁישׁ … כִּתִּים … דֹדָנִים | Cadena nominal de descendencia. La diferencia דֹדָנִים/רֹדָנִים es consonántica y léxica, no una diferencia de conjugación. La vocalización y la identificación geográfica se mantienen separadas. |
+| 10:5 | נִפְרְדוּ … אִישׁ לִלְשֹׁנוֹ | נִפְרְדוּ es perfecto nifal tercera persona plural de פרד («se separaron/fueron distribuidos»). אִישׁ לִלְשֹׁנוֹ es distributivo: «cada uno según su lengua». La forma pasiva/intransitiva no identifica por sí sola quién produjo la dispersión. |
+| 10:6 | וּבְנֵי חָם … כּוּשׁ … מִצְרַיִם | Fórmula nominal repetida; los nombres de pueblos y personas se coordinan bajo בְּנֵי. מִצְרַיִם tiene forma dual/plural morfológica lexicalizada como topónimo. |
+| 10:7 | וּבְנֵי כוּשׁ … וּבְנֵי רַעְמָה | Dos listas nominales coordinadas. La repetición de בְּנֵי establece jerarquía genealógica; los nombres propios no deben recibir etimologías no demostradas en el texto principal. |
+| 10:8 | וְכוּשׁ יָלַד … הוּא הֵחֵל לִהְיוֹת גִּבֹּר | יָלַד es perfecto qal; הֵחֵל es perfecto hifil de חלל («comenzó»); לִהְיוֹת es infinitivo constructo qal de היה. La cláusula identifica a Nimrod como quien comenzó a ser poderoso; no convierte גִּבּוֹר en título técnico. |
+| 10:9 | הָיָה גִּבֹּר־צַיִד … לִפְנֵי יְהוָה | הָיָה es perfecto qal de היה; גִּבֹּר־צַיִד es cadena nominal («poderoso cazador»); לִפְנֵי es locución preposicional. La expresión «delante de YHWH» conserva su amplitud semántica sin imponer aprobación o desafío como sentido único. |
+| 10:10 | וַתְּהִי רֵאשִׁית מַמְלַכְתּוֹ | וַתְּהִי es wayyiqtol qal femenino singular de היה, concordando con רֵאשִׁית. מַמְלַכְתּוֹ es sustantivo femenino en constructo con sufijo masculino singular («su reino»). La frase presenta el comienzo del reino de Nimrod. |
+| 10:11 | מִן־הָאָרֶץ הַהִוא יָצָא אַשּׁוּר … וַיִּבֶן | יָצָא es perfecto qal de יצא; וַיִּבֶן es wayyiqtol qal de בנה. La posición de אַשּׁוּר y la secuencia «salió» permiten más de una segmentación sintáctica: Asur como sujeto o referencia territorial. No resolver mediante puntuación española sin argumentar. |
+| 10:12 | וְאֶת־רֶסֶן … הִוא הָעִיר הַגְּדֹלָה | הִוא es pronombre femenino singular que retoma un referente femenino, probablemente עִיר según la construcción; הַגְּדֹלָה concuerda con הָעִיר. La sintaxis y el referente de «la gran ciudad» deben revisarse en contexto, sin trasladar automáticamente el adjetivo a Nínive. |
+| 10:13 | וּמִצְרַיִם יָלַד … | יָלַד es perfecto qal tercera persona masculina singular («engendró»). La lista de nombres que sigue depende del mismo patrón genealógico y no requiere suplir verbos en cada nombre. |
+| 10:14 | וְאֶת־פַּתְרֻסִים … אֲשֶׁר יָצְאוּ מִשָּׁם | יָצְאוּ es perfecto qal tercera persona plural de יצא, sujeto plural relativo. La cláusula relativa modifica el grupo precedente; su alcance exacto debe conservarse sin insertar una cronología externa. |
+| 10:15 | וּכְנַעַן יָלַד … | יָלַד es perfecto qal. צִידֹן בְּכֹרוֹ combina nombre propio y sustantivo בְּכוֹר con sufijo masculino singular («su primogénito»). La traducción mantiene el orden de primogenitura. |
+| 10:16 | וְאֶת־הַיְבוּסִי … | Enumeración de gentilicios con terminación -ִי, normalmente singular colectivo/adjetival masculino; en español pueden expresarse como pueblos. No debe confundirse el sufijo gentilicio con un plural verbal. |
+| 10:17 | וְאֶת־הַחִוִּי … | Continúa la lista de gentilicios coordinados. La morfología nominal es homogénea, mientras que la identificación histórica de cada pueblo es una cuestión aparte. |
+| 10:18 | וַיִּהְיוּ … וְאַחַר נָפֹצוּ | וַיִּהְיוּ es wayyiqtol qal plural de היה; נָפֹצוּ es perfecto nifal plural de פוץ («se dispersaron»). La secuencia describe expansión/dispersión, no necesariamente un único acto instantáneo. |
+| 10:19 | וַיְהִי גְּבוּל … | וַיְהִי es wayyiqtol qal singular; גְּבוּל es sustantivo masculino singular («límite/territorio»). Los topónimos que siguen funcionan como complementos geográficos; la traducción no debe sustituirlos por fronteras modernas sin base. |
+| 10:20 | אֵלֶּה בְּנֵי־חָם … לְמִשְׁפְּחֹתָם … בְּאַרְצֹתָם | אֵלֶּה es demostrativo plural; בְּנֵי es plural constructo; לְמִשְׁפְּחֹתָם y בְּאַרְצֹתָם contienen sustantivos plurales con sufijo de tercera persona plural. La fórmula cierra la sección de Cam. |
+| 10:21 | וּלְשֵׁם יֻלַּד … אֲחִי יֶפֶת הַגָּדוֹל | יֻלַּד es perfecto pual tercera persona masculina singular de ילד («le nació/fue engendrado»). אֲחִי es sustantivo en constructo («hermano de»); הַגָּדוֹל concuerda con יֶפֶת según la lectura tradicional, pero la relación sintáctica del adjetivo debe explicitarse con cautela. |
+| 10:22 | בְּנֵי־שֵׁם … אֲרָם | Cadena nominal de descendencia. La inserción de Cainán en LXX es un plus textual; no altera la morfología de la lista hebrea MT/SP, que presenta los nombres sin ese miembro adicional. |
+| 10:23 | וּבְנֵי אֲרָם … | Fórmula nominal coordinada, sin verbo expreso. Los nombres propios dependen de בְּנֵי y forman una sublista genealógica. |
+| 10:24 | וְאַרְפַּכְשַׁד יָלַד … | יָלַד es perfecto qal; שָׁלַח es nombre propio en la lectura MT/SP. La LXX introduce Cainán entre Arpacsad y Sélaj; esa diferencia afecta la secuencia genealógica, no una conjugación del verbo. |
+| 10:25 | נוֹלַד … נִפְלְגָה הָאָרֶץ | נוֹלַד es perfecto nifal de ילד («nació»); נִפְלְגָה es perfecto nifal femenino singular de פלג, concordando con הָאָרֶץ. La nota de Peleg se relaciona con el juego de palabras del verbo «dividirse», sin convertirlo en etimología histórica segura. |
+| 10:26 | וְיָקְטָן יָלַד … | יָלַד es perfecto qal; los nombres que siguen constituyen una enumeración de descendientes. La lista conserva la misma estructura verbal que las genealogías precedentes. |
+| 10:27 | וְאֶת־הֲדוֹרָם … | Enumeración de nombres propios bajo el verbo genealógico del versículo anterior. La elipsis del verbo se entiende por continuidad sintáctica, no como omisión manuscrita. |
+| 10:28 | וְאֶת־עוֹבָל … | Continúa la coordinación de objetos/nombres de la lista; no se añade un verbo nuevo en español si la sintaxis hebrea mantiene la dependencia del verbo anterior. |
+| 10:29 | אֵלֶּה כָּל־בְּנֵי יָקְטָן | Fórmula demostrativa de cierre: אֵלֶּה («estos») + כָּל («todos») + בְּנֵי («hijos de»). La concordancia y la estructura nominal marcan conclusión de la lista. |
+| 10:30 | וַיְהִי מוֹשָׁבָם … | וַיְהִי es wayyiqtol qal masculino singular; מוֹשָׁבָם es sustantivo de lugar/habitación con sufijo plural («su asentamiento»). El topónimo y la descripción geográfica no se identifican automáticamente con lugares modernos. |
+| 10:31 | אֵלֶּה בְנֵי־שֵׁם … לְמִשְׁפְּחֹתָם … בְּאַרְצֹתָם | Repite la fórmula de cierre de 10:20: demostrativo, cadena constructa y sustantivos plurales con sufijo. La repetición es estructural y debe conservarse. |
+| 10:32 | אֵלֶּה מִשְׁפְּחֹת … וּמֵאֵלֶּה נִפְרְדוּ … | אֵלֶּה es demostrativo plural; נִפְרְדוּ es perfecto nifal tercera persona plural de פרד. La genealogía concluye con la dispersión de los pueblos según sus familias y naciones. |
+
+### Resultado provisional de Génesis 10
+
+- Recorrido morfológico individual: 32/32 versículos.
+- Puntos de revisión especializada: 10:1 (nifal MT/LXX frente a hifil SP), 10:11–12 (segmentación y referente sintáctico), 10:21 (alcance de הַגָּדוֹל), 10:25 (juego etimológico de פלג).
+- Cotejo de variantes manuscritas completo: no.
+- Revisión lingüística definitiva aprobada: no.
+- Cambios al texto público: ninguno en esta pasada.
+
+## 22. Cierre de la primera pasada morfológica del lote 6–10
+
+- Génesis 6: 22/22 versículos.
+- Génesis 7: 24/24 versículos.
+- Génesis 8: 22/22 versículos.
+- Génesis 9: 29/29 versículos.
+- Génesis 10: 32/32 versículos.
+- **Total recorrido morfológicamente en primera pasada: 129/129 versículos del lote.**
+- La cifra de 152 versículos indicada al iniciar esta fase era una estimación incorrecta: la suma de los capítulos 6–10 es 22 + 24 + 22 + 29 + 32 = **129 versículos**. Se corrige el denominador en este expediente.
+- Esta primera pasada no equivale a revisión lingüística definitiva. Sigue pendiente una segunda pasada de verificación de formas dudosas, sintaxis, léxico y correspondencia con el texto publicado.
+- La colación textual integral con BHQ, Göttingen, edición crítica mayor del SP y DJD tampoco queda completada por este recorrido morfológico.
+- Ninguno de los cinco capítulos se certifica como definitivo en esta entrega.
