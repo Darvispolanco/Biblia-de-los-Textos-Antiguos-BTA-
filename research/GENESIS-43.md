@@ -28,3 +28,14 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 ## 5. Límites
 
 Este documento registra decisiones y problemas abiertos; no equivale a una colación completa de manuscritos. La traducción se publica en primera edición 1.0.
+
+
+## 6. Cotejo crítico complementario — lote 41–50 (01-01-2027)
+
+### Génesis 43:11 — productos del regalo
+La lista incluye términos de identificación botánica/comercial difícil (entre ellos צֳרִי, נְכֹאת y לֹט). Las equivalencias modernas no son uniformes y pueden variar según la identificación de resinas, bálsamos y otros productos. La traducción debe evitar especies botánicas demasiado precisas cuando el hebreo no las determina. Registrar transliteración o equivalencia amplia en el aparato hasta consultar léxicos especializados y estudios de comercio antiguo.
+
+### Génesis 43:32 — separación de mesa
+El texto explica que los egipcios no podían comer con los hebreos porque ello era abominación para los egipcios. La frase expresa una práctica social descrita por el narrador; no permite por sí sola formular una regla universal para toda época o región egipcia.
+
+**Estado:** análisis léxico parcial; cotejo directo de MT/SP/LXX/Peshitta y demás testigos pendiente. No se modifica el texto publicado.
