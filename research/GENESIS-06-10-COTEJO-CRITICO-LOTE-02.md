@@ -245,3 +245,63 @@ MT y SP repiten רבו («multiplicaos») en la secuencia final del versículo, 
 **Fuente:** Jürg Hutzli, *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40* (Mohr Siebeck, 2023), pp. 103–107, DOI 10.1628/978-3-16-161641-9.
 
 **Límite:** no se han cotejado directamente en esta sesión las ediciones completas BHQ, Göttingen LXX, edición crítica mayor del SP ni las fotografías/edición DJD de 4QCommGenᵃ. Esta ampliación documental no equivale a colación integral ni a aprobación definitiva.
+
+
+## 13. Revisión de precisión a partir del texto íntegro consultable de Hutzli (2023)
+
+En esta sesión se pudo consultar el texto digital abierto del estudio, no solo su ficha bibliográfica. Se afinan los registros anteriores con las lecturas exactas que el autor enumera en las pp. 103–106 y 134–136.
+
+### 7:1 — variante adicional del nombre divino
+
+El expediente ya consignaba la variante de 7:9, pero faltaba registrar la observación de Hutzli sobre 7:1:
+- MT: יהוה.
+- SP: אלהים.
+- En 7:9, en cambio, MT/LXX tienen אלהים y SP (junto con algunos manuscritos de la Vulgata) יהוה.
+
+La doble divergencia importa: no es correcto describir el SP como si cambiara sistemáticamente un solo nombre en todo el relato. Hutzli observa que MT mantiene mayor coherencia con el patrón de nombres divinos que él reconstruye para Génesis 6–9; también advierte que 7:9 pertenece a una sección de clasificación literaria discutida, por lo que el argumento no debe usarse mecánicamente. La hipótesis de armonización samaritana con 7:5 se aplica a 7:9, no demuestra por sí sola el origen de la lectura en 7:1.
+
+**Registro BTA:** añadir 7:1 al aparato; no confundir los dos loci ni invertir sus lecturas.
+
+### 6:19–20 — delimitación de la variante
+
+Se precisa que Hutzli registra MT/SP con el numeral simple אחד/שנים según la forma del pasaje —en estos versículos, שנים— y LXX/siríaco con la repetición שנים שנים. El autor señala que 7:2 también tiene el numeral simple en MT, mientras 7:9 y 7:15 muestran la forma repetida en otras tradiciones. Su argumento para preferir la forma breve se basa en la distribución de las formas en el relato y no en una regla abstracta de que la lectura más corta siempre sea original.
+
+**Corrección editorial:** no describir 6:19–20 como una omisión accidental demostrada en MT/SP. La hipótesis de armonización de las versiones es una explicación crítica, no un hecho paleográfico observado.
+
+### 7:11; 8:4; 8:14 — lectura exacta y límite de 4QCommGenᵃ
+
+Se corrige la presentación del expediente para que no confunda el numeral «diecisiete» con «veinte»:
+- 7:11: MT/SP/Jubileos 5:23: «diecisiete del mes»; 4QCommGenᵃ: «diecisiete en él»; LXX: «veinte».
+- 8:4: MT/SP: «diecisiete del mes»; 4QCommGenᵃ: «diecisiete en el mes»; LXX: «veinte».
+- 8:14: MT/SP/LXX: «veintisiete»; 4QCommGenᵃ/Jubileos 5:31: «diecisiete».
+
+Hutzli interpreta que las fechas MT/SP en 8:14 apuntan a un año solar completo calculado mediante meses lunares más días intercalares, mientras 4QCommGenᵃ/Jubileos y LXX representan esquemas calendáricos distintos. Su preferencia por MT/SP en este conjunto se apoya en la coherencia del cómputo y en la lectura difícil; debe registrarse como argumento del autor, no como consenso indiscutible.
+
+**Límite material:** el texto abierto permite conocer la lectura que Hutzli atribuye a 4QCommGenᵃ, pero no equivale a inspeccionar el fragmento físico, su fotografía, ni la edición DJD. No se afirmará que las letras están directamente verificadas.
+
+### 9:1 y 9:7 — distinguir el plus griego de las variantes manuscritas griegas
+
+- 9:1: MT/SP no contienen una cláusula equivalente a «sometedla»; LXX sí. La retroversión propuesta es וכבשה, vinculada por Hutzli al uso de κατακυριεύειν para כבש y a Génesis 1:28. Se trata de una retroversión explicativa de la forma griega, no de una lectura hebrea conservada en un manuscrito.
+- 9:7, primera parte: MT tiene שרצו בארץ; SP añade la conjunción inicial (ושרצו בארץ); LXX ofrece «llenad la tierra» (πληρώσατε τὴν γῆν), una formulación distinta.
+- 9:7, final: MT/SP leen ורבו בה; algunos manuscritos minúsculos de LXX leen καὶ κατακυριεύσατε αὐτῆς, retrovertido como וכבשה. No se debe atribuir esta última forma a toda la tradición griega ni confundirla con el plus de 9:1.
+
+La repetición de ורבו en MT/SP puede parecer difícil; Hutzli registra la discusión sobre si es original o secundaria. La lectura de algunos minúsculos griegos no basta para insertar «dominadla» en el texto hebreo BTA. Se conserva la lectura hebrea transmitida y se explica la dificultad sin conjetura silenciosa.
+
+### 10:4 — precisión de la sigla
+
+La forma Rodanim no debe atribuirse sin más a «algunos manuscritos hebreos» de manera vaga. Hutzli la registra como MTMS, SP, LXX y 1 Crónicas 1:7, frente a Dodanim en MT Génesis 10:4; también señala el apoyo de Ezequiel 27:15 MT para Dodanim. La identificación de Rodanim con los habitantes de Rodas resulta preferible para Hutzli por el contexto marítimo de los nombres de los otros hijos de Javán, pero sigue siendo un argumento geográfico.
+
+### 10:22 y 10:24 — confirmación de la diferencia de ubicación
+
+Se confirma que la LXX de 10:22 añade Cainán como hermano de Arpacsad/Aram en esa lista, mientras que 10:24 y 11:12–13 sitúan la generación adicional en la línea Arpacsad–Cainán–Sélaj. Hutzli considera preferible la lectura más breve de MT/SP en 10:22. El expediente mantiene las dos posiciones separadas y no las armoniza.
+
+## 14. Nota de método: crítica textual y crítica literaria no son equivalentes
+
+Hutzli distingue las diferencias entre testigos (MT, SP, LXX, siríaco, 4QCommGenᵃ) de las hipótesis sobre estratos literarios dentro del relato del diluvio y la tabla de naciones. La repetición de episodios, las fechas incompatibles o la alternancia de vocabulario pueden apoyar un análisis de composición, pero no son por sí mismas variantes de manuscritos. Por ello:
+- el aparato textual registra lo que cada testigo transmite;
+- el análisis literario registra posibles capas y redacciones;
+- la traducción BTA no debe reconstruir un supuesto texto «original» mediante una combinación no atestiguada de ambas operaciones.
+
+**Fuente primaria de esta ampliación:** Jürg Hutzli, *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40* (Mohr Siebeck, 2023), pp. 103–106 y 134–136, DOI 10.1628/978-3-16-161641-9. El texto completo abierto fue consultado en formato digital.
+
+**Estado:** ampliación documental de loci seleccionados; no equivale a aparato exhaustivo de los 152 versículos del lote ni a cotejo directo de BHQ, Göttingen, edición crítica mayor del SP o DJD. No se certifica ningún capítulo.
