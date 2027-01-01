@@ -53,3 +53,29 @@ Se presenta una traducción de trabajo desde el hebreo bíblico. El texto princi
 - Secciones narrativas: 4.
 - Notas de traducción: 17.
 - Borrador público 0.1; no es una edición crítica final ni una traducción certificada.
+
+
+## 6. Revisión filológica y de versiones: Génesis 9:4–6 (31-12-2026)
+
+### 6.1 9:4 — בָּשָׂר בְּנַפְשׁוֹ דָמוֹ
+
+La secuencia hebrea puede representarse formalmente como «carne con su vida, su sangre». La Septuaginta expresa «carne con sangre de su vida» y Onkelos mantiene la relación entre carne, vida y sangre. La construcción no contiene un verbo separado que explique por sí mismo la relación entre los tres sustantivos. La traducción publicada «carne con su vida, es decir, con su sangre» es una explicitación interpretativa de la aposición; debe permanecer identificada como tal, no presentarse como la única sintaxis posible.
+
+### 6.2 9:5 — דִּמְכֶם לְנַפְשֹׁתֵיכֶם
+
+La frase «vuestra sangre por vuestras vidas» está seguida por el verbo אֶדְרֹשׁ («reclamaré/exigiré») y por la repetición de la raíz דרשׁ. La construcción לְנַפְשֹׁתֵיכֶם es difícil y no debe transformarse en una explicación legal posterior. La LXX mantiene explícitamente «la sangre de vuestras vidas»; la tradición samaritana tiene diferencias menores en las expresiones de «todo ser viviente» y «su hermano». La traducción BTA «la sangre de sus vidas» conserva la estructura, aunque en español es marcada; se deja abierta a revisión de fluidez sin borrar la repetición del hebreo.
+
+### 6.3 9:6 — בָּאָדָם דָּמוֹ יִשָּׁפֵךְ
+
+יִשָּׁפֵךְ es imperfecto Nifal, tercera persona masculina singular, de שפך («ser derramado»). בָּאָדָם puede entenderse instrumentalmente («por el ser humano») o con referencia al ámbito humano («entre los seres humanos»). La LXX presenta una construcción equivalente a «en lugar de su sangre será derramada», mientras que el texto hebreo tiene literalmente la preposición ב. El Targum Onkelos explicita un marco judicial con testigos/jueces, interpretación antigua que no debe insertarse como palabra del hebreo.
+
+**Decisión BTA:** conservar «por el ser humano será derramada su sangre» como lectura instrumental posible, pero documentar que la preposición no obliga a una lectura penal institucional concreta. La cláusula poética no debe convertirse en un código penal completo ni usarse para introducir procedimientos no expresados en el versículo.
+
+### Fuentes añadidas
+
+- Texto hebreo y versiones de Génesis 9:5: https://tanakh.info/gn9-5
+- Paralelo de Génesis 9:4: https://adfonteslibrary.org/genesis-9
+- Paralelo y sintaxis de Génesis 9:6: https://adfonteslibrary.org/genesis-9
+- Análisis morfológico de בָּאָדָם דָּמוֹ יִשָּׁפֵךְ: https://gloss.ibc.oarc.science/en/212
+
+**Estado:** suplemento parcial. No se modifica el texto de Génesis 9.
