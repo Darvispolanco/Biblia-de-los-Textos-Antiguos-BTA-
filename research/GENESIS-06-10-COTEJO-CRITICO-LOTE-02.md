@@ -2,7 +2,7 @@
 **Proyecto:** Biblia de los Textos Antiguos (BTA)  
 **Rama:** `review/cotejo-critico-pentateuco`  
 **Fecha:** 1 de enero de 2027  
-**Alcance:** Génesis 6–10 (152 versículos).  
+**Alcance:** Génesis 6–10 (129 versículos).  
 **Resultado:** ampliación del análisis de loci críticos; lote todavía no certificado como definitivo.
 
 ## 1. Dictamen de estado
@@ -88,7 +88,7 @@ El relato no especifica todos los detalles de la conducta de Cam. La traducción
 ### 10:4 — דֹדָנִים / רֹדָנִים
 MT conserva דֹדָנִים (Dodanim). LXX ofrece Ῥόδιοι («rodios»); el Pentateuco Samaritano y algunos manuscritos hebreos se citan con la forma Rodanim; 1 Crónicas 1:7 transmite רֹדָנִים en la tradición masorética. La confusión gráfica ד / ר es posible, pero no basta por sí sola para decidir cuál es original. También hay una diferencia de forma en la lista genealógica paralela.
 
-**Decisión:** mantener Dodanim en el texto principal por seguir la lectura hebrea base declarada y registrar Rodanim/rodios en el aparato. No convertir la identificación con Rodas en certeza geográfica.
+**Decisión de trabajo BTA (provisional):** el texto de trabajo conserva «Rodanim», apoyado por SP, LXX y la forma de 1 Crónicas 1:7, además de los manuscritos masoréticos alternativos (MTMS) citados por Hutzli. Se registra «Dodanim» como lectura del códice masorético de Génesis y como variante que no debe borrarse del aparato. La preferencia por Rodanim es una decisión crítica provisional, no una lectura material de un único arquetipo demostrado; queda pendiente de cotejo directo con BHQ y la edición crítica mayor del SP.
 
 Fuentes: https://adfonteslibrary.org/genesis-10 y https://www.sefaria.org/Genesis.10.4.
 
@@ -143,7 +143,7 @@ La evidencia comparativa afinada por Hutzli (2023, pp. 135–136) permite precis
 - 1 Crónicas 1:7: ורודנים en el texto masorético de Crónicas.
 - Ezequiel 27:15 MT apoya la forma Dodanim, aunque la LXX de Ezequiel no coincide.
 
-La diferencia consonántica inicial ד / ר es paleográficamente plausible, pero no decide por sí sola la dirección del cambio. Hutzli considera preferible «Rodios» por la coherencia geográfica con los otros nombres marítimos de la lista (Elisha, Tarshish y Kittim), y señala que la mayoría de especialistas citados favorece SP/LXX. También registra una postura minoritaria favorable a MT. La identificación con Rodas es una propuesta geográfica razonada, no certeza absoluta.
+La diferencia consonántica inicial ד / ר es paleográficamente plausible, pero no decide por sí sola la dirección del cambio. Hutzli considera preferible «Rodios» por la coherencia geográfica con los otros nombres marítimos de la lista (Elisha, Tarshish y Kittim), y señala que la mayoría de especialistas citados favorece SP/LXX. También registra una postura minoritaria favorable a MT. La identificación con Rodas es una propuesta geográfica razonada, no certeza absoluta. El texto HTML de trabajo conserva provisionalmente «Rodanim»; el aparato debe mantener «Dodanim» como lectura MT, sin presentarla como descartada.
 
 **Corrección de precisión al expediente:** no decir simplemente «algunos manuscritos hebreos» sin especificar la sigla editorial. La referencia consultada dice MTMS; su lista exacta de manuscritos debe verificarse en BHQ Génesis, aparato que no estuvo disponible íntegramente en esta sesión.
 
@@ -763,3 +763,26 @@ El aparato masorético conserva una diferencia ketiv/qere en la terminación del
 ### Resultado del barrido suplementario
 
 Se amplía el inventario textual de Génesis 8–9 y se comprueba que varias diferencias ya no requieren cambios en la traducción principal: el texto BTA conserva la lectura breve en 9:1, 9:12, 9:14 y 9:16, mientras registra las expansiones como variantes. Permanecen pendientes las decisiones de texto base en 8:19 y 9:10, que no se resuelven solo por preferencia automática por el texto breve.
+
+
+## 12. Segunda pasada filológica — ampliación de variantes en Génesis 6–7
+
+### 6:19–20 — número simple frente a distributivo explícito
+
+Se confirma la lectura documental de Hutzli (2023, pp. 103–104): MT y SP presentan שְׁנַיִם, «dos»; LXX y siríaco reflejan la repetición שְׁנַיִם שְׁנַיִם, «dos y dos». La idea distributiva ya se obtiene del contexto del texto breve. Hutzli considera que la forma repetida puede ser una armonización con 7:9 y 7:15, y argumenta que la presencia de la diferencia en dos lugares de la instrucción y en 7:2 hace improbable una pérdida accidental simple en MT/SP. La preferencia por la forma breve es un argumento crítico, no una lectura de manuscrito hebreo adicional. La traducción BTA no debe duplicar «dos» en 6:19–20 solo para uniformar los pasajes.
+
+### 7:1 y 7:9 — alternancia del nombre divino
+
+Hutzli registra dos diferencias inversas:
+- 7:1: MT יהוה; SP אלהים.
+- 7:9: MT y LXX θεός/אלהים; SP יהוה; algunos manuscritos de la Vulgata reflejan también יהוה.
+
+La distribución de las formas es importante: no es correcto describir ambas como una única sustitución uniforme del SP. Hutzli considera que la forma samaritana de 7:9 probablemente armoniza con 7:5, donde aparece יהוה; para 7:1 registra la divergencia sin convertirla en una corrección obligatoria. La secuencia de nombres divinos en MT es coherente con el patrón literario que Hutzli observa en Génesis 6–9, pero la clasificación literaria de 7:7–9 es discutida y no debe decidir por sí sola la lectura textual.
+
+**Decisión BTA provisional:** mantener en el texto principal la forma MT en ambos versículos mientras se completa el cotejo de BHQ y de la edición crítica mayor del SP; registrar las dos variantes samaritana y la evidencia de la Vulgata donde corresponde. No armonizar 7:1 con 7:9 ni viceversa.
+
+### Control de límites
+
+La evidencia de este apartado procede del análisis publicado de Hutzli, no de una inspección independiente de todos los manuscritos o aparatos citados. El argumento de armonización es una explicación académica probable, no un hecho paleográfico directamente observado. La colación integral de Génesis 6–10 sigue abierta: 0/5 capítulos aprobados como definitivos.
+
+**Fuente:** Jürg Hutzli, *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40* (Mohr Siebeck, 2023), pp. 103–104, DOI 10.1628/978-3-16-161641-9.
