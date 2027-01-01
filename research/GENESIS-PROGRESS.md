@@ -376,3 +376,8 @@ Se completó la lectura continua de los 83 versículos de Génesis 8–10. Se ap
 También se sincronizaron las notas de 9:4 y 9:20 con el texto vigente. Las lecturas de 8:17, 8:19, 9:5–6, 9:10–16 y 10:4–5, 10:11–12 y 10:22–24 siguen abiertas en los puntos que dependen de cotejo directo de ediciones críticas.
 
 **Balance de segunda pasada continua:** 129/129 versículos de Génesis 6–10 han recibido lectura continua de traducción y filología (46 en Génesis 6–7 y 83 en Génesis 8–10). Esto no significa que los 129 tengan aparato crítico exhaustivo ni que los cinco capítulos estén aprobados. Estado de colación crítica integral y revisión lingüística definitiva: pendiente.
+
+
+### Decimoséptima ampliación — precisión de fuentes críticas
+
+Se verificaron las referencias exactas utilizadas por Hendel: LXX de Wevers (Göttingen, 1974), Pentateuco Hebreo-Samaritano de Giron Blanc (1976) y ediciones DJD para los fragmentos de Qumrán citados. Se confirmó además que BHQ Génesis, editada por Abraham Tal, fue publicada en 2016 y contiene un aparato ampliado con fragmentos de Qumrán y otros testigos. La consulta directa de esos volúmenes sigue pendiente; no se afirma que hayan sido inspeccionados. La investigación continúa usando las lecturas de Hendel como evidencia secundaria explícitamente identificada.
