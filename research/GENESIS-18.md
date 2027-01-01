@@ -23,7 +23,7 @@ Traducción de trabajo elaborada desde el texto hebreo. La forma masorética rep
 - 18:3 — אֲדֹנָי. La vocalización masorética presenta una forma que puede leerse como «mi Señor»; la cuestión de si Abraham se dirige a uno o a los visitantes se mantiene contextual.
 - 18:4–8 — רַחֲצוּ / חֶמְאָה וְחָלָב. Lavar los pies y ofrecer cuajada y leche corresponden al marco de hospitalidad del relato. חֶמְאָה puede designar cuajada o mantequilla; se elige «cuajada» como opción provisional.
 - 18:6 — שְׁלֹשׁ סְאִים. Medida antigua de capacidad. Se conserva como «tres medidas» sin convertirla en litros modernos sin certeza metrológica.
-- 18:10 — כָּעֵת חַיָּה. Expresión temporal difícil, asociada a un plazo de vida o tiempo señalado. Se traduce «cuando llegue el tiempo señalado» y se registra la alternativa temporal.
+- 18:10 — כָּעֵת חַיָּה. Expresión temporal difícil, asociada a un plazo de vida o tiempo señalado. Se traduce «por este tiempo el año que viene», que conserva la referencia anual contextual de Génesis 17:21. La forma hebrea y sus matices siguen documentados; no se reduce la expresión a un «tiempo señalado» genérico.
 - 18:12 — עֶדְנָה. Término poco frecuente, relacionado con placer, frescura o rejuvenecimiento según análisis. La frase de Sara conserva su ambigüedad sin añadir una explicación fisiológica.
 - 18:14 — הֲיִפָּלֵא מֵיְהוָה דָּבָר. Pregunta retórica: «¿Hay algo demasiado difícil para YHWH?». El verbo פלא expresa lo extraordinario o difícil.
 - 18:15 — כִּי יָרֵאָה. El texto atribuye la negación de Sara al miedo. No se elimina este motivo ni se transforma en una evaluación moral.
