@@ -391,3 +391,8 @@ Se corrigió «salió hacia Asur» por «salió Asur», tomando אַשּׁוּר
 ### Decimonovena ampliación — corrección y validación estructural
 
 Se corrigió un cierre duplicado de la etiqueta <main> en los capítulos 8, 9 y 10. La validación posterior confirmó etiquetas balanceadas en los cinco capítulos y recuentos de 22, 24, 22, 29 y 32 versículos, respectivamente (129 en total). Esta es una comprobación estructural local; no se declara validación visual ni ejecución satisfactoria de Actions.
+
+
+### Vigésima ampliación — confirmación sintáctica de Génesis 9:27
+
+Se contrastó la lectura de וְיִשְׁכֹּן y לָמוֹ con el comentario de Cambridge: favorece a Jafet como sujeto de «habite» y el valor plural «de ellos». La decisión de BTA queda apoyada como análisis sintáctico preferible, no como variante manuscrita. La alternativa permanece documentada.
