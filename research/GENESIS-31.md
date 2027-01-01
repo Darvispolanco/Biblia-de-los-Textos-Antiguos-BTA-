@@ -42,3 +42,18 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites
 La traducción representa provisionalmente el texto hebreo consultado. No se ha completado una colación diplomática de todos los manuscritos ni una evaluación exhaustiva de las versiones antiguas. Las decisiones discutibles se mantienen documentadas y abiertas a revisión.
+
+
+## 6. Cotejo crítico complementario — lote 31–40 (01-01-2027)
+
+### Génesis 31:19, 30–35 — תְּרָפִים
+La identificación funcional como figuras/objetos domésticos es razonable, pero su uso preciso no queda demostrado por el sustantivo. La hipótesis de que su posesión garantizaba derechos hereditarios aparece en la discusión moderna, pero compite con la interpretación como objetos protectores; no debe convertirse en hecho histórico del relato. El comentario NET remite al estudio de M. Greenberg, «Another Look at Rachel’s Theft of the Teraphim», JBL 81 (1962), 239–248. La escena de 31:34–35 describe una montura o asiento de camello y la excusa de Raquel; no se deduce una forma exacta del objeto arqueológico.
+
+### Génesis 31:53 — fórmula de juramento
+La coordinación «Dios de Abraham y dios de Najor» debe conservarse como está formulada, sin armonizar los referentes. El cierre añade que Jacob jura por el Temor de su padre Isaac. La diferencia entre las expresiones no demuestra por sí sola una teología compartida ni una variante manuscrita.
+
+**Estado del capítulo:** análisis léxico ampliado; colación diplomática MT/SP/LXX/Peshitta/Targum/Vulgata y búsqueda sistemática de fragmentos de Qumrán siguen pendientes. No se modifica el texto publicado.
+
+## 7. Fuentes complementarias
+- NET Bible, notas de Génesis 31:19, 30, 32 y 53: https://classic.net.bible.org/verse.php?book=Gen&chapter=31&tab=commentaries&verse=19
+- M. Greenberg, «Another Look at Rachel’s Theft of the Teraphim», *Journal of Biblical Literature* 81 (1962), 239–248 (referencia bibliográfica citada en NET; texto íntegro no consultado en esta revisión).
