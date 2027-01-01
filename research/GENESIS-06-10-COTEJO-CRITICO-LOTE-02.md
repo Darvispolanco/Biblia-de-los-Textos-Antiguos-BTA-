@@ -264,7 +264,7 @@ La doble divergencia importa: no es correcto describir el SP como si cambiara si
 
 ### 6:19–20 — delimitación de la variante
 
-Se precisa que Hutzli registra MT/SP con el numeral simple אחד/שנים según la forma del pasaje —en estos versículos, שנים— y LXX/siríaco con la repetición שנים שנים. El autor señala que 7:2 también tiene el numeral simple en MT, mientras 7:9 y 7:15 muestran la forma repetida en otras tradiciones. Su argumento para preferir la forma breve se basa en la distribución de las formas en el relato y no en una regla abstracta de que la lectura más corta siempre sea original.
+Se precisa que Hutzli registra MT/SP con el numeral simple שנים en estos versículos, y LXX/siríaco con la repetición שנים שנים. El autor señala que 7:2 también tiene el numeral simple en MT, mientras 7:9 y 7:15 muestran la forma repetida en otras tradiciones. Su argumento para preferir la forma breve se basa en la distribución de las formas en el relato y no en una regla abstracta de que la lectura más corta siempre sea original.
 
 **Corrección editorial:** no describir 6:19–20 como una omisión accidental demostrada en MT/SP. La hipótesis de armonización de las versiones es una explicación crítica, no un hecho paleográfico observado.
 
