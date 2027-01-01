@@ -91,3 +91,41 @@ La expresión «Noé tenía quinientos años cuando engendró a Sem, Cam y Jafet
 ## 7. Estado editorial
 
 Génesis 5:1–32 está completo como borrador público 0.1. La versión presenta los 32 versículos y notas específicas. No se declara aparato crítico exhaustivo: la colación de las cifras entre MT, LXX y SP sigue pendiente. La transparencia sobre esa limitación forma parte del estándar editorial BTA.
+
+
+## 8. Cotejo comparativo de la genealogía: MT, SP y LXX (31-12-2026)
+
+Se incorporó el estudio de Andrew E. Steinmann, «A Comparison of the Text of Genesis in Three Traditions: Masoretic Text, Samaritan Pentateuch, Septuagint», *Journal of the Evangelical Theological Society* 64.1 (2021), pp. 25–43. El artículo identifica las ediciones de base utilizadas: BHQ para MT, la edición crítica de von Gall para SP y el volumen Göttingen para LXX; su catálogo comparativo de Génesis registra 860 diferencias entre las tres tradiciones. Esto permite avanzar más allá de la afirmación genérica de que «las edades varían», pero no sustituye la transcripción independiente de cada testigo y de las variantes internas de los manuscritos griegos.
+
+### 8.1 Tabla sinóptica de cifras publicada en el estudio
+
+Las cifras se presentan en el orden MT / SP / LXX. X = edad indicada cuando engendra al descendiente; Y = años restantes después; Z = total de vida. Se reproducen como datos del cuadro de Steinmann, no como nueva colación realizada directamente sobre cada códice:
+
+| Patriarca | X: MT/SP/LXX | Y: MT/SP/LXX | Z: MT/SP/LXX |
+|---|---:|---:|---:|
+| Adán | 130 / 130 / 230 | 800 / 800 / 700 | 930 / 930 / 930 |
+| Set | 105 / 105 / 205 | 807 / 807 / 707 | 912 / 912 / 912 |
+| Enós | 90 / 90 / 190 | 815 / 815 / 715 | 905 / 905 / 905 |
+| Cainán | 70 / 70 / 170 | 840 / 840 / 740 | 910 / 910 / 910 |
+| Mahalalel | 65 / 65 / 165 | 830 / 830 / 730 | 895 / 895 / 895 |
+| Jared | 162 / 62 / 162 | 800 / 785 / 800 | 962 / 847 / 962 |
+| Enoc | 65 / 65 / 165 | 300 / 300 / 200 | 365 / 365 / 365 |
+| Matusalén | 187 / 67 / 167 | 782 / 653 / 802 | 969 / 720 / 969 |
+| Lamec | 182 / 63 / 188 | 595 / 600 / 565 | 777 / 653 / 753 |
+| Noé | 500 / 500 / 500 | — | — |
+
+### 8.2 Consecuencias metodológicas
+
+1. La diferencia no es simplemente «la LXX suma cien años»: hay patrones generales y excepciones concretas, en particular Jared, Matusalén y Lamec.
+2. En la tabla de Steinmann, los totales Z coinciden en la mayoría de los patriarcas, pero no en todos: SP ofrece cifras distintas para Jared, Matusalén y Lamec.
+3. El autor interpreta varias cifras de LXX y SP como ajustes armonizadores; esa es una propuesta crítica argumentada, no un dato neutral ni una conclusión que deba adoptarse automáticamente.
+4. La cifra X no equivale necesariamente al año exacto del nacimiento del descendiente. Génesis 5:32, 7:6 y 11:10 impiden convertir sin más cada cifra en una fecha de nacimiento exacta.
+5. La tradición griega presenta variantes manuscritas adicionales, especialmente en Matusalén. No se debe hablar de «la cifra de la LXX» sin identificar la edición y el manuscrito/recensión.
+
+**Decisión BTA:** mantener las cifras MT/WLC en el texto principal por coherencia con la base hebrea declarada, pero no presentar esa decisión como demostración de que cada cifra masorética sea automáticamente la lectura original. El aparato comparativo queda ampliado y sigue abierto a evaluación locus por locus.
+
+### Fuente añadida
+
+- Andrew E. Steinmann (2021), «A Comparison of the Text of Genesis in Three Traditions: Masoretic Text, Samaritan Pentateuch, Septuagint», *JETS* 64.1, 25–43: https://etsjets.org/wp-content/uploads/2021/05/files_JETS-PDFs_64_64-1_JETS_64.1_25-43_Steinmann.pdf
+
+**Estado de este suplemento:** comparación académica incorporada; falta cotejo final de variantes internas de LXX y comprobación independiente de las cifras en las ediciones críticas. No se ha modificado ningún número del texto publicado.
