@@ -51,3 +51,28 @@ Se presenta una traducción de trabajo desde el hebreo bíblico. El texto princi
 - Secciones narrativas: 4.
 - Notas de traducción: 15.
 - Borrador público 0.1; no es una edición crítica final ni una traducción certificada.
+
+
+## 6. Cotejo de Génesis 8:7 y cronología de 8:4, 8:14 (31-12-2026)
+
+### 6.1 8:7 — וַיֵּצֵא יָצוֹא וָשׁוֹב: el cuervo
+
+El texto masorético presenta una construcción de infinitivo absoluto y forma finita de יצא, seguida de וָשׁוֹב, que comunica movimiento repetido: el cuervo «salía, yendo y volviendo» hasta que las aguas se secaron. La lectura de la Septuaginta traduce que el cuervo salió y «no volvió» hasta secarse las aguas. El paralelo digital registra una variante de la tradición griega con οὐκ/οὐχ y señala que la lectura negativa es discutida en la transmisión de la LXX; el hebreo masorético y el Targum Onkelos conservan la idea de ir y volver. Otros testigos/versiones se deben cotejar en sus ediciones antes de formular una conclusión global.
+
+**Decisión BTA:** mantener «estuvo yendo y viniendo» en el texto principal, porque representa la forma hebrea masorética. Registrar «salió y no regresó» como lectura de la tradición griega, sin atribuirla automáticamente a un Vorlage hebreo diferente.
+
+### 6.2 8:4 y 8:14 — los días 17 y 27
+
+El arca se posa el día diecisiete del séptimo mes (8:4); la tierra queda seca el día veintisiete del segundo mes (8:14). El texto masorético, la LXX y la Vulgata coinciden en el día veintisiete de 8:14 según el paralelo consultado. No se debe armonizar el día diecisiete de 8:4 con el veintisiete de 8:14: son fechas distintas en meses distintos y cumplen funciones narrativas diferentes.
+
+### 6.3 8:13–14 — יָבְשָׁה frente a חָרַב
+
+En 8:13 se usa יָבְשָׁה («se había secado/estaba seca») y en 8:14 aparece וְהִנֵּה חָרְבוּ («he aquí, se había secado/se secó»), con formas y raíces diferentes. La traducción española debe mantener la progresión entre el suelo visible ya seco y la afirmación final de que la tierra quedó seca, sin inventar una distinción física exacta que el hebreo no define.
+
+### Fuentes añadidas
+
+- Paralelo MT/LXX/Targum/Vulgata de Génesis 8:7: https://adfonteslibrary.org/genesis-8
+- Texto hebreo y comparación de testigos en Génesis 8:7: https://tanakh.info/gn8-7
+- Paralelo de Génesis 8:14: https://adfonteslibrary.org/genesis-parallel
+
+**Estado:** suplemento parcial. No se modifica el texto de Génesis 8.
