@@ -121,3 +121,14 @@ Los nombres de pueblos y la expresión «río de Egipto» deben mantenerse en el
 - Obtener dictamen humano independiente.
 
 **Estado final del lote:** análisis ampliado y decisiones registradas; 0/5 capítulos certificados como cotejo crítico definitivo.
+
+
+## 9. Contraste adicional — Génesis 11:1–9 y 11:32
+
+- 11:1: שפה אחת y דברים אחדים no son expresiones idénticas. La primera se refiere a una lengua; la segunda, a palabras o expresiones comunes. La LXX emplea χεῖλος y φωνή. La traducción debe preservar la distinción sin afirmar que el texto identifica una lengua histórica concreta.
+- 11:2: מקדם permite discutir procedencia o dirección oriental. La LXX presenta ἀπὸ ἀνατολῶν. La decisión española debe distinguir la forma hebrea de la interpretación geográfica; no se fija una ruta moderna.
+- 11:8: la edición griega paralela consultada incluye «y la torre» después de «la ciudad»; el MT no presenta esas palabras en este versículo. Registrar la diferencia sin introducirla automáticamente en el texto principal. Falta comprobar la distribución de esta lectura en el aparato de Göttingen.
+- 11:9: Babel y בלל forman un juego de sonidos en hebreo. La LXX traduce el nombre como «Confusión»; el texto de lectura debe conservar el topónimo y explicar el juego en nota, sin presentar la etimología narrativa como etimología histórica demostrada.
+- 11:32: el MT y la LXX paralela consultada dan 205 años; el samaritano se cita con 145 en el comentario de Cambridge. La relación con 12:4 depende además de suponer que Abram nació cuando Téraj tenía 70 años; 11:26 no establece inequívocamente el orden de nacimiento de los tres hijos. No corregir la cifra por armonización cronológica.
+
+Fuentes: https://adfonteslibrary.org/genesis-11 ; https://classic.net.bible.org/passage.php?passage=Gen+11%3A1-9 ; https://biblehub.com/commentaries/cambridge/genesis/11.htm . Los textos paralelos son recursos de consulta, no una colación directa de todos los manuscritos. No se ha completado la verificación del aparato crítico ni se certifica el capítulo.
