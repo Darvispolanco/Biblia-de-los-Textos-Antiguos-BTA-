@@ -534,3 +534,13 @@ La lectura morfológica anterior se formula sobre el texto hebreo de trabajo y d
 - Esta primera pasada no equivale a revisión lingüística definitiva. Sigue pendiente una segunda pasada de verificación de formas dudosas, sintaxis, léxico y correspondencia con el texto publicado.
 - La colación textual integral con BHQ, Göttingen, edición crítica mayor del SP y DJD tampoco queda completada por este recorrido morfológico.
 - Ninguno de los cinco capítulos se certifica como definitivo en esta entrega.
+
+
+## 23. Segunda comprobación de control — correcciones a la primera pasada
+
+Al releer las tablas morfológicas completas se detectaron y corrigen aquí dos clasificaciones que no deben quedar como definitivas:
+
+1. **Génesis 8:17 — וְשָׁרְצוּ, וּפָרוּ, וְרָבוּ.** No se etiquetan como imperfectos. Son formas perfectas con waw en una secuencia de mandato/resultado (weqatal o formas coordinadas de valor jussivo según el análisis sintáctico). La traducción debe mantener la fuerza exhortativa heredada del imperativo הוֹצֵא, sin asignarles una conjugación imperfecta.
+2. **Génesis 8:20 — וַיַּעַל עֹלֹת.** וַיַּעַל se analiza como hifil wayyiqtol de עלה («ofreció/hizo subir»), no como qal. La forma verbal y el sustantivo עֹלֹת («ofrendas quemadas/holocaustos») forman la expresión sacrificial.
+
+**Control adicional:** las formas dudosas señaladas en 6:3, 6:16, 7:16, 7:19, 8:7, 9:4–6, 9:20, 10:11–12 y 10:21 permanecen abiertas; no se convierten en certezas por aparecer en una tabla. Esta corrección no modifica el texto público y no cierra la revisión lingüística.
