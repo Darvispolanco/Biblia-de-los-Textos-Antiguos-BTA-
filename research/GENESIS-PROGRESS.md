@@ -396,3 +396,8 @@ Se corrigió un cierre duplicado de la etiqueta <main> en los capítulos 8, 9 y 
 ### Vigésima ampliación — confirmación sintáctica de Génesis 9:27
 
 Se contrastó la lectura de וְיִשְׁכֹּן y לָמוֹ con el comentario de Cambridge: favorece a Jafet como sujeto de «habite» y el valor plural «de ellos». La decisión de BTA queda apoyada como análisis sintáctico preferible, no como variante manuscrita. La alternativa permanece documentada.
+
+
+### Vigésima primera ampliación — variantes de 6:19–20 y 7:1,9,15
+
+Se documentó la diferencia entre el numeral simple en 6:19–20 y la repetición distributiva en 7:9,15. Se conservan «YHWH» en 7:1 y «Dios» en 7:9 sin armonizarlos con el samaritano. La comparación utiliza el informe de Hutzli y textos paralelos accesibles; no constituye inspección directa de todos los manuscritos. El expediente, sección 36, registra las diferencias y sus límites. El cotejo definitivo permanece pendiente.
