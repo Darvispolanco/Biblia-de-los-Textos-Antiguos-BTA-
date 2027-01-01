@@ -295,3 +295,21 @@ Se abrió la segunda pasada de control y se revisaron en profundidad los loci pr
 **Corrección aplicada en esta rama:** Génesis 7:16, «YHWH cerró la puerta detrás de él» pasó a «YHWH cerró detrás de él», retirando un objeto no expresado por el hebreo.
 
 La segunda revisión de Génesis 6–7 sigue incompleta en el resto de los versículos; no se certifican los capítulos.
+
+
+### Décima ampliación — segunda revisión filológica de Génesis 8–10
+
+Se documentó la segunda pasada de los principales loci de Génesis 8–10:
+- 8:7: plus de la LXX, ausente de MT/SP, explicado como armonización con 8:8.
+- 8:10–12: variante de yod en יחל y dificultad del análisis verbal.
+- 8:17: MT/SP contienen וְשָׁרְצוּ בָאָרֶץ; LXX lo omite. Se adoptó provisionalmente el texto breve de Hendel, dejando constancia de la lectura larga.
+- 8:19: posible transposición en MT del orden de la lista de animales.
+- 9:4–7: aposición vida/sangre; dificultad de 9:5; בָּאָדָם instrumental o de valor en 9:6; diferencia MT/SP frente a LXX en 9:7.
+- 10:4: se adoptó provisionalmente Rodanim frente a Dodanim, siguiendo la distribución SP/LXX/1 Cr 1:7 y el argumento paleográfico de Hendel.
+- 10:5: se rechazó insertar una fórmula conjetural no preservada por los testigos principales.
+- 10:11–12: se mantienen abiertas las decisiones sintácticas y referenciales.
+- 10:22–24: Cainán en LXX se registra como plus editorial/armonizador, ausente de MT/SP.
+
+**Cambios de texto en esta rama:** Génesis 8:17 y 10:4. Además, en la pasada anterior se había retirado «es decir» de Génesis 9:4.
+
+La segunda revisión no está completa para todos los versículos; los capítulos siguen abiertos.
