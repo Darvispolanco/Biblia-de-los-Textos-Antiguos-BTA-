@@ -48,3 +48,17 @@ La traducción no debe tratar el significado de ענה como resuelto. Ellen van 
 ## 7. Fuentes complementarias
 - Ellen van Wolde, «Does ’innâ Denote Rape? A Semantic Analysis of a Controversial Word», *Vetus Testamentum* 52/4 (2002), 528–544. DOI: https://doi.org/10.1163/156853302320764843 (se consultó el resumen y los datos bibliográficos, no el texto íntegro).
 - *The Torah: A Women’s Commentary*, nota a Génesis 34:2: https://www.sefaria.org/The_Torah%3B_A_Women%27s_Commentary%2C_Genesis.34.2
+
+
+## 8. Cotejo de versiones — Génesis 34:2 (01-01-2027)
+
+### 8.1. וַיְעַנֶּהָ y las versiones antiguas
+El MT concluye la secuencia con וַיְעַנֶּהָ. La LXX traduce ἐταπείνωσεν («humilló/degradó»); Onkelos conserva una forma aramea de la raíz ענה; la Vulgata explicita la acción mediante una formulación latina más interpretativa que incluye rapuit y vi opprimens. Estas diferencias muestran que los traductores antiguos no expresaron el verbo de manera idéntica. No prueban una variante consonántica hebrea.
+
+### 8.2. Decisión semántica
+La discusión de ענה debe permanecer abierta y fundamentarse en la construcción hebrea completa, el uso de la raíz en otros contextos y el desarrollo de la escena, no en una sola versión. Se mantiene la decisión provisional «humilló/degradó» con nota de controversia, sin suavizar el relato ni importar automáticamente la formulación ampliada de la Vulgata.
+
+### 8.3. Límite
+La comparación de versiones no resuelve por sí sola la cuestión del consentimiento ni convierte una glosa antigua en definición léxica exhaustiva. No se modifica el texto publicado.
+
+**Fuentes:** Ad Fontes, Génesis 34:2: https://adfonteslibrary.org/genesis-34-workspace ; van Wolde, *Vetus Testamentum* 52/4 (2002), DOI: https://doi.org/10.1163/156853302320764843
