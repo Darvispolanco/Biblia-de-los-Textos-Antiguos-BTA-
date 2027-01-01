@@ -103,7 +103,20 @@ Para cada versículo se abrirá una ficha con estas columnas:
 - `research/DEUTERONOMY-1-TRANSLATION-DRAFT.md`: traducción española provisional de los 46 versículos.
 - `research/DEUTERONOMY-1-COLLATION.md`: matriz comparativa y variantes críticas del capítulo completo.
 
-## 7. Bibliografía de trabajo
+## 8. Puerta obligatoria de publicación web
+
+Cuando Deuteronomio 1 supere el cotejo crítico definitivo, la revisión lingüística independiente, la aprobación editorial y las validaciones, la entrega no se considerará terminada hasta que:
+
+1. Se cree la página de lectura `deuteronomio-1.html` siguiendo la estructura de los capítulos ya legibles.
+2. Se integre el acceso al capítulo desde la biblioteca de `index.html` mediante la lógica de `app.js`.
+3. La ficha de Deuteronomio muestre el capítulo como publicado, no como pendiente.
+4. La página incluya texto bíblico, notas de traducción, fuentes y estado editorial, además de navegación coherente con la biblioteca.
+5. Se prueben el enlace desde la biblioteca, la lectura de los 46 versículos, las pestañas, la navegación y la visualización móvil.
+6. La página y su integración se publiquen en la rama de producción y se compruebe la URL pública antes de declarar el capítulo terminado.
+
+No se creará una página pública de borrador ni se marcará el capítulo como disponible mientras falten los controles editoriales.
+
+## 9. Bibliografía de trabajo
 
 - Crawford, Sidnie White. “Three Deuteronomy Manuscripts from Cave 4, Qumran.” *Journal of Biblical Literature* 112, no. 1 (1993): 23–42. https://digitalcommons.unl.edu/classicsfacpub/14/
 - Germany, Stephen. “The Attestation of the Book-Seam between Numbers and Deuteronomy in the Early Textual Witnesses.” https://api.pageplace.de/preview/DT0400.9783161609039_A47806109/preview-9783161609039_A47806109.pdf
