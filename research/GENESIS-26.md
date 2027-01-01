@@ -52,3 +52,14 @@ No se ha verificado en esta consulta una variante manuscrita concreta para los l
 ### Fuentes añadidas
 - Texto hebreo WLC, Génesis 26: https://www.blueletterbible.org/wlc/gen/26/
 - Para método de comparación de las versiones del Pentateuco, véanse los recursos metodológicos ya consignados en el protocolo general; aparato específico de este capítulo pendiente.
+
+
+## 7.6. Colación adicional — Génesis 26:26 (01-01-2027)
+
+### 7.6.1. וַאֲחֻזַּת מֵרֵעֵהוּ
+El texto hebreo presenta אֲחֻזַּת מֵרֵעֵהוּ junto a Abimélec y Picol. La LXX translitera el nombre como Ὁχοζὰθ y lo caracteriza como νυμφαγωγός («acompañante del novio»/funcionario nupcial, según el contexto léxico); Onkelos lo interpreta colectivamente como grupo o compañía de sus amigos; la Vulgata conserva el nombre propio y lo llama amigo. La Peshitta también conserva la forma del nombre. Las versiones reflejan análisis distintos de la secuencia hebrea: nombre propio frente a lectura común/colectiva y caracterización funcional. No hay base suficiente en esta consulta para reemplazar el nombre propio ni para declarar que la LXX conserva necesariamente otra Vorlage.
+
+### 7.6.2. Clasificación y decisión
+Clasificación provisional: ambigüedad de segmentación/interpretación léxica y de nombre propio, no variante consonántica demostrada. Se mantiene sin cambio el texto publicado; se exige consultar el aparato crítico de la LXX y los testigos hebreos antes de cerrar la decisión.
+
+**Fuente de cotejo:** Ad Fontes, Génesis 26:26, MT/LXX/Onkelos/Peshitta/Vulgata: https://adfonteslibrary.org/genesis-26
