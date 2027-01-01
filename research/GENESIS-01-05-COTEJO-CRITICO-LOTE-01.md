@@ -158,3 +158,49 @@ Fuente comparativa consultada: https://dl0.creation.com/articles/p129/c12916/j29
 - Obtener revisión independiente de especialista humano; el análisis asistido no sustituye ese dictamen.
 
 **Estado final del lote:** investigación crítica ampliada y una corrección documental aplicada; 0/5 capítulos aprobados como cotejo crítico definitivo. No se presenta esta entrega como cierre final.
+
+
+## 10. Ampliación documental — contraste de fuentes y clasificación de variantes (1 de enero de 2027)
+
+Esta ampliación incorpora fuentes de consulta verificables para tres loci del lote. Estas fuentes permiten precisar el estado de la evidencia, pero no sustituyen los aparatos completos de BHQ, Göttingen ni la edición crítica mayor del Pentateuco Samaritano.
+
+### Génesis 1:9 — מָקוֹם / מִקְוֶה y la cláusula de cumplimiento
+
+El expediente distingue dos cuestiones que no deben fundirse:
+
+1. La variante léxica reportada entre מָקוֹם y מִקְוֶה debe presentarse como variante hebrea solo en los testigos para los que la lectura está efectivamente documentada. La equivalencia griega συναγωγήν es evidencia de la forma interpretada por la LXX, pero su retroversión no debe tratarse como una transcripción hebrea material.
+2. La cláusula de cumplimiento asociada a 4QGenᵏ exige separar letras legibles de restituciones editoriales. Mientras no se cotejen la edición DJD correspondiente y la fotografía del fragmento, la lectura reconstruida se marcará con corchetes editoriales y no como texto conservado íntegramente.
+
+**Decisión editorial provisional:** conservar la lectura principal de la edición BTA vigente y consignar las alternativas en aparato; no modificar el texto de lectura solo por una retroversión griega o una reconstrucción no verificada.
+
+### Génesis 2:2 — הששי / השביעי
+
+La tradición masorética lee «séptimo»; el texto samaritano hebreo conservado lee «sexto», y la LXX también refleja «sexto». La lectura «sexto» puede explicarse como armonización contextual para evitar que el final de la obra parezca ocurrir en el séptimo día. Sin embargo, el estudio de Stefan Schorch documenta que un manuscrito del Targum samaritano conserva «séptimo», lo que indica diversidad dentro de la transmisión samaritana y una Vorlage hebrea correspondiente a esa lectura.
+
+**Clasificación:** variante textual hebrea en la tradición samaritana frente a la masorética, con reflejo en LXX; no es correcto reducirla a una mera diferencia de traducción. La explicación por armonización es una hipótesis sobre la dirección del cambio, no un dato manuscrito.
+
+**Decisión editorial provisional:** mantener «séptimo» en el texto base de trabajo si esa es la lectura hebrea masorética adoptada para esta edición, pero registrar «sexto» y su distribución de testigos en nota. No declarar resuelta la prioridad textual hasta cotejar BHQ, Göttingen y la edición crítica mayor del SP.
+
+Fuente académica abierta: Stefan Schorch, análisis de la diversidad textual samaritana, especialmente el caso de Génesis 2:2: https://www.degruyterbrill.com/document/doi/10.1515/9783111018638-016/pdf.
+
+### Génesis 4:8 — omisión masorética y expansión en otros testigos
+
+El texto masorético contiene וַיֹּאמֶר קַיִן אֶל־הֶבֶל אָחִיו («y Caín dijo a Abel su hermano») y pasa directamente a la escena en el campo, sin reproducir las palabras de Caín. El Pentateuco Samaritano presenta נלכה השדה («vayamos al campo»); la LXX presenta διέλθωμεν εἰς τὸ πεδίον. También reflejan una invitación versiones antiguas como la Peshitta y la Vulgata. El fragmento 4QGenᵇ es descrito en el análisis consultado como alineado con la forma masorética en este punto; debe comprobarse la edición primaria antes de fijar la lectura exacta del fragmento.
+
+La hipótesis de pérdida accidental por homoioteleuton es posible porque la frase propuesta y la continuación comparten el término «campo»; no constituye demostración de que esa frase estuviera en el arquetipo. También se ha propuesto que la frase sea una expansión explicativa para llenar un discurso incompleto.
+
+**Clasificación:** variante de contenido textual en SP y LXX, no mera diferencia estilística. La coincidencia entre versiones no prueba por sí sola que todas dependan de una única Vorlage hebrea idéntica.
+
+**Decisión editorial provisional:** no insertar la invitación en el cuerpo de BTA sin una decisión textual explícita. Si se mantiene el texto masorético como base de lectura, conservar la omisión y explicar en nota la lectura samaritana/griega y la posibilidad de pérdida. Si se adopta la frase, marcarla como lectura variante y justificar por qué se considera anterior.
+
+Fuentes de contraste:
+- Common Text Project, sinopsis del problema de Génesis 4:8 y distribución de testigos: https://www.ctp1.net/textual_issue/22/sample.
+- Ad Fontes Library, comparación de MT, LXX, Targum y Vulgata en Génesis 4:8: https://adfonteslibrary.org/vulgate-notes.
+- Intertextual Bible, comparación directa de LXX y SP: https://intertextual.bible/read/lxx-genesis-4.8/samaritan-genesis-4.8.
+
+### Resultado de esta ampliación
+
+- Se amplió la trazabilidad documental de 1:9, 2:2 y 4:8.
+- Se distinguió variante hebrea, testimonio indirecto de versión, retroversión y reconstrucción.
+- No se modificó el texto publicado de Génesis 1–5 en esta ampliación.
+- No se certifica ningún capítulo como definitivamente cotejado: los aparatos críticos completos, la verificación material de fragmentos y la revisión lingüística integral siguen pendientes.
