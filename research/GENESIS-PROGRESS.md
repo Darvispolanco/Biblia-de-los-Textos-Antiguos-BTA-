@@ -147,3 +147,10 @@ Se amplió el expediente de Génesis 1–5 con referencias académicas específi
 Expediente ampliado: [GENESIS-01-05-COTEJO-CRITICO-LOTE-01.md](GENESIS-01-05-COTEJO-CRITICO-LOTE-01.md).
 
 **Límite y estado:** esta ampliación documental no equivale a colación integral de los 138 versículos. El cotejo directo de BHQ, Göttingen, edición crítica mayor del SP y fragmentos DJD, la revisión lingüística versículo por versículo y la evaluación humana independiente siguen pendientes. Estado formal: 0/50 capítulos aprobados como definitivos.
+
+
+### Expediente especializado añadido — Génesis 5
+
+Se creó [GENESIS-05-COLOFON-GENEALOGIA-NUMERICA.md](GENESIS-05-COLOFON-GENEALOGIA-NUMERICA.md), con una matriz comparativa de las cifras MT/SP/LXX, análisis separado de Jared (5:18), Matusalén (5:25–27) y Lamec (5:28–31), y tareas pendientes de cotejo con BHQ, Göttingen y la edición crítica mayor del SP. Se confirma que la cifra samaritana de Lamec al engendrar es 53, no 63. El documento identifica expresamente su tabla como sinopsis secundaria basada en Martin Rösel, no como transcripción directa de aparatos críticos.
+
+**Estado:** avance documental verificable en Génesis 5; no constituye aprobación definitiva. Continúa pendiente el cotejo primario de cada cifra y la revisión lingüística completa.
