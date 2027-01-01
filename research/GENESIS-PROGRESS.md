@@ -381,3 +381,8 @@ También se sincronizaron las notas de 9:4 y 9:20 con el texto vigente. Las lect
 ### Decimoséptima ampliación — precisión de fuentes críticas
 
 Se verificaron las referencias exactas utilizadas por Hendel: LXX de Wevers (Göttingen, 1974), Pentateuco Hebreo-Samaritano de Giron Blanc (1976) y ediciones DJD para los fragmentos de Qumrán citados. Se confirmó además que BHQ Génesis, editada por Abraham Tal, fue publicada en 2016 y contiene un aparato ampliado con fragmentos de Qumrán y otros testigos. La consulta directa de esos volúmenes sigue pendiente; no se afirma que hayan sido inspeccionados. La investigación continúa usando las lecturas de Hendel como evidencia secundaria explícitamente identificada.
+
+
+### Decimoctava ampliación — Génesis 10:11
+
+Se corrigió «salió hacia Asur» por «salió Asur», tomando אַשּׁוּר como sujeto explícito de יָצָא. El texto hebreo no contiene una preposición de dirección en este punto; LXX y Vulgata también representan a Asur como sujeto. La lectura alternativa —Nimrod sale hacia Asiria— queda documentada, no descartada. Se añadió una nota separada sobre el referente de «la gran ciudad» en 10:12.
