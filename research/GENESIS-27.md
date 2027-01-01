@@ -46,3 +46,18 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 - Secciones narrativas: 4.
 - Notas: 20.
 - Borrador público 0.1. No es edición crítica final ni traducción certificada.
+
+## 7. Ampliación del cotejo crítico y lingüístico (01-01-2027)
+
+### 7.1. Génesis 27:28–29 — variante de la bendición
+El estudio académico consultado señala que la tradición textual de 27:28–29 es relativamente estable y que las palabras de la bendición no se conservan en los manuscritos del Mar Muerto. En 27:29b la LXX ofrece una lectura que conduce a una interpretación diferente de la forma masorética; se debe registrar como diferencia de la tradición griega y no atribuir a Qumrán un texto que no está conservado.
+### 7.2. Génesis 27:38 — expansión griega
+La LXX incluye antes de la referencia a las lágrimas de Esaú una frase equivalente a «Isaac se llenó de tristeza», ausente del MT y de otros testigos citados por el estudio. La frase se registra como expansión griega; su posible origen (Vorlage, explicación del traductor o expansión de transmisión) no se decide sin aparato crítico completo.
+### 7.3. Génesis 27:39–40 — bendición y antítesis
+La forma de la respuesta a Esaú contiene imágenes de fertilidad/ausencia de fertilidad y servicio/liberación. No armonizar 27:39 con la bendición dada a Jacob: el contraste es parte de la composición. Revisar la sintaxis de מִשְׁמַנֵּי הָאָרֶץ ya señalada en el diagnóstico previo.
+### 7.4. Decisión
+No se modifica el texto principal. Se incorporan 27:29b y 27:38 al aparato de loci prioritarios. La colación de la LXX debe usar edición crítica y no traducción inglesa como sustituto del texto griego.
+
+### Fuentes añadidas
+- Himbaza, «The Ancestors of Genesis and the Exodus Traditions», análisis textual de Génesis 27:28–29 y 27:38: https://www.degruyterbrill.com/document/doi/10.1515/9783111618517-005/pdf
+- Texto hebreo WLC, Génesis 27: https://www.blueletterbible.org/wlc/gen/27/
