@@ -32,3 +32,14 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites
 El título סְרִיס y la designación שַׂר הַטַּבָּחִים tienen amplitud semántica. La narración no aporta datos suficientes para reconstruir con certeza la organización administrativa egipcia.
+
+
+## 6. Cotejo crítico complementario — lote 31–40 (01-01-2027)
+
+### Génesis 39:1 — סְרִיס y שַׂר הַטַּבָּחִים
+Se conserva la traducción funcional «funcionario» para סְרִיס en el contexto cortesano. No debe deducirse una condición física a partir de un título que también puede designar un cargo. שַׂר הַטַּבָּחִים continúa con margen semántico entre jefe de guardia y jefe de ejecutores; no se ha establecido aquí un equivalente administrativo egipcio exacto.
+
+### Génesis 39:7–18 — discurso y atribución
+La negativa de José, la acción de la mujer y las versiones que ella relata deben mantenerse como niveles narrativos diferenciados. Las repeticiones del discurso no son redundancias que deban eliminarse: permiten observar cómo se construye la acusación dentro del relato.
+
+**Estado del capítulo:** análisis lingüístico parcial; no se ha identificado en esta revisión una variante manuscrita concreta que justifique alterar el texto. La colación formal y el examen de versiones antiguas siguen pendientes.
