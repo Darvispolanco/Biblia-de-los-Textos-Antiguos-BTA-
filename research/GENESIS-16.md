@@ -30,7 +30,7 @@ Traducción de trabajo desde el hebreo bíblico. El texto principal sigue provis
 - 16:10 — הַרְבָּה אַרְבֶּה. Infinitivo absoluto más verbo finito intensifica la promesa: «multiplicaré tanto».
 - 16:11 — יִשְׁמָעֵאל. El nombre se relaciona con «Dios escucha»; el juego verbal se explica con la aflicción de Agar.
 - 16:12 — פֶּרֶא אָדָם. «Asno salvaje entre los seres humanos» es imagen de independencia y vida no domesticada; la descripción no debe convertirse en insulto étnico.
-- 16:12 — יָדוֹ בַכֹּל וְיַד כֹּל בּוֹ. La expresión describe conflicto recíproco. «Vivirá enfrentado a todos sus hermanos» traduce la última cláusula de forma contextual.
+- 16:12 — יָדוֹ בַכֹּל וְיַד כֹּל בּוֹ. La expresión describe conflicto recíproco. La expresión final significa habitar «en presencia de/frente a» sus hermanos; no exige por sí sola hostilidad. La lectura de trabajo se corrigió a «habitará en presencia de todos sus hermanos», evitando introducir antagonismo no marcado.
 - 16:13 — אֵל רֳאִי. Puede entenderse como «Dios que me ve» o «Dios de la visión». La traducción conserva el nombre transliterado y explica las opciones.
 - 16:13 — הֲגַם הֲלֹם רָאִיתִי. La frase es sintácticamente difícil; «¿Acaso he visto aquí al que me ve y he seguido con vida?» es una propuesta provisional.
 - 16:14 — בְּאֵר לַחַי רֹאִי. El nombre del pozo contiene un juego relacionado con vida y visión. Se translitera para no imponer una etimología única.
