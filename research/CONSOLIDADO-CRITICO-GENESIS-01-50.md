@@ -46,7 +46,7 @@ Los puntos siguientes son hallazgos de trabajo, no una lista de variantes ya res
 | Capítulo | Loci y problemas que deben permanecer en el expediente maestro |
 |---|---|
 | Génesis 1 | 1:1 בְּרֵאשִׁית: sintaxis y vocalización debatidas; 1:2 רוּחַ: «espíritu/viento», cuestión semántica, no variante manuscrita demostrada; תֹהוּ וָבֹהוּ, pareja léxica difícil; 1:9 MT/SP/4QGenᵇ מקום frente a 4QGenh¹ מקוה y LXX συναγωγήν; cláusula adicional parcialmente conservada/reconstruida en 4QGenᵏ; 1:26 plural morfológico que debe conservarse sin insertar doctrina en el versículo. |
-| Génesis 2 | 2:2 «séptimo día» MT/4QGenᵏ frente a «sexto día» SP/LXX/Peshitta; 2:6 אֵד incierto; 2:18 עֵזֶר כְּנֶגְדּוֹ; 2:19 secuencia narrativa; 2:21 צֵלָע «costado/lado»; 2:22 בָּנָה «construyó». |
+| Génesis 2 | 2:2 «séptimo día» MT y tradición targúmica/vulgata consultada frente a «sexto día» SP/LXX/Peshitta; 4QGenᵏ cubre fragmentariamente 2:1–3, pero no se ha verificado que conserve las letras decisivas del numeral; 2:6 אֵד incierto; 2:18 עֵזֶר כְּנֶגְדּוֹ; 2:19 secuencia narrativa; 2:21 צֵלָע «costado/lado»; 2:22 בָּנָה «construyó». |
 | Génesis 3 | 3:8 לְרוּחַ הַיּוֹם, expresión temporal/meteorológica difícil; 3:15 זֶרַע colectivo y שׁוּף de sentido incierto; no introducir una identificación teológica individual como si estuviera codificada inequívocamente en la forma hebrea. |
 | Génesis 4 | 4:7 sintaxis de חַטָּאת y רֹבֵץ; 4:8 MT omite la frase «vamos al campo» que aparece en SP/LXX; no atribuirla a 4QGenᵇ; 4:26 הוּחַל לִקְרֹא admite interpretaciones. |
 | Génesis 5 | Cómputos genealógicos MT/SP/LXX divergen en edades y sumas; las tablas actualmente registradas proceden de Steinmann y no equivalen a colación independiente de cada testigo; variantes internas de LXX pendientes. |
@@ -164,3 +164,22 @@ Los porcentajes de expedientes creados no deben confundirse con porcentajes de r
 - `research/GENESIS-02-06-18-21-22-EXPEDIENTE-LINGUISTICO.md` — loci lingüísticos de Génesis 2.
 - `research/GENESIS-03-08-15-EXPEDIENTE-CRITICO-LINGUISTICO.md` — Génesis 3:8 y 3:15.
 - `research/GENESIS-4.md` a `research/GENESIS-50.md` — expedientes individuales de capítulo, según su nomenclatura en el repositorio.
+
+
+## 11. Actualización del cotejo documental — Génesis 1:9 y 2:2 (01-01-2027)
+
+La consulta de los registros oficiales de la Israel Antiquities Authority permitió identificar 4QGenʰ¹ (4Q8) como fragmento de Génesis 1:8–10, hebreo en escritura cuadrada sobre pergamino, procedente de la cueva 4 de Qumrán. La ficha remite a Davila, DJD XII, pp. 61–64, y ofrece fotografías. Hutzli y estudios de crítica textual registran en el fragmento la lectura מקוה en Gn 1:9, frente a מקום en MT/SP/4QGenᵇ, y la correspondencia con συναγωγή de LXX. La evidencia es fragmentaria y no decide por sí sola cuál lectura es más antigua.
+
+Se localizó además el registro fotográfico oficial B-362097 de 4QGenᵏ (4Q10): imagen infrarroja del recto, tomada en julio de 2012 por Shai Halevi, placa 393, fragmento 6. El manuscrito contiene material de Gn 1:9 y 2:1–3, entre otros loci. Para Gn 1:9 se mantiene la lectura parcial ותרא היב[שה y la reconstrucción de la cláusula de cumplimiento separada de la transcripción visible.
+
+**Corrección importante en Gn 2:2:** se retira del argumento la afirmación de que 4QGenᵏ confirma físicamente «séptimo». Que el manuscrito cubra Gn 2:1–3 no demuestra que conserve el numeral que distingue «sexto» de «séptimo». La imagen oficial está localizada, pero se requiere cotejar la lámina DJD XII y transcribir las letras visibles antes de atribuirle una lectura decisiva. Una transcripción digital secundaria que imprime «séptimo» no basta para esa conclusión.
+
+También se documentó que la tradición samaritana no debe describirse como absolutamente uniforme: Stefan Schorch registra un manuscrito del Tárgum samaritano con «séptimo», indicio de una Vorlage hebrea correspondiente en una rama de transmisión. La lectura «sexto» del SP/LXX/Peshitta puede tener motivación armonizadora, pero Emanuel Tov advierte que no puede decidirse sin más si la LXX tradujo una Vorlage הששי o si la variante surgió por armonización exegética.
+
+Fuentes oficiales y académicas:
+- https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q8-2?locale=en_US
+- https://www.deadseascrolls.org.il/explore-the-archive/image/B-362097
+- https://api-thoth-arch.lib.cam.ac.uk/server/api/core/bitstreams/dd991427-8e4c-4cda-9c1d-555b68046989/content
+- https://doi.org/10.1628/978-3-16-161641-9
+
+**Estado:** mejora documental y corrección de una inferencia anterior; no se cierra ninguno de los dos loci ni se modifica la traducción publicada.
