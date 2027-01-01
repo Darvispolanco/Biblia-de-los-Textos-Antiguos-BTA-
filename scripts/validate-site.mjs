@@ -381,7 +381,7 @@ for (let chapter = 1; chapter <= 50; chapter++) {
   assert.ok(page.includes('class="chapter-navigation"'), `Génesis ${chapter}: falta navegación`);
   if (chapter > 1) assert.ok(page.includes(`href="genesis-${chapter - 1}.html"`), `Génesis ${chapter}: falta capítulo anterior`);
   if (chapter < 50) assert.ok(page.includes(`href="genesis-${chapter + 1}.html"`), `Génesis ${chapter}: falta capítulo siguiente`);
-  else assert.ok(page.includes('aria-disabled="true"'), "Génesis 50: el botón siguiente debe estar deshabilitado");
+  else assert.ok(page.includes('href="exodo-1.html"'), "Génesis 50 debe enlazar con Éxodo 1");
   genesisTotalVerses += verseNumbers.length;
   genesisTotalSections += headings.length;
 }
