@@ -63,6 +63,32 @@
 | 49 | Publicado · 1.0 | [Génesis 49](../genesis-49.html) |
 | 50 | Publicado · 1.0 | [Génesis 50](../genesis-50.html) |
 
+
+## Auditoría crítica por lotes — 1 de enero de 2027
+
+Se revisaron los 50 expedientes de capítulo en diez lotes consecutivos. Esta auditoría consolidó los loci ya identificados, corrigió inconsistencias y documentó los límites de los testigos. **No equivale a colación exhaustiva ni cierra capítulos**: el estado formal sigue siendo 0/50 capítulos con cotejo crítico integral aprobado y 0/50 con revisión lingüística integral aprobada.
+
+| Lote | Capítulos | Expediente |
+|---:|---:|---|
+| 01 | 1–5 | [Cotejo crítico](GENESIS-01-05-COTEJO-CRITICO-LOTE-01.md) |
+| 02 | 6–10 | [Cotejo crítico](GENESIS-06-10-COTEJO-CRITICO-LOTE-02.md) |
+| 03 | 11–15 | [Cotejo crítico](GENESIS-11-15-COTEJO-CRITICO-LOTE-03.md) |
+| 04 | 16–20 | [Cotejo crítico](GENESIS-16-20-COTEJO-CRITICO-LOTE-04.md) |
+| 05 | 21–25 | [Cotejo crítico](GENESIS-21-25-COTEJO-CRITICO-LOTE-05.md) |
+| 06 | 26–30 | [Cotejo crítico](GENESIS-26-30-COTEJO-CRITICO-LOTE-06.md) |
+| 07 | 31–35 | [Cotejo crítico](GENESIS-31-35-COTEJO-CRITICO-LOTE-07.md) |
+| 08 | 36–40 | [Cotejo crítico](GENESIS-36-40-COTEJO-CRITICO-LOTE-08.md) |
+| 09 | 41–45 | [Cotejo crítico](GENESIS-41-45-COTEJO-CRITICO-LOTE-09.md) |
+| 10 | 46–50 | [Cotejo crítico](GENESIS-46-50-COTEJO-CRITICO-LOTE-10.md) |
+
+### Correcciones aplicadas durante esta auditoría
+- Génesis 5: corregida en la tabla comparativa la edad samaritana de Lamec: 63 → 53 (53 + 600 = 653).
+- Génesis 16:12: el expediente ahora coincide con el texto «habitará en presencia de todos sus hermanos», evitando inferir hostilidad.
+- Génesis 18:10: corregido el texto publicado a «por este tiempo el año que viene», conservando el marco temporal anual del contexto.
+
+### Regla de cierre
+La publicación 1.0 de los capítulos no equivale a aprobación crítica. El cierre exige cotejo completo con ediciones críticas identificadas, cobertura real de Qumrán verificada en DJD/fotografías, revisión lingüística de todos los versículos, aplicación de correcciones, validación técnica y dictamen humano independiente.
+
 ## Criterios para marcar un capítulo como borrador público
 
 - Texto completo con todos los versículos del capítulo.
