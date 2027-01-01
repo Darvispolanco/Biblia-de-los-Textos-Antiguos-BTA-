@@ -27,14 +27,14 @@
 | Génesis 10 | Cotejo parcial (10:4, 10:24); variantes Dodanim/Rodanim y Cainán LXX | Revisión lingüística parcial (10:11, 10:21); resto pendiente | MT, LXX, Targum, 1 Crónicas 1:7; verificar SP y Göttingen | Pendiente |
 | Génesis 11 | Cotejo parcial: 11:10–26 (MT/SP/LXX), Cainán LXX; 11:31–32 (MT/SP/LXX y 4Q252 indirecto); colación integral pendiente | Revisión parcial: 11:1–9, 11:26, 11:28–32; resto pendiente | Tov 2013; Steinmann 2021; Hendel 1998; 4Q252 pendiente de DJD XXII | Pendiente |
 | Génesis 12 | Cotejo parcial: 12:6, 12:10–11; 4Q8b paráfrasis de 12:4–5; colación integral pendiente | Revisión parcial: 12:1–3, 12:5–6, 12:10–20; resto pendiente | DJD XII (4Q8b); LXX; SP 12:10; Ad Fontes; estudio de terminología LXX | Pendiente |
-| Génesis 13 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 14 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 15 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 16 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 17 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 18 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 19 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 20 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 13 | Cotejo parcial (13:10; MT/SP/LXX y versiones); colación integral pendiente | Revisión parcial (13:10–14; resto pendiente) | Tanakh.info; Arnold; WLC; edición crítica SP/Göttingen pendiente | Pendiente |
+| Génesis 14 | Cotejo parcial sustantivo (14:22: MT/SP/LXX/Peshitta; 1QApGen como recepción, no copia bíblica) | Revisión parcial (14:18–22; resto pendiente) | SBL Press; estudio redaccional reciente; Horbury; WLC | Pendiente |
+| Génesis 15 | Cotejo textual directo no cerrado; loci interpretativos 15:6 y cronológico 15:13 | Revisión parcial (15:6, 15:13, 15:17; resto pendiente) | Chizkuni como recepción interpretativa; WLC; ediciones críticas pendientes | Pendiente |
+| Génesis 16 | Cotejo parcial (16:12: MT/SP y versiones antiguas) | Revisión parcial (16:12–13; resto pendiente) | Tanakh.info; Rashi como recepción; WLC; aparato SP pendiente | Pendiente |
+| Génesis 17 | Cotejo parcial (8QGen 8Q1 en loci fragmentarios 17:12–15; MT/SP/LXX) | Revisión parcial (17:10–17; resto pendiente) | Textorah; Ad Fontes; Samaritan Torah; DJD y Göttingen pendientes | Pendiente |
+| Génesis 18 | Cotejo directo no cerrado; 18:3 y 18:22 analizados como problemas interpretativos/tradición escribal, no variantes manuscritas demostradas | Revisión parcial (18:3, 18:19, 18:22; resto pendiente) | TorahResource; WLC; ediciones críticas pendientes | Pendiente |
+| Génesis 19 | Cotejo formal pendiente; loci lingüísticos y narrativos 19:5, 19:8, 19:29 identificados | Revisión parcial; capítulo completo pendiente | Arnold; WLC; SP/LXX/Peshitta por cotejar | Pendiente |
+| Génesis 20 | Cotejo parcial (20:16: MT/SP/Onkelos/Peshitta) | Revisión parcial (20:12–13, 20:16; resto pendiente) | Tanakh.info; WLC; edición crítica LXX/SP pendiente | Pendiente |
 | Génesis 21 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 22 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 23 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
