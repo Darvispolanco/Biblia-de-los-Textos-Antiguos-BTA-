@@ -305,3 +305,84 @@ Hutzli distingue las diferencias entre testigos (MT, SP, LXX, siríaco, 4QCommGe
 **Fuente primaria de esta ampliación:** Jürg Hutzli, *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40* (Mohr Siebeck, 2023), pp. 103–106 y 134–136, DOI 10.1628/978-3-16-161641-9. El texto completo abierto fue consultado en formato digital.
 
 **Estado:** ampliación documental de loci seleccionados; no equivale a aparato exhaustivo de los 152 versículos del lote ni a cotejo directo de BHQ, Göttingen, edición crítica mayor del SP o DJD. No se certifica ningún capítulo.
+
+
+## 15. Revisión morfológica versículo por versículo — Génesis 6 (primera pasada)
+
+**Alcance de esta pasada:** los 22 versículos de Génesis 6 se recorren individualmente para identificar formas verbales, construcciones nominales y puntos donde la morfología condiciona la traducción. Esto es una auditoría lingüística inicial sobre la forma hebrea de trabajo; no sustituye la comprobación de cada forma contra una edición diplomática y los aparatos críticos.
+
+| Versículo | Forma o construcción hebrea | Observación morfológica y efecto traductológico |
+|---:|---|---|
+| 6:1 | הֵחֵל … לָרֹב | הֵחֵל es perfecto hifil de חלל en construcción incoativa («comenzó»); לָרֹב es infinitivo constructo de רבה con ל. La frase expresa comienzo del crecimiento demográfico, no una acción puntual aislada. |
+| 6:2 | וַיִּרְאוּ … וַיִּקְחוּ | Dos wayyiqtol qal, tercera persona plural, articulan la secuencia «vieron» y «tomaron». בְּנֵי־הָאֱלֹהִים es una cadena constructa; la morfología no identifica por sí sola a esos «hijos». |
+| 6:3 | יָדוֹן … בְּשַׁגַּם | יָדוֹן es forma rara cuya raíz, conjugación y sentido se discuten; no se debe etiquetar con seguridad como forma regular sin justificarlo. בְּשַׁגַּם admite análisis como conjunción/partícula causal o temporal; ambas decisiones afectan la traducción de la cláusula. |
+| 6:4 | הָיוּ … יָבֹאוּ … וְיָלְדוּ | הָיוּ es perfecto qal de היה; יָבֹאוּ es imperfecto qal plural; וְיָלְדוּ es perfecto qal con waw. La secuencia temporal y la relación entre «hijos de Dios», mujeres y descendencia no deben resolverse añadiendo una genealogía que no aparece. |
+| 6:5 | רַבָּה … כָּל־יֵצֶר … רַק רַע | רַבָּה funciona como predicado/adjetivo («grande/mucha»); יֵצֶר es sustantivo masculino singular constructo con מַחְשְׁבֹת. La acumulación כָּל … רַק intensifica la evaluación; conviene preservar su alcance totalizador. |
+| 6:6 | וַיִּנָּחֶם … וַיִּתְעַצֵּב | Dos wayyiqtol: נחם en nifal y עצב en hitpael. El segundo expresa dolor/aflicción; no debe reducirse el primero a un simple cambio de opinión moderno ni eliminar el paralelismo emocional del relato. |
+| 6:7 | אֶמְחֶה … בָּרָאתִי | אֶמְחֶה es imperfecto qal primera persona singular («borraré»); בָּרָאתִי es perfecto qal primera persona singular («creé»). La metáfora de borrar se conserva; no se reemplaza por un tecnicismo de destrucción. |
+| 6:8 | מָצָא | Perfecto qal tercera persona masculina singular de מצא («halló/encontró»). La construcción de favor «en los ojos de YHWH» es idiomática y no exige traducirla como visión física. |
+| 6:9 | תֹּלְדֹת … צַדִּיק … תָּמִים … הִתְהַלֶּךְ | תֹּלְדֹת es plural de תּוֹלְדָה; צַדִּיק y תָּמִים son adjetivos predicativos/atributivos. הִתְהַלֶּךְ es hitpael perfecto de הלך, con valor habitual o caracterizador en el contexto («anduvo/caminó»). תָּמִים no equivale automáticamente a impecabilidad absoluta. |
+| 6:10 | וַיּוֹלֶד … שְׁלֹשָׁה | וַיּוֹלֶד es wayyiqtol hifil de ילד, «engendró». שְׁלֹשָׁה concuerda con el sustantivo masculino בָּנִים según la forma hebrea. |
+| 6:11 | נִשְׁחָתָה … וַתִּמָּלֵא | נִשְׁחָתָה es nifal perfecto femenino singular de שחת; וַתִּמָּלֵא es wayyiqtol nifal femenino singular de מלא. La concordancia femenina remite a אֶרֶץ, «tierra». חָמָס es sustantivo, no verbo: violencia/daño opresivo. |
+| 6:12 | וַיַּרְא … נִשְׁחָתָה … הִשְׁחִית | וַיַּרְא es wayyiqtol qal; נִשְׁחָתָה, nifal; הִשְׁחִית, hifil. La alternancia de nifal e hifil permite distinguir «estar corrompida» de «corromper»; no conviene aplanar la repetición. |
+| 6:13 | קֵץ … בָּא … מַשְׁחִיתָם | קֵץ es sustantivo; בָּא es participio qal masculino singular usado predicativamente («ha llegado»). מַשְׁחִיתָם es participio hifil con sufijo de tercera persona plural («voy a destruirlos/estoy por destruirlos»), cuyo valor aspectual debe expresarse sin convertirlo en un pasado consumado. |
+| 6:14 | עֲשֵׂה … קִנִּים … וְכָפַרְתָּ | עֲשֵׂה es imperativo qal masculino singular de עשה; קִנִּים es plural de קֵן («compartimentos/nidos»); וְכָפַרְתָּ es perfecto qal segunda persona masculina singular con waw, en secuencia de instrucciones, de כפר. El sentido de «recubrir» se determina por el objeto y el contexto, no por una identificación química. |
+| 6:15 | שְׁלֹשׁ מֵאוֹת … חֲמִשִּׁים … שְׁלֹשִׁים | Numerales constructos y sustantivos de medida. Las dimensiones se conservan en codos; la morfología numérica no determina una equivalencia métrica moderna única. |
+| 6:16 | צֹהַר … תְּכַלֶּנָּה … תָּשִׂים | צֹהַר es sustantivo de sentido discutido; תְּכַלֶּנָּה se analiza como forma verbal con sufijo femenino plural/objeto según la segmentación adoptada; תָּשִׂים es imperfecto qal segunda persona masculina singular. La sintaxis de la abertura y su ubicación exige revisar la segmentación antes de fijar una traducción arquitectónica. |
+| 6:17 | מֵבִיא … מַבּוּל … לְשַׁחֵת | מֵבִיא es participio hifil de בוא («traer»); מַבּוּל es sustantivo; לְשַׁחֵת es infinitivo constructo hifil de שחת con ל, expresando finalidad/resultado. No se debe confundir el participio con un pasado simple. |
+| 6:18 | וַהֲקִמֹתִי … תָּבֹא … תֵּצֵא | וַהֲקִמֹתִי es forma de הֵקִים, hifil perfecto primera persona singular con waw; תָּבֹא y תֵּצֵא son imperfectos qal segunda persona femenina singular dirigidos a Noé/arca según el referente discursivo. בְּרִית es sustantivo «pacto». |
+| 6:19 | תָּבִיא … לְהַחֲיוֹת | תָּבִיא es imperfecto hifil segunda persona masculina singular de בוא («harás entrar/traerás»); לְהַחֲיוֹת es infinitivo hifil de חיה («mantener con vida»). La finalidad de preservar la vida está expresada por la forma verbal, no añadida por interpretación. |
+| 6:20 | יָבֹאוּ … לְהַחֲיוֹת | יָבֹאוּ es imperfecto qal tercera persona plural; el sujeto gramatical son los animales enumerados. La repetición de las clases zoológicas organiza la frase y no equivale a una clasificación científica moderna. |
+| 6:21 | קַח … אָסַפְתָּ | קַח es imperativo qal masculino singular de לקח; אָסַפְתָּ es perfecto qal segunda persona masculina singular de אסף, en secuencia de mandato. מַאֲכָל es sustantivo colectivo/abstracto de alimento; se mantiene la orden de almacenar provisiones. |
+| 6:22 | וַיַּעַשׂ … צִוָּה | וַיַּעַשׂ es wayyiqtol qal tercera persona masculina singular; צִוָּה es perfecto piel tercera persona masculina singular de צוה. La repetición «todo… así lo hizo» cierra la sección y no debe resumirse eliminando la correspondencia entre mandato y ejecución. |
+
+### Resultado provisional de Génesis 6
+
+- Recorrido morfológico individual: 22/22 versículos.
+- Loci que requieren consulta especializada adicional por ambigüedad de forma/segmentación: 6:3, 6:4, 6:13, 6:16 y 6:18.
+- Cotejo de variantes manuscritas completo: no.
+- Revisión lingüística definitiva aprobada: no.
+- Cambios al texto público: ninguno en esta pasada.
+
+## 16. Revisión morfológica versículo por versículo — Génesis 7 (primera pasada)
+
+| Versículo | Forma o construcción hebrea | Observación morfológica y efecto traductológico |
+|---:|---|---|
+| 7:1 | בֹּא … רָאִיתִי … צַדִּיק | בֹּא es imperativo qal masculino singular; רָאִיתִי es perfecto qal primera persona singular; צַדִּיק es adjetivo/sustantivo predicativo. La orden «entra» y la evaluación «te he visto justo» mantienen sus formas y sujetos. |
+| 7:2 | טָהוֹר … לֹא טְהֹרָה … שִׁבְעָה שִׁבְעָה | טָהוֹר es adjetivo masculino singular; טְהֹרָה, femenino singular en concordancia con חַיָּה. La repetición numeral tiene valor distributivo; «parejas» es explicitación contextual, no sustantivo presente en hebreo. |
+| 7:3 | גַּם מֵעוֹף הַשָּׁמַיִם … לְחַיּוֹת זֶרַע | מֵעוֹף es partitivo («también de las aves»); לְחַיּוֹת es infinitivo piel de חיה con ל, con sentido de conservar/ mantener vivo; זֶרַע es sustantivo colectivo («descendencia/semilla»). |
+| 7:4 | מַמְטִיר … וּמָחִיתִי | מַמְטִיר es participio hifil de מטר («hacer llover»); וּמָחִיתִי es perfecto qal primera persona singular de מחה en secuencia prospectiva. Se conserva la duración de cuarenta días y noches. |
+| 7:5 | וַיַּעַשׂ … צִוָּה | Wayyiqtol qal de עשה seguido de perfecto piel de צוה; repite la fórmula de cumplimiento de 6:22 y vincula ambas instrucciones. |
+| 7:6 | בֶּן־שֵׁשׁ מֵאוֹת שָׁנָה | Construcción de edad con בֶּן y numeral; שָׁנָה aparece en singular tras la cifra. La edad de Noé se expresa como dato cronológico, sin convertirla en cifra simbólica. |
+| 7:7 | וַיָּבֹא … מִפְּנֵי מֵי הַמַּבּוּל | וַיָּבֹא es wayyiqtol qal de בוא; מִפְּנֵי es locución preposicional causal («a causa de/por»). El motivo de la entrada se conserva sin alterar el orden narrativo. |
+| 7:8 | הַטְּהוֹרָה … אֲשֶׁר אֵינֶנָּה טְהֹרָה | Participios/adjetivos sustantivados y cláusula relativa negativa; la forma femenina concuerda con חַיָּה. La oposición de categorías no autoriza insertar listas legales posteriores. |
+| 7:9 | שְׁנַיִם שְׁנַיִם … זָכָר וּנְקֵבָה | Repetición distributiva de numeral y pareja nominal «macho y hembra». El verbo בָּאוּ es perfecto qal plural: los animales entraron. |
+| 7:10 | וַיְהִי … מִקֵּץ שִׁבְעַת יָמִים | וַיְהִי es wayyiqtol qal de היה; מִקֵּץ introduce un límite temporal («al cabo de»); שִׁבְעַת es numeral en estado constructo. |
+| 7:11 | נִבְקְעוּ … נִפְתָּחוּ | Ambos son perfectos nifal tercera persona plural: «se abrieron/fueron abiertas». El paralelismo presenta dos fuentes de irrupción; no conviene convertir la voz pasiva en una agencia no expresada. |
+| 7:12 | וַיְהִי הַגֶּשֶׁם … אַרְבָּעִים יוֹם | Fórmula narrativa וַיְהִי más sustantivo definido; la duración se expresa mediante numeral y unidad temporal. La lluvia y su duración se mantienen explícitas. |
+| 7:13 | בְּעֶצֶם הַיּוֹם הַזֶּה | Locución temporal enfática («en ese mismo día»); עֶצֶם intensifica la referencia deíctica. No se debe traducir como referencia anatómica. |
+| 7:14 | לְמִינֵהוּ … לְמִינֵהֶם | Sustantivo מִין con sufijo de tercera persona masculina singular/plural y ל de clasificación («según su especie»). El sufijo concuerda con los referentes enumerados. |
+| 7:15 | רוּחַ חַיִּים | Cadena nominal «aliento/espíritu de vida»; חַיִּים tiene forma plural morfológica con valor abstracto. La frase describe a los seres que tienen aliento vital, no una taxonomía. |
+| 7:16 | הַבָּאִים … וַיִּסְגֹּר | הַבָּאִים es participio qal masculino plural sustantivado («los que entraban»); וַיִּסְגֹּר es wayyiqtol qal tercera persona masculina singular. El sujeto expreso del cierre es YHWH. בַּעֲדוֹ conserva una dificultad preposicional que no debe ocultarse. |
+| 7:17 | וַיִּרְבּוּ … וַיִּשְׂאוּ | Dos wayyiqtol qal plural: aumentar y elevar/llevar. La progresión de las aguas se expresa por acciones sucesivas. |
+| 7:18 | וַיִּגְבְּרוּ … וַיִּרְבּוּ | Wayyiqtol qal plural de גבר y רבה. La raíz גבר expresa prevalecer/fortalecerse; no es idéntica a «subir» en todos los contextos. |
+| 7:19 | וַיִּגְבְּרוּ … וַיְכֻסּוּ | Wayyiqtol qal plural seguido de forma pual/forma pasiva de כסה, según vocalización y análisis; las montañas quedan cubiertas. Debe verificarse la forma exacta y su vocalización en la edición base antes de fijar etiqueta morfológica final. |
+| 7:20 | גָּבְרוּ … וַיְכֻסּוּ | גָּבְרוּ es perfecto qal plural; וַיְכֻסּוּ es wayyiqtol pasivo plural. La repetición de la raíz גבר refuerza la altura/prevalencia de las aguas. |
+| 7:21 | וַיִּגְוַע … הָרֹמֵשׂ | וַיִּגְוַע es wayyiqtol qal singular; הָרֹמֵשׂ es participio qal masculino singular sustantivado/colectivo («lo que se mueve/repta»). La enumeración conserva sus categorías propias. |
+| 7:22 | נִשְׁמַת רוּחַ חַיִּים | Cadena constructa de sustantivos: «aliento de espíritu/vida». נִשְׁמַת es forma constructa de נְשָׁמָה; no debe confundirse con el verbo נשם. La acumulación léxica se conserva. |
+| 7:23 | וַיִּמַח … וַיִּשָּׁאֶר | וַיִּמַח es wayyiqtol qal de מחה («borró»); וַיִּשָּׁאֶר es nifal de שאר («quedó/sobrevivió»). La oposición verbal distingue la eliminación de unos y la permanencia de Noé y quienes estaban con él. |
+| 7:24 | וַיִּגְבְּרוּ … חֲמִשִּׁים וּמְאַת יוֹם | Wayyiqtol qal plural de גבר más expresión numeral de duración. La cifra se mantiene según el texto transmitido, sin armonizarla con otros cómputos. |
+
+### Resultado provisional de Génesis 7
+
+- Recorrido morfológico individual: 24/24 versículos.
+- Loci que requieren comprobación especializada de forma/segmentación: 7:19, además del alcance sintáctico de 7:16 y la distribución numeral de 7:2–3.
+- Cotejo de variantes manuscritas completo: no.
+- Revisión lingüística definitiva aprobada: no.
+- Cambios al texto público: ninguno en esta pasada.
+
+## 17. Fuentes y alcance de la revisión morfológica
+
+La lectura morfológica anterior se formula sobre el texto hebreo de trabajo y debe contrastarse en la siguiente pasada con una edición diplomática identificada, léxicos y gramáticas de hebreo bíblico. La documentación de variantes del diluvio se contrasta con Jürg Hutzli, *The Origins of P* (Mohr Siebeck, 2023), pp. 103–107. Hutzli distingue explícitamente las diferencias entre testigos de las hipótesis sobre capas literarias; por ejemplo, su discusión de Génesis 8:6–7 clasifica el envío del cuervo como problema de atribución literaria debatida, no como variante manuscrita por sí misma. También analiza 9:1 y 9:7 como diferencias textuales específicas, sin que la hipótesis redaccional convierta automáticamente esas diferencias en lecturas manuscritas.
+
+**Control de honestidad:** esta pasada cubre morfología de 46/152 versículos (Génesis 6–7), no los 152. No se declara que cada forma haya sido aún verificada contra BHQ, Göttingen y la edición crítica mayor del SP. Las formas con análisis dudoso quedan marcadas para una segunda comprobación y no se presentan como dictamen definitivo.
