@@ -411,3 +411,31 @@ El expediente, sección 37, compara las fechas de 7:11 y 8:4–5,13–14 entre M
 ### Ampliación — Génesis 11
 
 El expediente del lote 11–15, sección 9, registra el contraste adicional de 11:1–2, 8–9 y 32. Se distinguen las lecturas paralelas accesibles de la colación directa de las ediciones críticas. No se certifica el capítulo ni se modifica el texto publicado. Sigue pendiente la comprobación del aparato de Göttingen y de los demás testigos pertinentes.
+
+
+## Revisión final de Génesis 1–10 — auditoría de consistencia y puertas de cierre
+
+**Actualización: 1 de enero de 2027.** Se inició la última revisión editorial de los capítulos 1–10 sobre las páginas publicadas y sus expedientes individuales. Esta pasada no se declara como colación definitiva: la inspección confirmó que varios expedientes todavía contienen decisiones provisionales y que la consulta directa de los aparatos críticos y la revisión humana externa no están acreditadas.
+
+### Corrección aplicada
+- **Génesis 3:15:** la página publicada ya expresa el sujeto como «La descendencia de ella te herirá en la cabeza». Se sincronizó el expediente `research/GENESIS-3.md`, retirando una nota obsoleta que aún hablaba de «Esta» como lectura provisional. La corrección evita una ambigüedad referencial en español y no fuerza una interpretación mesiánica en el texto traducido.
+
+### Hallazgos que siguen bloqueando la aprobación
+- **Génesis 1:** la relación sintáctica de בְּרֵאשִׁית y la cláusula de 1:1–2 sigue abierta; el expediente no contiene todavía aparato versículo por versículo completo.
+- **Génesis 2:** 2:2 («séptimo/sexto») requiere cerrar la evaluación de BHQ, SP y Göttingen; además, 2:6 y 2:18 mantienen decisiones léxicas discutidas.
+- **Génesis 3:** 3:8 y 3:15 mantienen cuestiones semánticas que deben quedar justificadas con análisis lingüístico y testigos pertinentes.
+- **Génesis 4:** 4:8 y 4:15 conservan diferencias antiguas cuya historia de transmisión no está resuelta; 4QGenᵇ no debe citarse como testigo de la invitación ausente.
+- **Génesis 5:** falta la transcripción comparativa completa y comprobada de las cifras de MT, LXX y SP, patriarca por patriarca.
+- **Génesis 6:** יָדוֹן, צֹהַר y otros términos continúan provisionales; falta completar el cotejo de los testigos que realmente cubren cada locus.
+- **Génesis 7:** las lecturas de nombres divinos, numerales y cronología requieren cerrar la comprobación de los aparatos y distinguir informes secundarios de inspección primaria.
+- **Génesis 8–9:** los propios expedientes reconocen que falta cotejo documentado de LXX, SP y fragmentos de Qumrán pertinentes.
+- **Génesis 10:** 10:24 y otros loci requieren completar la colación de las genealogías y la verificación directa de la lectura samaritana; no se atribuyen variantes a testigos sin confirmación.
+
+### Puertas obligatorias antes de declarar definitivo cualquier capítulo
+1. Transcribir y verificar las lecturas relevantes en BHQ Génesis (Abraham Tal), Göttingen Génesis (John William Wevers) y la edición crítica mayor del SP (Stefan Schorch), registrando páginas/loci y siglas de testigos.
+2. Verificar en DJD y/o fotografías publicadas qué fragmentos de Qumrán conservan realmente cada locus; distinguir letras visibles, restauraciones editoriales y lagunas.
+3. Completar la colación de todos los versículos, no solo de variantes ya conocidas; revisar morfología, sintaxis, semántica y consistencia terminológica del capítulo completo.
+4. Aplicar las correcciones al texto publicado y validar recuentos, estructura, navegación y referencias.
+5. Obtener dictamen independiente de especialista humano antes de cambiar el estado a definitivo.
+
+**Estado al cierre de esta actualización:** 0/10 capítulos aprobados como definitivos. Se corrigió una inconsistencia entre el texto publicado y su expediente, pero no se afirma haber terminado la colación integral ni la revisión externa. La primera edición publicada permanece intacta; el trabajo continúa en esta rama de revisión.
