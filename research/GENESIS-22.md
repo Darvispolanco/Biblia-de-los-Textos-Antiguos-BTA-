@@ -52,3 +52,20 @@ Traducción de trabajo desde el hebreo. La forma masorética digital representad
 - Secciones narrativas: 4.
 - Notas: 19.
 - Borrador de trabajo 0.1; requiere colación crítica verso por verso y revisión externa independiente.
+
+## 7. Ampliación del cotejo crítico y lingüístico (01-01-2027)
+
+### 7.1. Génesis 22:2 — יְחִידְךָ
+El término יָחִיד significa «único», «singular» o «único de su clase» según contexto; aquí Isaac no es el único hijo biológico de Abraham, por lo que el sentido contextual se refiere a su condición singular como hijo de Sara/heredero de la promesa. La LXX traduce con ἀγαπητός («amado») y no reproduce literalmente el valor léxico de יָחִיד. Esa diferencia puede ser una elección interpretativa del traductor; no demuestra por sí misma otro texto hebreo. «Tu único» debe conservarse con nota explicativa, evitando introducir «amado» como si fuera el lexema hebreo.
+### 7.2. Génesis 22:2 — אֶרֶץ הַמֹּרִיָּה
+MT conserva «tierra de Moria». La LXX traduce «tierra elevada» en el paralelo consultado. Se debe registrar la diferencia y no asumir automáticamente que la LXX leyó una forma hebrea distinta; se requiere revisar el aparato crítico griego y las propuestas etimológicas del topónimo.
+### 7.3. Génesis 22:13 — איל אחר נאחז בסבך
+La frase describe un carnero atrapado en la espesura por sus cuernos. La interpretación del animal como sustituto en la escena pertenece a la narración; no debe añadirse al texto una explicación doctrinal no expresada en la cláusula.
+### 7.4. Testigos y antigüedad
+La comparación digital de MT y LXX en 22:2 es útil para detectar diferencias, pero no sustituye Göttingen LXX ni una inspección de manuscritos. No se ha identificado aquí un fragmento de Qumrán que preserve directamente los loci tratados; esta limitación no demuestra ausencia absoluta.
+### 7.5. Decisión
+No se modifica el texto principal. 22:2 queda marcado como locus de divergencia léxica entre hebreo y traducción griega; no se declara una variante hebrea sin testimonio material.
+
+### Fuentes añadidas
+- Ad Fontes, Génesis 22:2, MT/LXX/Targum: https://adfonteslibrary.org/genesis-22
+- Texto hebreo WLC, Génesis 22: https://www.blueletterbible.org/wlc/gen/22/
