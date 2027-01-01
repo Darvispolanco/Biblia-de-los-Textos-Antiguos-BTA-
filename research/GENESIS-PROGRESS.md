@@ -386,3 +386,8 @@ Se verificaron las referencias exactas utilizadas por Hendel: LXX de Wevers (Gö
 ### Decimoctava ampliación — Génesis 10:11
 
 Se corrigió «salió hacia Asur» por «salió Asur», tomando אַשּׁוּר como sujeto explícito de יָצָא. El texto hebreo no contiene una preposición de dirección en este punto; LXX y Vulgata también representan a Asur como sujeto. La lectura alternativa —Nimrod sale hacia Asiria— queda documentada, no descartada. Se añadió una nota separada sobre el referente de «la gran ciudad» en 10:12.
+
+
+### Decimonovena ampliación — corrección y validación estructural
+
+Se corrigió un cierre duplicado de la etiqueta <main> en los capítulos 8, 9 y 10. La validación posterior confirmó etiquetas balanceadas en los cinco capítulos y recuentos de 22, 24, 22, 29 y 32 versículos, respectivamente (129 en total). Esta es una comprobación estructural local; no se declara validación visual ni ejecución satisfactoria de Actions.
