@@ -14,7 +14,7 @@ El capítulo 1:1–18 dispone de un expediente separado (`research/DEUTERONOMY-1
 
 **Límite crítico importante:** Stephen Germany, en “The Attestation of the Book-Seam between Numbers and Deuteronomy in the Early Textual Witnesses” (2023), declara que restringe su análisis sinóptico a Números 36:1–13 y Deuteronomio 1:1–18 porque la evidencia de Deuteronomio 1:19–46 es menos pertinente para el estudio de la transición entre libros. Por tanto, ese artículo no puede citarse como si ofreciera una colación de 1:19–46. La sinopsis de Ulrich y las ediciones primarias deberán consultarse por separado antes de atribuir lecturas a manuscritos concretos.
 
-No se registra aquí ninguna variante de Qumrán, del Pentateuco Samaritano o de la Septuaginta como comprobada para un versículo específico. La ausencia de una variante en este expediente no significa que todos los testigos coincidan.
+Se ha ampliado el cotejo y ahora existe una variante documentada en 1:39: MT, SP, Old Greek y 4Q35 conservan formas distintas. El análisis y sus límites están desarrollados en `research/DEUTERONOMY-1-COLLATION.md`. Para los demás versículos de 1:19–46 no se afirma todavía una colación completa con SP, LXX o Qumrán.
 
 ## 2. Segmentación discursiva del lote
 
@@ -102,7 +102,7 @@ La segmentación es de trabajo y no pretende resolver por sí sola la historia d
 | WLC / tradición masorética | Transcripción digital consultada | Cotejar aparato de BHS/BHQ y, cuando sea posible, imagen del folio |
 | Pentateuco Samaritano | No comprobado versículo por versículo en este lote | Consultar edición crítica TAL y registrar variantes exactas |
 | Septuaginta / Old Greek | No cotejada aquí para 1:19–46 | Consultar edición crítica de Göttingen; distinguir Vorlage de técnica de traducción |
-| Qumrán: 1QDeutᵃ, 1QDeutᵇ, 2QDeutᵃ, 4QDeutʰ, 4QpaleoDeutʳ, 11QDeut | Identificadores mencionados en la bibliografía del estudio sobre Deut 1:1–18; cobertura exacta de 1:19–46 no establecida en este expediente | Consultar DJD y Ulrich, registrar solo fragmentos que realmente conserven el pasaje |
+| Qumrán: 1QDeutᵃ, 1QDeutᵇ, 2QDeutᵃ, 4QDeutʰ, 4QpaleoDeutʳ, 11QDeut | 4Q35 (4QDeutʰ) tiene cobertura catalogada en 1:29–33, 1:35–39 y 1:41, 1:43–46; la lectura de 1:39 se discute en la bibliografía especializada. Cobertura y letras exactas de los demás fragmentos aún por comprobar en DJD | Verificar cada fragmento, fotografía y transcripción DJD; no extender lecturas fuera del texto conservado |
 | Peshitta | No cotejada | Consultar edición crítica siríaca y clasificarla como testigo indirecto |
 | Targum Onkelos | No cotejado | Registrar su interpretación sin confundirla con una lectura hebrea |
 
@@ -119,11 +119,15 @@ La segmentación es de trabajo y no pretende resolver por sí sola la historia d
 
 ## 7. Estado editorial de este lote
 
-**Estado:** análisis preliminar completado para 1:19–46; colación crítica completa pendiente; traducción definitiva pendiente; revisión lingüística final pendiente; aprobación editorial pendiente.
+**Estado:** análisis preliminar completado para 1:19–46; variante de 1:39 cotejada en fuentes publicadas; colación crítica completa pendiente; traducción definitiva pendiente; revisión lingüística final pendiente; aprobación editorial pendiente.
 
 Este expediente es un avance de investigación y no constituye autorización para publicar el capítulo. No afirma inspección física de manuscritos ni atribuye lecturas a fragmentos cuya cobertura no se ha verificado. No se ha usado Reina-Valera ni otra traducción española como texto base.
 
-## 8. Fuentes verificables
+## 8. Expediente ampliado
+
+El cotejo de 1:39 y la matriz comparativa del capítulo se documentan en `research/DEUTERONOMY-1-COLLATION.md`. La referencia de Müller y Pakkala (2022) discute la relación entre MT, SP, OG y 4Q35 en 1:39. No se considera que este hallazgo cierre la revisión del versículo ni la del capítulo.
+
+## 9. Fuentes verificables
 
 1. Westminster Leningrad Codex, Deuteronomio 1, transcripción digital: https://www.blueletterbible.org/wlc/deu/1/
 2. Stephen Germany, “The Attestation of the Book-Seam between Numbers and Deuteronomy in the Early Textual Witnesses”, en Christoph Berner, Stephen Germany y Harald Samuel (eds.), *Book-Seams in the Hexateuch II: The Book of Deuteronomy and Its Literary Transitions* (Mohr Siebeck, 2023), pp. 3–18. DOI: https://doi.org/10.1628/978-3-16-160903-9. Vista previa: https://api.pageplace.de/preview/DT0400.9783161609039_A47806109/preview-9783161609039_A47806109.pdf
