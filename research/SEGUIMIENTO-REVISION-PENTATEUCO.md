@@ -15,16 +15,16 @@
 ## Registro por capítulo
 | Capítulo | Estado textual | Estado lingüístico | Fuentes | Estado editorial |
 |---|---|---|---|---|
-| Génesis 1 | Diagnóstico inicial; cotejo formal pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 2 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 3 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 4 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 5 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 6 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 7 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 8 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 9 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 10 | Pendiente | Pendiente | Pendiente | Pendiente |
+| Génesis 1 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 2 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 3 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 4 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 5 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 6 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 7 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 8 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 9 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 10 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 11 | Pendiente | Pendiente | Pendiente | Pendiente |
 | Génesis 12 | Pendiente | Pendiente | Pendiente | Pendiente |
 | Génesis 13 | Pendiente | Pendiente | Pendiente | Pendiente |
