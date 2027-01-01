@@ -30,3 +30,14 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 ## 5. Límites
 
 Este documento registra decisiones y problemas abiertos; no equivale a una colación completa de manuscritos. La traducción se publica en primera edición 1.0.
+
+
+## 6. Cotejo crítico complementario — lote 41–50 (01-01-2027)
+
+### Génesis 42:6–8 — reconocimiento y desconocimiento
+El texto repite deliberadamente la asimetría: José reconoce a sus hermanos, pero ellos no lo reconocen. La causa no se expresa en el versículo y no debe introducirse como dato psicológico o visual. La repetición narrativa forma parte de la tensión del episodio.
+
+### Génesis 42:21–22 — confesión de responsabilidad
+La conversación de los hermanos usa lenguaje de culpa y retribución. Debe conservarse la relación entre la angustia que recuerdan haber visto en José y la conciencia actual de su propia responsabilidad, sin convertir la escena en una explicación jurídica externa.
+
+**Estado:** análisis narrativo y lingüístico parcial; no se ha verificado una variante manuscrita concreta que justifique alterar el texto. Colación integral pendiente.
