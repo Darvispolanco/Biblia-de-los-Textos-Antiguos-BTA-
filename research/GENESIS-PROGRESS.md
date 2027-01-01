@@ -132,3 +132,18 @@ Referencias editoriales verificadas:
 - Göttingen LXX, Génesis (Wevers): https://isdistribution.com/work/septuaginta-vetus-testamentum-graecum-17/
 
 **Estado formal sin cambios:** 0/50 capítulos con colación crítica integral aprobada; 0/50 con revisión lingüística integral aprobada; revisión externa independiente pendiente.
+
+
+## Ampliación filológica documentada — lote 01 (1 de enero de 2027)
+
+Se amplió el expediente de Génesis 1–5 con referencias académicas específicas y clasificación de evidencia para:
+- 1:1: debate morfosintáctico de בְּרֵאשִׁית; no es una variante consonántica. Se registran análisis de Holmstedt (2008, 2022) y la propuesta de Strawn (2022) sobre la vocalización masorética.
+- 1:2: רוּחַ אֱלֹהִים מְרַחֶפֶת queda clasificado como problema semántico-sintáctico, no como variante manuscrita demostrada.
+- 1:9: se separan variante hebrea, retroversión de la LXX y reconstrucción parcial de Qumrán.
+- 2:2: se registra la lectura «sexto» del SP/LXX frente a «séptimo» masorético, y la diversidad interna de la transmisión samaritana documentada por Schorch.
+- 3:15: שׁוּף / τηρέω se clasifica como diferencia de traducción/interpretación, no como Vorlage hebrea distinta demostrada.
+- 4:8: se documenta la invitación presente en SP y LXX y ausente en MT, sin insertarla silenciosamente en el texto BTA.
+
+Expediente ampliado: [GENESIS-01-05-COTEJO-CRITICO-LOTE-01.md](GENESIS-01-05-COTEJO-CRITICO-LOTE-01.md).
+
+**Límite y estado:** esta ampliación documental no equivale a colación integral de los 138 versículos. El cotejo directo de BHQ, Göttingen, edición crítica mayor del SP y fragmentos DJD, la revisión lingüística versículo por versículo y la evaluación humana independiente siguen pendientes. Estado formal: 0/50 capítulos aprobados como definitivos.
