@@ -786,3 +786,37 @@ La distribución de las formas es importante: no es correcto describir ambas com
 La evidencia de este apartado procede del análisis publicado de Hutzli, no de una inspección independiente de todos los manuscritos o aparatos citados. El argumento de armonización es una explicación académica probable, no un hecho paleográfico directamente observado. La colación integral de Génesis 6–10 sigue abierta: 0/5 capítulos aprobados como definitivos.
 
 **Fuente:** Jürg Hutzli, *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40* (Mohr Siebeck, 2023), pp. 103–104, DOI 10.1628/978-3-16-161641-9.
+
+
+## 30. Segunda pasada de traducción y filología — Génesis 6:1–22 y 7:1–24
+
+Se realizó una lectura continua de los 46 versículos de Génesis 6–7, contrastando cada cláusula española con la secuencia hebrea disponible y revisando las notas existentes. Este control complementa —no sustituye— el cotejo de variantes con las ediciones críticas.
+
+### Correcciones aplicadas en el texto de trabajo
+
+1. **Génesis 6:12 — בָּשָׂר / דֶּרֶךְ.** Se sustituyó «todo ser viviente había corrompido su conducta» por «toda carne había corrompido su camino». La redacción anterior debilitaba la repetición de בָּשָׂר y convertía דֶּרֶךְ («camino») en una paráfrasis («conducta»). La nueva formulación mantiene la correspondencia léxica con 6:13.
+2. **Génesis 6:13 — קֵץ כָּל־בָּשָׂר בָּא לְפָנָי.** Se sustituyó «He decidido poner fin a todo ser viviente» por «El fin de toda carne ha llegado ante mí». La forma hebrea presenta קֵץ («fin») como sujeto de בָּא («ha llegado») y conserva la imagen לְפָנָי («ante mí»); la versión anterior convertía la cláusula en una decisión volitiva que el versículo no formula literalmente.
+3. **Génesis 6:22 — וַיַּעַשׂ ... כֵּן עָשָׂה.** Se ajustó la oración a «Noé hizo conforme a todo lo que Dios le había ordenado; así lo hizo», para reflejar el paralelismo verbal de la cláusula y no convertirlo en «hizo todo» como objeto añadido.
+4. **Génesis 7:23 — וַיִּמַח אֵת כָּל־הַיְקוּם.** Se retiró «YHWH» como sujeto explícito. El verbo está en tercera persona singular, pero el nombre divino no aparece en esta cláusula. El texto de trabajo queda: «Borró todo lo que existía sobre la superficie del suelo…». El sujeto se deja implícito, como en el hebreo.
+
+### Control continuo por versículo
+
+- **Génesis 6:1–4:** se revisaron la construcción temporal inicial, la repetición «hijos de los seres humanos / hijas», la expresión בְּנֵי־הָאֱלֹהִים, טֹבֹת, el verbo raro יָדוֹן, בְּשַׁגַּם, נְפִלִים y la forma וְיָלְדוּ. Las decisiones de 6:3–4 siguen provisionales; las propuestas de Jang sobre los términos difíciles son hipótesis filológicas y no lecturas manuscritas.
+- **Génesis 6:5–8:** se comprobó la cadena de cuantificadores en 6:5, la construcción antropopática de 6:6, el alcance de la enumeración en 6:7 y la fórmula breve חֵן en 6:8. No se detectó en esta pasada motivo suficiente para cambiar el texto español.
+- **Génesis 6:9–13:** se revisaron תּוֹלְדֹת, צַדִּיק תָּמִים, הִתְהַלֶּךְ, las repeticiones de שָׁחַת, חָמָס y קֵץ כָּל־בָּשָׂר. Se aplicaron las correcciones de 6:12–13 descritas arriba.
+- **Génesis 6:14–18:** se comprobaron גֹפֶר, כֹּפֶר, קִנִּים, צֹהַר, la medida de un codo, מַבּוּל y בְּרִית. «Madera de gopher» y «abertura para la luz» permanecen como soluciones provisionales; no se asigna una especie botánica ni una estructura arquitectónica segura.
+- **Génesis 6:19–22:** se revisaron las expresiones distributivas שְׁנַיִם מִכֹּל, לְמִינֵהוּ, la secuencia de especies y la repetición final de וַיַּעַשׂ. Se ajustó 6:22; la diferencia entre las instrucciones de 6:19–20 y 7:2–3 no se armoniza.
+- **Génesis 7:1–5:** se revisaron el juicio «justo en esta generación», la repetición שִׁבְעָה שִׁבְעָה, la categoría טָהוֹר, la finalidad לְחַיּוֹת זֶרַע y el plazo de siete días. «Siete parejas» sigue siendo explicitación contextual, no equivalencia morfema por morfema.
+- **Génesis 7:6–10:** se revisaron la edad de Noé, la construcción de causa en 7:7, la enumeración suspendida de 7:8–9 y la llegada de las aguas en 7:10. No se fuerza una armonización de los recuentos de animales.
+- **Génesis 7:11–16:** se revisaron la fecha, las fuentes del abismo, las compuertas de los cielos, la enumeración de 7:13–15 y בַּעֲדוֹ en 7:16. Se mantiene la distinción de fechas de los testigos y no se añade «puerta» en 7:16.
+- **Génesis 7:17–20:** se revisaron la duración del diluvio, las formas de גבר/רבה, la descripción de los montes y la medida de quince codos. La lectura griega de altura en 7:20 permanece en el aparato como variante interpretativa/textual discutida; no se presenta como lectura hebrea de Qumrán.
+- **Génesis 7:21–24:** se revisaron la enumeración de seres, נשמת רוח חיים, la cláusula de 7:23 y el periodo de 150 días. Se corrigió el sujeto añadido en 7:23.
+
+### Límites de esta pasada
+
+- El control cubre la traducción y la filología de los 46 versículos en lectura continua; no significa que cada versículo tenga ya una ficha completa de todos los testigos.
+- No se ha verificado directamente el aparato completo de BHQ, Göttingen, la edición crítica mayor del SP ni las fotografías de Qumrán.
+- Las variantes ya documentadas en el expediente continúan abiertas cuando su decisión depende de esas ediciones.
+- No se certifican los capítulos 6 ni 7; siguen pendientes el cotejo integral de testigos, la revisión externa independiente y la validación final.
+
+**Resultado de este lote de control:** 46/46 versículos leídos en segunda pasada de traducción; 4 correcciones aplicadas (6:12, 6:13, 6:22 y 7:23). Esto no equivale a 2/2 capítulos definitivamente cotejados.
