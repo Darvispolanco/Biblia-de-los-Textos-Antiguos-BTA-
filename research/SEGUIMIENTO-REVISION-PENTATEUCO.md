@@ -45,16 +45,16 @@
 | Génesis 28 | Cotejo manuscrito no cerrado; loci léxicos/sintácticos 28:12–17 identificados | Revisión lingüística parcial; revisión integral pendiente | WLC; SP/LXX y léxicos académicos pendientes | Pendiente |
 | Génesis 29 | Cotejo manuscrito no cerrado; revisión léxica 29:17, 29:25, 29:32–35 | Revisión lingüística parcial; revisión integral pendiente | WLC; SP/LXX/Peshitta/Qumrán por verificar | Pendiente |
 | Génesis 30 | Cotejo manuscrito no cerrado; loci léxicos 30:3, 30:8, 30:11, 30:14 | Revisión lingüística parcial; revisión integral pendiente | WLC; versiones antiguas y léxicos académicos pendientes | Pendiente |
-| Génesis 31 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 32 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 33 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 34 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 35 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 36 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 37 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 38 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 39 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 40 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 31 | Cotejo formal pendiente; loci 31:19, 31:47 y 31:53 identificados | Revisión lingüística parcial; terafim y fórmulas de juramento analizados | WLC; NET; bibliografía de Greenberg citada indirectamente; SP/LXX y Qumrán pendientes | Pendiente |
+| Génesis 32 | Cotejo formal pendiente; numeración 31:55/32:1 aclarada editorialmente | Revisión lingüística parcial; 32:25–30 y el nombre Israel abiertos | WLC; JPS/Sefaria; SP/LXX/Peshitta y Qumrán pendientes | Pendiente |
+| Génesis 33 | Cotejo formal pendiente; marcas extraordinarias 33:4 requieren estudio masorético | Revisión lingüística parcial; 33:18–20 abiertos | WLC; interlineal como apoyo; códices masoréticos y versiones pendientes | Pendiente |
+| Génesis 34 | Cotejo formal pendiente; sin variante manuscrita concreta demostrada en este lote | Revisión semántica parcial; ענה en 34:2 tiene análisis académico divergente | WLC; van Wolde (2002, resumen); Women’s Commentary; colación de testigos pendiente | Pendiente |
+| Génesis 35 | Cotejo formal pendiente; sin variante manuscrita concreta demostrada en este lote | Revisión lingüística parcial; 35:16–18 precisados | WLC; NET; SP/LXX/Qumrán pendientes | Pendiente |
+| Génesis 36 | Cotejo formal pendiente; יֵמִם (36:24) sigue sin resolver | Revisión lingüística/literaria parcial; genealogía y lista de reyes abiertas | WLC; Textorah; versiones antiguas y léxicos académicos pendientes | Pendiente |
+| Génesis 37 | Cotejo formal pendiente; alternancia ismaelitas/madianitas no armonizada | Revisión lingüística parcial; כְּתֹנֶת פַּסִּים sin equivalencia segura | WLC; van Peursen; SP/LXX/Qumrán pendientes | Pendiente |
+| Génesis 38 | Cotejo formal pendiente; loci de vocabulario jurídico-social identificados | Revisión lingüística parcial; יַבֵּם, קְדֵשָׁה y objetos de identificación | WLC; Textorah; USCCB; aparato crítico pendiente | Pendiente |
+| Génesis 39 | Cotejo formal pendiente; no se identificó variante concreta que justifique cambio | Revisión lingüística parcial; títulos cortesanos y discurso narrativo | WLC; análisis de versiones antiguas pendiente | Pendiente |
+| Génesis 40 | Cotejo formal pendiente; no se identificó variante concreta que justifique cambio | Revisión lingüística parcial; fórmulas repetidas y léxico de cestas | WLC; Sefaria; léxicos y versiones antiguas pendientes | Pendiente |
 | Génesis 41 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 42 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 43 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
