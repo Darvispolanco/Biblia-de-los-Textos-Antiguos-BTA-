@@ -386,3 +386,92 @@ Hutzli distingue las diferencias entre testigos (MT, SP, LXX, siríaco, 4QCommGe
 La lectura morfológica anterior se formula sobre el texto hebreo de trabajo y debe contrastarse en la siguiente pasada con una edición diplomática identificada, léxicos y gramáticas de hebreo bíblico. La documentación de variantes del diluvio se contrasta con Jürg Hutzli, *The Origins of P* (Mohr Siebeck, 2023), pp. 103–107. Hutzli distingue explícitamente las diferencias entre testigos de las hipótesis sobre capas literarias; por ejemplo, su discusión de Génesis 8:6–7 clasifica el envío del cuervo como problema de atribución literaria debatida, no como variante manuscrita por sí misma. También analiza 9:1 y 9:7 como diferencias textuales específicas, sin que la hipótesis redaccional convierta automáticamente esas diferencias en lecturas manuscritas.
 
 **Control de honestidad:** esta pasada cubre morfología de 46/152 versículos (Génesis 6–7), no los 152. No se declara que cada forma haya sido aún verificada contra BHQ, Göttingen y la edición crítica mayor del SP. Las formas con análisis dudoso quedan marcadas para una segunda comprobación y no se presentan como dictamen definitivo.
+
+
+## 18. Revisión morfológica versículo por versículo — Génesis 8 (primera pasada)
+
+| Versículo | Forma o construcción hebrea | Observación morfológica y efecto traductológico |
+|---:|---|---|
+| 8:1 | וַיִּזְכֹּר … וַיַּעֲבֵר … וַיָּשֹׁכּוּ | Secuencia de wayyiqtol: qal singular de זכר, hifil singular de עבר y qal plural de שׁכך. La cadena narrativa presenta recuerdo/atención divina, movimiento del viento y descenso de las aguas; no debe traducirse como tres estados simultáneos. |
+| 8:2 | וַיִּסָּכְרוּ … וַיִּכָּלֵא | Wayyiqtol nifal plural de סכר y nifal singular de כלא. Las formas pasivas/intransitivas describen el cierre de las fuentes y la detención de la lluvia; no añaden un agente humano. |
+| 8:3 | וַיָּשֻׁבוּ … וַיַּחְסְרוּ | Wayyiqtol qal plural de שוב y חסר. El retroceso y la disminución se expresan como procesos; la traducción no debe reducir ambos verbos a un solo «bajaron». |
+| 8:4 | וַתָּנַח … בַּחֹדֶשׁ הַשְּׁבִיעִי | וַתָּנַח es wayyiqtol qal femenino singular de נוח, concordando con תֵּבָה («arca»). La fecha se conserva como dato del calendario narrativo. |
+| 8:5 | הָלוֹךְ וְחָסוֹר | Dos formas de infinitivo absoluto/infinitivo de הלך y חסר en construcción de continuidad progresiva. La expresión indica que las aguas seguían disminuyendo; no describe una sola caída repentina. |
+| 8:6 | וַיְהִי … וַיִּפְתַּח | וַיְהִי es wayyiqtol qal; וַיִּפְתַּח, wayyiqtol qal de פתח. La apertura de la ventana es acción puntual dentro de la secuencia temporal. |
+| 8:7 | וַיְשַׁלַּח … וַיֵּצֵא יָצוֹא וָשׁוֹב | וַיְשַׁלַּח es wayyiqtol piel de שלח. יָצוֹא es infinitivo absoluto qal de יצא junto a la forma finita וַיֵּצֵא; וָשׁוֹב se relaciona con שוב y expresa el movimiento de ir/volver. La construcción es iterativa; la lectura griega que entiende que el cuervo no volvió es interpretación de la secuencia, no prueba suficiente de otra Vorlage. |
+| 8:8 | וַיְשַׁלַּח … לִרְאוֹת הֲקַלּוּ | וַיְשַׁלַּח, piel wayyiqtol; לִרְאוֹת, infinitivo constructo qal con ל, de finalidad; הֲקַלּוּ es perfecto qal plural de קלל con interrogación. La paloma se envía para comprobar si las aguas han disminuido. |
+| 8:9 | וְלֹא מָצְאָה … וַתָּשָׁב … וַיִּשְׁלַח | מָצְאָה es perfecto qal femenino singular; וַתָּשָׁב, wayyiqtol qal femenino; וַיִּשְׁלַח, wayyiqtol qal masculino. La concordancia distingue a la paloma del sujeto masculino que la envía. |
+| 8:10 | וַיָּחֶל … וַיֹּסֶף … שַׁלֵּחַ | וַיָּחֶל es wayyiqtol hifil de יחל («esperó»); וַיֹּסֶף es wayyiqtol hifil de יסף («volvió a/añadió»); שַׁלֵּחַ es infinitivo absoluto piel usado con valor enfático/continuativo. La repetición marca un nuevo intervalo y un segundo envío. |
+| 8:11 | וַתָּבֹא … וְהִנֵּה … טָרָף | וַתָּבֹא es wayyiqtol qal femenino singular; הִנֵּה introduce presentación de la escena; טָרָף es participio/adjetivo relacionado con arrancar, con la hoja como objeto descrito. «Hoja arrancada/reciente» debe conservar el matiz sin sobreinterpretar su edad botánica. |
+| 8:12 | וַיִּיָּחֶל … וַיְשַׁלַּח | וַיִּיָּחֶל es wayyiqtol hifil de יחל; וַיְשַׁלַּח es piel wayyiqtol. La secuencia repite la espera y el envío, pero ahora la paloma no regresa. |
+| 8:13 | חָרְבוּ … וַיָּסַר … וַיַּרְא | חָרְבוּ es perfecto qal plural de חרב; וַיָּסַר y וַיַּרְא son wayyiqtol qal. La forma verbal «secarse» y el acto de retirar la cubierta son distintos; el narrador no dice todavía que Noé haya recibido orden de salir. |
+| 8:14 | יָבְשָׁה | Perfecto qal femenino singular de יבש, concordando con הָאָרֶץ. La forma señala que la tierra estaba seca; se mantiene la fecha específica del segundo mes. |
+| 8:15 | וַיְדַבֵּר | Wayyiqtol piel masculino singular de דבר. Introduce una nueva intervención divina y enlaza con el mandato que sigue. |
+| 8:16 | צֵא … אִתְּךָ | צֵא es imperativo qal masculino singular de יצא; אִתְּךָ es preposición עם con sufijo de segunda persona masculina singular. La orden se dirige a Noé y enumera quiénes deben salir con él. |
+| 8:17 | הוֹצֵא … וְשָׁרְצוּ … וּפָרוּ וְרָבוּ | הוֹצֵא es imperativo hifil de יצא («haz salir»); וְשָׁרְצוּ es imperfecto qal plural en contexto jussivo; וּפָרוּ וְרָבוּ son formas perfectas con waw de resultado/continuación. Se conserva la progresión de salir, pulular y multiplicarse. |
+| 8:18 | וַיֵּצֵא | Wayyiqtol qal masculino singular de יצא. Resume la obediencia de Noé antes de enumerar a su familia. |
+| 8:19 | יָצָא … לְמִשְׁפְּחֹתֵיהֶם | יָצָא es perfecto qal masculino singular; לְמִשְׁפְּחֹתֵיהֶם es preposición más plural constructo con sufijo plural. La salida de los animales se ordena por familias/grupos, no por categorías zoológicas modernas. |
+| 8:20 | וַיִּבֶן … וַיַּעַל | Dos wayyiqtol qal: construir y ofrecer/subir. מִזְבֵּחַ es sustantivo; עֹלֹת es plural de עֹלָה. La secuencia conserva construcción del altar y ofrenda. |
+| 8:21 | וַיָּרַח … וַיֹּאמֶר … לֹא אֹסִף | וַיָּרַח y וַיֹּאמֶר son wayyiqtol qal; אֹסִף es imperfecto hifil primera persona singular de יסף. La promesa se formula como decisión futura/continuada; רֵיחַ הַנִּיחֹחַ es una expresión nominal convencional. |
+| 8:22 | זֶרַע … וְקָצִיר … לֹא יִשְׁבֹּתוּ | Los pares nominales ordenan el ciclo agrícola y natural; יִשְׁבֹּתוּ es imperfecto qal plural de שבת. La negación expresa que esos ritmos no cesarán mientras permanezca la tierra. |
+
+### Resultado provisional de Génesis 8
+
+- Recorrido morfológico individual: 22/22 versículos.
+- Puntos de revisión especializada: 8:5 (construcción de infinitivos), 8:7 (iteración y alcance de וָשׁוֹב), 8:10 y 8:12 (formas de יחל/יסף), 8:11 (valor de טָרָף).
+- Cotejo de variantes manuscritas completo: no.
+- Revisión lingüística definitiva aprobada: no.
+- Cambios al texto público: ninguno en esta pasada.
+
+## 19. Revisión morfológica versículo por versículo — Génesis 9 (primera pasada)
+
+| Versículo | Forma o construcción hebrea | Observación morfológica y efecto traductológico |
+|---:|---|---|
+| 9:1 | וַיְבָרֶךְ … פְּרוּ וּרְבוּ | וַיְבָרֶךְ es wayyiqtol piel; פְּרוּ y רְבוּ son imperativos qal masculinos plurales. La bendición y los mandatos se distinguen gramaticalmente. |
+| 9:2 | וּמוֹרַאֲכֶם וְחִתְּכֶם … נִתָּנוּ | מוֹרָא y חִתָּה son sustantivos con sufijo de segunda persona plural; נִתָּנוּ es perfecto nifal tercera persona plural de נתן. La pasiva presenta a los animales como entregados bajo temor/dominio humano. |
+| 9:3 | נָתַתִּי | Perfecto qal primera persona singular de נתן, con valor de concesión establecida («he dado/doy»). No se debe cambiar la forma a una prohibición o mandato. |
+| 9:4 | לֹא תֹאכֵלוּ … בְּנַפְשׁוֹ דָמוֹ | תֹאכֵלוּ es imperfecto qal segunda persona plural bajo לֹא, con valor prohibitivo. בְּנַפְשׁוֹ y דָמוֹ son sustantivos con sufijo masculino singular; la relación sintáctica compacta entre vida y sangre queda abierta a explicación, no a expansión silenciosa. |
+| 9:5 | אֶדְרֹשׁ … מִיַּד … אֶדְרְשֶׁנּוּ | אֶדְרֹשׁ es imperfecto qal primera persona singular; אֶדְרְשֶׁנּוּ incorpora sufijo de objeto tercera persona masculina singular. La repetición de דרש estructura el enunciado de reclamación/exigencia. |
+| 9:6 | שֹׁפֵךְ … יִשָּׁפֵךְ | שֹׁפֵךְ es participio qal masculino singular; יִשָּׁפֵךְ es imperfecto nifal tercera persona masculina singular. La construcción participio + forma pasiva debe preservarse; no especifica por sí sola un procedimiento judicial. |
+| 9:7 | פְּרוּ וּרְבוּ … שִׁרְצוּ … וּרְבוּ | Imperativos qal masculinos plurales. La repetición de רבה en el texto masorético no debe corregirse a רדה por conjetura: la diferencia es textual y la evidencia de LXX debe describirse con precisión. |
+| 9:8 | וַיֹּאמֶר | Wayyiqtol qal masculino singular de אמר; introduce la declaración dirigida a Noé y sus hijos. |
+| 9:9 | וַאֲנִי הִנְנִי מֵקִים | הִנְנִי es partícula deíctica con sufijo de primera persona; מֵקִים es participio hifil masculino singular de קום. La construcción expresa compromiso en curso («yo establezco/estoy estableciendo»), no una acción pasada terminada. |
+| 9:10 | וְאֵת כָּל־נֶפֶשׁ … הַיְצֵאָה | הַיְצֵאָה es participio qal femenino singular de יצא con artículo, concordando con נֶפֶשׁ. La cláusula abarca los seres vivientes que salieron del arca; se mantiene la amplitud del sustantivo נֶפֶשׁ. |
+| 9:11 | וַהֲקִמֹתִי … לֹא יִכָּרֵת | וַהֲקִמֹתִי es forma weqatal/hifil primera persona singular de קום; יִכָּרֵת es imperfecto nifal de כרת. La promesa se formula como pacto y como negación de una futura eliminación por aguas de diluvio. |
+| 9:12 | זֹאת אוֹת־הַבְּרִית … לְדֹרֹת עוֹלָם | זֹאת es demostrativo femenino; אוֹת es sustantivo femenino; הַבְּרִית está en constructo con artículo en el segundo miembro. לְדֹרֹת עוֹלָם expresa duración generacional; no añade por sí sola una fecha final. |
+| 9:13 | נָתַתִּי … וְהָיְתָה | נָתַתִּי es perfecto qal primera persona singular; וְהָיְתָה es weqatal qal tercera persona femenina singular de היה. El arco se presenta como señal establecida y su función se expresa en la cláusula siguiente. |
+| 9:14 | וְהָיָה … וְנִרְאָתָה | וְהָיָה es weqatal qal masculino singular; וְנִרְאָתָה es weqatal nifal femenino singular de ראה. La aparición de la nube y la visibilidad del arco se expresan como secuencia futura/habitual. |
+| 9:15 | וְזָכַרְתִּי … לֹא יִהְיֶה | וְזָכַרְתִּי es weqatal qal primera persona singular de זכר; יִהְיֶה es imperfecto qal de היה. El recuerdo del pacto conduce a la promesa negativa; no implica olvido previo. |
+| 9:16 | וּרְאִיתִיהָ … לִזְכֹּר | וּרְאִיתִיהָ es weqatal qal primera persona singular con sufijo femenino de objeto; לִזְכֹּר es infinitivo constructo qal de זכר con ל. La cláusula expresa finalidad/resultado: mirar la señal y recordar el pacto. |
+| 9:17 | וַיֹּאמֶר | Wayyiqtol qal masculino singular; cierra la declaración del pacto repitiendo el acto de hablar. |
+| 9:18 | הַיֹּצְאִים | Participio qal masculino plural de יצא con artículo; caracteriza a los hijos de Noé como quienes salieron del arca. כְּנַעַן aparece en aposición genealógica, sin función verbal. |
+| 9:19 | נָפְצָה | Perfecto nifal femenino singular de נפץ; el sujeto es כָּל־הָאָרֶץ. La forma pasiva/intransitiva indica dispersión sobre la tierra. |
+| 9:20 | וַיָּחֶל … וַיִּטַּע | וַיָּחֶל es wayyiqtol hifil de חלל/חיל según el análisis léxico adoptado («comenzó»); וַיִּטַּע es wayyiqtol qal de נטע («plantó»). Debe conservarse la secuencia «comenzó… y plantó» sin convertirla en una afirmación de origen agrícola absoluto. |
+| 9:21 | וַיֵּשְׁתְּ … וַיִּשְׁכָּר | Dos wayyiqtol qal masculinos singulares: beber y embriagarse. La segunda forma expresa el resultado/estado posterior y no debe ocultarse. |
+| 9:22 | וַיַּרְא … וַיַּגֵּד | וַיַּרְא es wayyiqtol qal de ראה; וַיַּגֵּד es wayyiqtol hifil de נגד. La acción de ver y la de informar son verbos distintos; el texto no detalla más la conducta de Cam. |
+| 9:23 | וַיִּקַּח … וַיֵּלְכוּ … וַיְכַסּוּ | Wayyiqtol qal de לקח y הלך, seguido de forma piel de כסה. La secuencia plural marca la acción conjunta de Sem y Jafet; la traducción debe conservar la orientación «hacia atrás» expresada por הָאָחוֹר. |
+| 9:24 | וַיִּיקֶץ … וַיֵּדַע | Dos wayyiqtol qal masculinos singulares: despertar y conocer/saber. La segunda acción se refiere a lo que se le había hecho, sin que el verbo por sí mismo nombre todos los detalles. |
+| 9:25 | אָרוּר … עֶבֶד עֲבָדִים | אָרוּר es participio pasivo qal masculino singular de ארר, usado como fórmula de maldición; עֶבֶד עֲבָדִים es construcción intensiva de sustantivo + genitivo plural. El sujeto nombrado en la declaración es Canaán. |
+| 9:26 | בָּרוּךְ … יְהִי | בָּרוּךְ es participio pasivo qal masculino singular de ברך; יְהִי es imperfecto qal/jusivo de היה. La bendición se dirige a YHWH y la relación con Sem se expresa en la segunda cláusula. |
+| 9:27 | יַפְתְּ … וְיִשְׁכֹּן | יַפְתְּ es imperfecto hifil de פתה con juego fónico sobre יֶפֶת; וְיִשְׁכֹּן es imperfecto qal de שכן. La frase contiene un juego de palabras que debe reflejarse en nota sin forzar una etimología del nombre. |
+| 9:28 | וַיְחִי | Wayyiqtol qal masculino singular de חיה; introduce la duración de la vida de Noé después del diluvio. |
+| 9:29 | וַיִּהְיוּ … וַיָּמֹת | Wayyiqtol qal plural de היה y wayyiqtol qal singular de מות. La fórmula final de edad y muerte enlaza con el patrón genealógico anterior. |
+
+### Resultado provisional de Génesis 9
+
+- Recorrido morfológico individual: 29/29 versículos.
+- Puntos de revisión especializada: 9:4–6 (sintaxis de vida/sangre y pasivas), 9:9–16 (formas weqatal y alcance temporal del pacto), 9:20 (análisis de וַיָּחֶל), 9:25–27 (participios y juego de palabras).
+- Cotejo de variantes manuscritas completo: no.
+- Revisión lingüística definitiva aprobada: no.
+- Cambios al texto público: ninguno en esta pasada.
+
+## 20. Balance actualizado de la primera pasada morfológica
+
+- Génesis 6: 22/22 versículos recorridos.
+- Génesis 7: 24/24 versículos recorridos.
+- Génesis 8: 22/22 versículos recorridos.
+- Génesis 9: 29/29 versículos recorridos.
+- Total: 97/152 versículos (63,8 %) con primera pasada morfológica documentada.
+- Pendiente de esta fase: Génesis 10, 32 versículos.
+- Pendiente después de la primera pasada: segunda revisión de formas dudosas, cotejo versículo por versículo con ediciones críticas, verificación de cobertura Qumrán y revisión lingüística integral.
+- Ningún capítulo del lote queda certificado como definitivo.
