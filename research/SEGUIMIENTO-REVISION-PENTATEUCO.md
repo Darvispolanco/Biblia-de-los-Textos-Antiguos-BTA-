@@ -35,26 +35,26 @@
 | Génesis 18 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 19 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 20 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
-| Génesis 21 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 22 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 23 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 24 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 25 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 26 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 27 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 28 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 29 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 30 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 31 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 32 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 33 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 34 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 35 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 36 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 37 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 38 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 39 | Pendiente | Pendiente | Pendiente | Pendiente |
-| Génesis 40 | Pendiente | Pendiente | Pendiente | Pendiente |
+| Génesis 21 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 22 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 23 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 24 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 25 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 26 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 27 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 28 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 29 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 30 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 31 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 32 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 33 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 34 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 35 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 36 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 37 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 38 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 39 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
+| Génesis 40 | Inspección preliminar; cotejo formal pendiente | Pendiente | En identificación | Pendiente |
 | Génesis 41 | Pendiente | Pendiente | Pendiente | Pendiente |
 | Génesis 42 | Pendiente | Pendiente | Pendiente | Pendiente |
 | Génesis 43 | Pendiente | Pendiente | Pendiente | Pendiente |
