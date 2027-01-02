@@ -47,7 +47,7 @@ document.head.appendChild(navStyle);
 const navElement=document.createElement("nav");
 navElement.className="chapter-navigation";
 navElement.setAttribute("aria-label","Navegación entre capítulos");
-function bookChapterLabel(page){const m=page.match(/^(.*)-(\\d+)$/);const book=DATA.books.find(b=>b.slug===m[1]);return (book?book.name:m[1])+" "+m[2];}
+function bookChapterLabel(page){const m=page.match(/^(.*)-(\d+)$/);const book=DATA.books.find(b=>b.slug===m[1]);return (book?book.name:m[1])+" "+m[2];}
 function navLink(page,kind){
  const a=document.createElement("a");a.className="chapter-nav-button "+kind;a.href=page+".html";
  a.textContent=kind==="previous"?"← Capítulo anterior":"Siguiente capítulo →";return a;
