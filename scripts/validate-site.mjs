@@ -443,3 +443,17 @@ assert.ok(acts1.includes("research/ACTS-1-DRAFT.md"), "Hechos 1 debe enlazar su 
 assert.ok(acts1Dossier.includes("SBLGNT") && acts1Dossier.includes("no certificada"), "El expediente debe identificar la base griega y el estado editorial");
 assert.ok(acts1.includes("traducción inicial") && acts1.includes("siguen pendientes"), "Hechos 1 debe mostrar su estado editorial sin certificación");
 console.log("Validación correcta: Hechos 1, 26 versículos numerados, acceso desde la biblioteca, expediente y estado editorial.");
+
+
+// Validación del capítulo 1 de 1 Corintios integrado en la biblioteca.
+const corinthians1 = readFileSync("1-corintios-1.html", "utf8");
+const corinthians1Dossier = readFileSync("research/1CORINTHIANS-1-DRAFT.md", "utf8");
+const corinthians1Verses = [...corinthians1.matchAll(/class="verse"><sup>(\d+)<\/sup>/g)]
+  .map(match => Number(match[1]));
+assert.equal(corinthians1Verses.length, 31, "1 Corintios 1 debe contener 31 versículos");
+assert.ok(corinthians1Verses.every((number, index) => number === index + 1), "1 Corintios 1: numeración incompleta o repetida");
+assert.ok(app.includes('book==="1 Corintios"') && app.includes('window.location.href="1-corintios-1.html"'), "1 Corintios 1 debe estar conectado desde la biblioteca");
+assert.ok(corinthians1.includes("research/1CORINTHIANS-1-DRAFT.md"), "1 Corintios 1 debe enlazar su expediente");
+assert.ok(corinthians1Dossier.includes("SBLGNT") && corinthians1Dossier.includes("no certificada"), "El expediente debe identificar la base griega y el estado editorial");
+assert.ok(corinthians1.includes("traducción inicial") && corinthians1.includes("siguen pendientes"), "1 Corintios 1 debe mostrar su estado editorial sin certificación");
+console.log("Validación correcta: 1 Corintios 1, 31 versículos numerados, acceso desde la biblioteca, expediente y estado editorial.");
