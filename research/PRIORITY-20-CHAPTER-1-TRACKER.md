@@ -17,7 +17,7 @@
 | 7 | 1 Corintios | Griego | `1-corintios-1.html` | `research/1CORINTHIANS-1-DRAFT.md` | Publicado; traducción inicial (31/31 versículos) |
 | 8 | Lucas | Griego | `lucas-1.html` | `research/LUKE-1-DRAFT.md` | Publicado; traducción inicial (80/80 versículos) |
 | 9 | Hebreos | Griego | `hebreos-1.html` | `research/HEBREWS-1-DRAFT.md` | Publicado; traducción inicial (14/14 versículos) |
-| 10 | Isaías | Hebreo | Pendiente | Pendiente | No iniciado |
+| 10 | Isaías | Hebreo | `isaias-1.html` | `research/ISAIAH-1-DRAFT.md` | Traducción inicial (31/31 versículos); despliegue por verificar |
 | 11 | Efesios | Griego | Pendiente | Pendiente | No iniciado |
 | 12 | Deuteronomio | Hebreo | Pendiente | `research/DEUTERONOMY-1.md` | Investigación parcial de 1:1–18; no contiene traducción completa y no está publicado |
 | 13 | Gálatas | Griego | Pendiente | Pendiente | No iniciado |
@@ -43,7 +43,7 @@ La certificación crítica es una fase posterior y separada. No se debe etiqueta
 ## Conteo de control
 
 - Libros prioritarios: 20.
-- Páginas de capítulo 1 publicadas dentro del lote prioritario: 9 (Juan, Salmos, Romanos, Mateo, Hechos, Génesis, 1 Corintios, Lucas y Hebreos).
+- Páginas de capítulo 1 preparadas dentro del lote prioritario: 10 (Juan, Salmos, Romanos, Mateo, Hechos, Génesis, 1 Corintios, Lucas, Hebreos e Isaías); despliegue de Isaías por verificar.
 - Expediente de investigación parcial (Deuteronomio 1:1–18); no equivale a traducción ni publicación.
-- Capítulos restantes para completar el primer lote: 11; Deuteronomio sigue pendiente de traducción completa y página web.
+- Capítulos restantes para completar el primer lote: 10; Deuteronomio sigue pendiente de traducción completa y página web.
 - Capítulo 2: bloqueado hasta completar el lote de capítulo 1.
