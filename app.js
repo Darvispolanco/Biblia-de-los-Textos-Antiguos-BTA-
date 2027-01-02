@@ -15,7 +15,7 @@ function render(){
 function showBook(book){
  grid.hidden=true;document.querySelector(".tabs").hidden=true;search.hidden=true;document.querySelector(".section-heading").classList.add("reader-mode");reader.hidden=false;readerTitle.textContent=book;
  const publishedGenesis=new Set(Array.from({length:50},(_,i)=>i+1));
- readerStatus.textContent=book==="Levítico"?"Libro completo: selecciona un capítulo publicado (1–27).":book==="Éxodo"?"Libro completo: selecciona un capítulo publicado (1–40).":book==="Génesis"?"Libro completo: selecciona uno de sus 50 capítulos.":book==="Números"?"Libro en desarrollo: libro completo: 36 capítulos publicados.":book==="Juan"?"Juan 1 está disponible para lectura; los capítulos restantes están en preparación.":book==="Salmos"?"Salmos 1 está disponible para lectura; los capítulos restantes están en preparación.":book==="Romanos"?"Romanos 1 está disponible para lectura; los capítulos restantes están en preparación.":"Texto en investigación. No hay capítulos traducidos publicados todavía.";
+ readerStatus.textContent=book==="Levítico"?"Libro completo: selecciona un capítulo publicado (1–27).":book==="Éxodo"?"Libro completo: selecciona un capítulo publicado (1–40).":book==="Génesis"?"Libro completo: selecciona uno de sus 50 capítulos.":book==="Números"?"Libro en desarrollo: libro completo: 36 capítulos publicados.":book==="Juan"?"Juan 1 está disponible para lectura; los capítulos restantes están en preparación.":book==="Salmos"?"Salmos 1 está disponible para lectura; los capítulos restantes están en preparación.":book==="Romanos"?"Romanos 1 está disponible para lectura; los capítulos restantes están en preparación.":book==="Mateo"?"Mateo 1 está disponible para lectura; los capítulos restantes están en preparación.":"Texto en investigación. No hay capítulos traducidos publicados todavía.";
  chapterGrid.innerHTML=Array.from({length:chapters[book]},(_,i)=>'<button type="button" class="chapter" data-chapter="'+(i+1)+'" aria-label="Capítulo '+(i+1)+'">'+(i+1)+'</button>').join("");
  chapterGrid.querySelectorAll("[data-chapter]").forEach(btn=>btn.addEventListener("click",()=>{
    const number=Number(btn.dataset.chapter);
@@ -26,6 +26,7 @@ function showBook(book){
    if(book==="Juan"&&number===1){window.location.href="juan-1.html";return;}
    if(book==="Salmos"&&number===1){window.location.href="salmos-1.html";return;}
    if(book==="Romanos"&&number===1){window.location.href="romanos-1.html";return;}
+   if(book==="Mateo"&&number===1){window.location.href="mateo-1.html";return;}
    readerStatus.textContent=book+" "+number+": pendiente de investigación textual y revisión lingüística.";
    chapterGrid.querySelectorAll(".chapter").forEach(c=>c.classList.toggle("selected",c===btn));
  }));
