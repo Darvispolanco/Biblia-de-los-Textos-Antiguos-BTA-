@@ -489,3 +489,16 @@ assert.ok(hebrews1.includes("traducción inicial") && hebrews1.includes("siguen 
 assert.equal((hebrews1.match(/class="section-title"/g) || []).length, 2, "Hebreos 1 debe tener dos secciones de lectura");
 assert.ok(hebrews1.includes(".text-card{background:#1a2735") && hebrews1.includes(".chapter-page{background:#f7f5f0"), "Hebreos 1 debe limitar el tema oscuro al cuerpo del capítulo");
 console.log("Validación correcta: Hebreos 1, 14 versículos numerados, acceso desde la biblioteca, expediente, dos secciones y tema oscuro limitado al texto.");
+
+// Validación de Isaías 1.
+const isaiah1 = readFileSync("isaias-1.html", "utf8");
+const isaiah1Dossier = readFileSync("research/ISAIAH-1-DRAFT.md", "utf8");
+const isaiah1Verses = [...isaiah1.matchAll(/class="verse"><sup>(\d+)<\/sup>/g)].map(m=>Number(m[1]));
+assert.equal(isaiah1Verses.length,31,"Isaías 1 debe contener 31 versículos");
+assert.ok(isaiah1Verses.every((n,i)=>n===i+1),"Isaías 1: numeración incorrecta");
+assert.ok(app.includes('book==="Isaías"&&number===1') && app.includes('window.location.href="isaias-1.html"'),"Falta ruta de Isaías 1");
+assert.ok(isaiah1.includes("research/ISAIAH-1-DRAFT.md") && isaiah1Dossier.includes("Westminster Leningrad Codex") && isaiah1Dossier.includes("no certificada"),"Falta expediente o estado");
+assert.ok(isaiah1.includes("traducción inicial") && isaiah1.includes("siguen pendientes"),"Falta estado editorial");
+assert.equal((isaiah1.match(/class="section-title"/g)||[]).length,5,"Isaías 1: secciones incorrectas");
+assert.ok(isaiah1.includes(".text-card{background:#1a2735") && isaiah1.includes(".chapter-page{background:#f7f5f0"),"Tema oscuro fuera del cuerpo");
+console.log("Isaías 1: 31 versículos, ruta, expediente y tema validados.");
