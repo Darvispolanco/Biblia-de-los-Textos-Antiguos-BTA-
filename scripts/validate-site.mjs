@@ -399,7 +399,7 @@ assert.ok(psalms1Verses.every((number, index) => number === index + 1), "Salmos 
 assert.ok(app.includes('book==="Salmos"') && app.includes('window.location.href="salmos-1.html"'), "Salmos 1 debe estar conectado desde la biblioteca");
 assert.ok(psalms1.includes("research/PSALM-1-DRAFT.md"), "Salmos 1 debe enlazar su expediente");
 assert.ok(psalms1Dossier.includes("Westminster Leningrad Codex") && psalms1Dossier.includes("no certificada"), "El expediente debe identificar la base textual y el estado editorial");
-assert.ok(psalms1.includes("traducción inicial") && psalms1.includes("no está certificada"), "Salmos 1 debe mostrar su estado editorial sin certificación");
+assert.ok(psalms1.includes("traducción inicial") && psalms1.includes("siguen pendientes"), "Salmos 1 debe mostrar su estado editorial sin certificación");
 console.log("Validación correcta: Salmos 1, seis versículos numerados, acceso desde la biblioteca, expediente y estado editorial.");
 
 
