@@ -48,3 +48,20 @@ Traducción de trabajo elaborada desde el texto hebreo. La forma masorética rep
 - Secciones narrativas: 3.
 - Notas: 16.
 - Borrador 0.1; no es edición crítica final ni traducción certificada.
+
+
+## 7. Ampliación del cotejo crítico y lingüístico (31-12-2026)
+
+### 7.1. Génesis 20:13 — הִתְעוּ אֹתִי אֱלֹהִים
+La forma הִתְעוּ es Hifil perfecto, tercera persona plural, de תעה («hacer errar/desviar»). La frase plantea una dificultad de sujeto: «cuando Dios/Dioses me hizo errar» en una formulación que puede reflejar el uso de Elohim con concordancia plural o una forma de expresión idiomática. No debe corregirse el hebreo ni resolver la teología por medio de una traducción que elimine la forma plural verbal. El expediente debe consignar morfología y opciones sintácticas, y distinguir la lectura del texto de las explicaciones interpretativas.
+### 7.2. Génesis 20:16 — כְּסוּת עֵינַיִם
+La expresión es difícil y su traducción no está cerrada. MT y SP conservan la expresión consonántica básica, con una diferencia menor en la secuencia final de la frase; Onkelos la interpreta como honor/compensación y la Peshitta como cobertura/ocultamiento de los ojos. La LXX debe revisarse en su aparato antes de atribuirle una variante hebrea.
+«Cubierta para los ojos» es una traducción formal posible, pero no comunica con claridad el sentido contextual; «vindicación» o «compensación» son interpretaciones. No introducir ninguna como equivalencia segura. La cláusula final וְנֹכָחַת también admite debate sobre la raíz/valor contextual y su relación con la expresión anterior.
+### 7.3. Génesis 20:12 — אָחֹתִי בַת־אָבִי
+La declaración de Abraham contiene una relación de parentesco expresada de forma parcial («hija de mi padre, pero no hija de mi madre»). Mantener la formulación textual sin añadir un grado de parentesco no indicado por la sintaxis.
+### 7.4. Testigos y decisión
+El paralelo consultado permite comparar MT, SP, Onkelos y Peshitta en 20:16; no es una edición crítica completa. No se ha verificado aquí un fragmento de Qumrán que conserve directamente 20:13 o 20:16. No se modifica el texto principal; se mantiene 20:16 como locus de alta incertidumbre y 20:13 como problema morfosintáctico.
+
+### Fuentes añadidas
+- Tanakh.info, Génesis 20:16, paralelo MT/SP/Onkelos/Peshitta: https://tanakh.info/gn20-16
+- Texto hebreo WLC, Génesis 20: https://www.blueletterbible.org/wlc/gen/20/

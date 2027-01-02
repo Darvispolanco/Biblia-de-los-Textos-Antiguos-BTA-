@@ -50,3 +50,27 @@ Traducción de trabajo desde el hebreo bíblico. El texto principal sigue provis
 - Secciones narrativas: 4.
 - Notas de traducción: 17.
 - Borrador público 0.1; no es edición crítica final ni traducción certificada.
+
+
+## 7. Ampliación del cotejo crítico y lingüístico (31-12-2026)
+
+### 7.1. Génesis 14:22 — presencia de יהוה en la fórmula del juramento
+Este es un locus textual sustancial. MT incluye הרימותי ידי אל יהוה אל עליון («he levantado mi mano a YHWH, El Elyón»). En la lectura griega y siríaca citada por el estudio académico consultado falta la referencia explícita a YHWH; el SP presenta אלהים («Dios») en ese punto. Targumim y Vulgata siguen la forma masorética según el análisis consultado. La diferencia no debe reducirse a una decisión de estilo español: afecta la identificación explícita de la divinidad invocada en el juramento.
+**Evaluación:** registrar las tres formas por separado: MT «YHWH, El Elyón»; SP «Dios, El Elyón»; LXX/Peshitta «El Elyón» sin el nombre YHWH en la línea citada. No se ha demostrado aquí cuál forma es anterior. La explicación redaccional propuesta en estudios recientes es una hipótesis literario-histórica, no un dato manuscrito directo.
+El pasaje no aparece conservado en los manuscritos del Mar Muerto según la fuente académica consultada; no inventar un testigo de Qumrán para este locus.
+
+### 7.2. Génesis 14:18–20 — מַלְכִּי־צֶדֶק y אֵל עֶלְיוֹן
+«Melquisedec» es nombre propio en el texto hebreo; no traducirlo dentro del texto como si el nombre fuera una frase común, aunque su composición suele analizarse en relación con «rey» y «justicia». אֵל עֶלְיוֹן se conserva como designación divina «Dios Altísimo». El texto identifica a Melquisedec como rey de Salem y sacerdote de El Elyón; no se debe insertar una identificación geográfica más precisa que la que la narración ofrece.
+El Génesis Apócrifo de Qumrán (1Q20) reelabora el episodio y localiza Salem en Jerusalén en su interpretación aramea; es recepción antigua del relato, no copia hebrea continua de Génesis 14. No puede sustituir la lectura del texto base.
+
+### 7.3. Génesis 14:5–7 y 14:17–24 — estado de la evidencia
+El estudio reciente consultado propone que la narración bélica pudo circular como unidad literaria antes de su integración en el ciclo de Abram y distingue posibles fases redaccionales. Esta reconstrucción es debatida y no constituye una variante de manuscrito. Mantener separadas crítica textual (lecturas atestiguadas) e historia de composición (modelos sobre la formación del relato).
+
+### 7.4. Decisión provisional
+No se modifica el texto principal en este lote. El aparato debe destacar 14:22 como variante sustantiva entre MT, SP, LXX y Peshitta. La revisión de nombres, topónimos, gentilicios y formas verbales de 14:1–24 sigue pendiente de colación integral.
+
+### Fuentes añadidas
+- *Editorial Techniques in the Hebrew Bible*, SBL Press, análisis de Génesis 14:22 y testigos: https://www.sbl-site.org/wp-content/uploads/2024/11/9780884145110_txt.pdf
+- Estudio sobre las tradiciones ancestrales de Génesis y la formación de Génesis 14: https://www.degruyterbrill.com/document/doi/10.1515/9783111618517-015/pdf
+- Horbury, «Josephus and 11Q13 on Melchizedek», recepción de Melquisedec y el Génesis Apócrifo: https://brill.com/previewpdf/book/edcoll/9789004217379/B9789004217379_020.xml
+- Texto hebreo WLC, Génesis 14: https://www.blueletterbible.org/wlc/gen/14/

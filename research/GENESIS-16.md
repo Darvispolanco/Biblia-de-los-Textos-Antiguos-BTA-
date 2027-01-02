@@ -30,7 +30,7 @@ Traducción de trabajo desde el hebreo bíblico. El texto principal sigue provis
 - 16:10 — הַרְבָּה אַרְבֶּה. Infinitivo absoluto más verbo finito intensifica la promesa: «multiplicaré tanto».
 - 16:11 — יִשְׁמָעֵאל. El nombre se relaciona con «Dios escucha»; el juego verbal se explica con la aflicción de Agar.
 - 16:12 — פֶּרֶא אָדָם. «Asno salvaje entre los seres humanos» es imagen de independencia y vida no domesticada; la descripción no debe convertirse en insulto étnico.
-- 16:12 — יָדוֹ בַכֹּל וְיַד כֹּל בּוֹ. La expresión describe conflicto recíproco. «Vivirá enfrentado a todos sus hermanos» traduce la última cláusula de forma contextual.
+- 16:12 — יָדוֹ בַכֹּל וְיַד כֹּל בּוֹ. La expresión describe conflicto recíproco. La expresión final significa habitar «en presencia de/frente a» sus hermanos; no exige por sí sola hostilidad. La lectura de trabajo se corrigió a «habitará en presencia de todos sus hermanos», evitando introducir antagonismo no marcado.
 - 16:13 — אֵל רֳאִי. Puede entenderse como «Dios que me ve» o «Dios de la visión». La traducción conserva el nombre transliterado y explica las opciones.
 - 16:13 — הֲגַם הֲלֹם רָאִיתִי. La frase es sintácticamente difícil; «¿Acaso he visto aquí al que me ve y he seguido con vida?» es una propuesta provisional.
 - 16:14 — בְּאֵר לַחַי רֹאִי. El nombre del pozo contiene un juego relacionado con vida y visión. Se translitera para no imponer una etimología única.
@@ -50,3 +50,23 @@ Traducción de trabajo desde el hebreo bíblico. El texto principal sigue provis
 - Secciones narrativas: 3.
 - Notas de traducción: 18.
 - Borrador público 0.1; no es edición crítica final ni traducción certificada.
+
+
+## 7. Ampliación del cotejo crítico y lingüístico (31-12-2026)
+
+### 7.1. Génesis 16:12 — פֶּרֶא אָדָם
+MT lee פֶּרֶא אָדָם, expresión compacta que puede entenderse como «hombre silvestre» o «asno salvaje de hombre» según la relación genitiva/metafórica. No equivale automáticamente a «salvaje» como juicio moral. La LXX y Peshitta emplean imágenes animales; Onkelos interpreta el carácter de manera más explicativa.
+El SP presenta una forma consonántica distinta en el paralelo consultado: פרה (con una variante reportada פרי), frente a פרא en MT. La diferencia debe registrarse como variante ortográfica/lexical potencial, pero no decidir su valor sin edición crítica del SP y control de manuscritos samaritanos.
+### 7.2. Génesis 16:12 — יָדוֹ בַכֹּל וְיַד כֹּל בּוֹ
+La frase es proverbial y sintácticamente concisa: «su mano contra/tocando a todos, y la mano de todos contra él». La preposición ב puede marcar relación/alcance; «contra» es interpretación contextual plausible, pero no debe presentarse como el único valor léxico posible.
+### 7.3. Génesis 16:12 — וְעַל־פְּנֵי כָל־אֶחָיו יִשְׁכֹּן
+La expresión significa que habitará «frente a», «en presencia de» o «a la vista de» sus hermanos. No implica por sí misma hostilidad. La decisión española debe evitar convertir la frase en «enfrentado a todos» si eso sugiere conflicto inevitable. La versión actual «habitará en presencia de todos sus hermanos» preserva mejor la amplitud.
+### 7.4. Génesis 16:13 — אַתָּה אֵל רֳאִי
+La frase admite la traducción «Tú eres El-Roí» y una interpretación asociada a «Dios que me ve». El juego de ראה y la explicación de Agar en el mismo versículo deben conservarse en nota, sin imponer una sola etimología como certeza.
+### 7.5. Testigos y decisión
+El paralelo de 16:12 permite comparar MT, SP, Onkelos, Peshitta y LXX. No se ha verificado aquí un fragmento de Qumrán que conserve directamente este versículo. Se mantiene la traducción actual de 16:12 sin insertar la lectura interpretativa de Rashi como si fuera el texto; el locus queda abierto a revisión del aparato samaritano.
+
+### Fuentes añadidas
+- Tanakh.info, Génesis 16:12, paralelo MT/SP/Onkelos/Peshitta: https://tanakh.info/gn16-12
+- Rashi, comentario tradicional a Génesis 16:12 (utilizado solo como evidencia de historia interpretativa, no como autoridad textual): https://www.sefaria.org/Rashi_on_Genesis.16.12
+- Texto hebreo WLC, Génesis 16: https://www.blueletterbible.org/wlc/gen/16/

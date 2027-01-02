@@ -30,3 +30,21 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 ## 5. Límites del expediente
 
 Este documento registra decisiones provisionales y problemas abiertos; no equivale a una colación completa de manuscritos ni a una edición crítica. Las identificaciones históricas, geográficas y las variantes deben seguir verificándose contra testigos antiguos pertinentes. La traducción se publica en primera edición 1.0.
+
+
+## 6. Cotejo crítico complementario — lote 41–50 (01-01-2027)
+
+### Génesis 50:10–11 — אָבֵל מִצְרַיִם
+El nombre del lugar se explica en el relato mediante un juego entre אָבֵל (duelo/lamentación) y אָבֵל como forma toponímica. Debe conservarse el topónimo y su explicación narrativa sin convertir la etimología popular del relato en una afirmación histórica sobre el origen real del nombre.
+
+### Génesis 50:24–26 — פָּקֹד יִפְקֹד y los huesos de José
+La repetición de la raíz פקד intensifica la certeza de la futura intervención de Dios; el sentido contextual puede abarcar atender, ocuparse de o visitar. No reducir el verbo a una visita física. La petición de trasladar los huesos enlaza el final de Génesis con Éxodo 13:19 y el entierro narrado en Josué 24:32. Se conserva la conexión literaria sin armonizar detalles de los relatos posteriores ni anticipar una fecha histórica.
+
+### Génesis 50:26 — וַיָּשֶׂם בָּאָרוֹן בְּמִצְרָיִם
+El cierre menciona que José fue colocado en un ataúd en Egipto. La referencia al embalsamamiento debe leerse dentro del marco narrativo egipcio del capítulo, no como descripción exhaustiva de un procedimiento funerario.
+
+**Estado:** análisis literario y semántico parcial; colación formal de testigos y revisión histórica especializada pendientes. No se modifica el texto publicado.
+
+## 7. Fuentes complementarias
+- Comparación Génesis 50:25 / Éxodo 13:19: https://intertextual.bible/read/genesis-50.25/exodus-13.19
+- Texto hebreo de Génesis 50:11: https://www.sefaria.org/Genesis.50.11

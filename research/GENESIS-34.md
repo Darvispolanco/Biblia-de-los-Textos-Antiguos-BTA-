@@ -36,3 +36,29 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites
 No se intenta resolver aquí la composición literaria del capítulo ni reconstruir todos los contextos sociales del matrimonio, la dote o la circuncisión. Se distingue la descripción textual de las valoraciones y excusas de los personajes.
+
+
+## 6. Cotejo crítico complementario — lote 31–40 (01-01-2027)
+
+### Génesis 34:2 — וַיְעַנֶּהָ (Piel de ענה)
+La traducción no debe tratar el significado de ענה como resuelto. Ellen van Wolde argumenta que el Piel de ענה con objeto femenino funciona como evaluación sociojurídica («degradar/humillar») y cuestiona que el verbo, por sí solo, signifique «violar sexualmente»; el comentario de *The Torah: A Women’s Commentary* presenta una lectura distinta y discute la relación con Deuteronomio 22. La discrepancia exige distinguir: (a) el verbo ענה; (b) la secuencia narrativa וַיִּקַּח ... וַיִּשְׁכַּב; (c) la cuestión del consentimiento, que no se resuelve mediante una glosa aislada. La traducción debe evitar tanto suavizar la violencia narrativa como afirmar que una sola forma verbal codifica inequívocamente todos los elementos de una categoría jurídica moderna. Se conserva «humilló/degradó» como opción léxica provisional, con nota explícita de controversia.
+
+**Estado del capítulo:** análisis semántico ampliado con posiciones académicas divergentes; no equivale a dictamen definitivo. El cotejo manuscrito completo sigue pendiente. No se modifica el texto publicado.
+
+## 7. Fuentes complementarias
+- Ellen van Wolde, «Does ’innâ Denote Rape? A Semantic Analysis of a Controversial Word», *Vetus Testamentum* 52/4 (2002), 528–544. DOI: https://doi.org/10.1163/156853302320764843 (se consultó el resumen y los datos bibliográficos, no el texto íntegro).
+- *The Torah: A Women’s Commentary*, nota a Génesis 34:2: https://www.sefaria.org/The_Torah%3B_A_Women%27s_Commentary%2C_Genesis.34.2
+
+
+## 8. Cotejo de versiones — Génesis 34:2 (01-01-2027)
+
+### 8.1. וַיְעַנֶּהָ y las versiones antiguas
+El MT concluye la secuencia con וַיְעַנֶּהָ. La LXX traduce ἐταπείνωσεν («humilló/degradó»); Onkelos conserva una forma aramea de la raíz ענה; la Vulgata explicita la acción mediante una formulación latina más interpretativa que incluye rapuit y vi opprimens. Estas diferencias muestran que los traductores antiguos no expresaron el verbo de manera idéntica. No prueban una variante consonántica hebrea.
+
+### 8.2. Decisión semántica
+La discusión de ענה debe permanecer abierta y fundamentarse en la construcción hebrea completa, el uso de la raíz en otros contextos y el desarrollo de la escena, no en una sola versión. Se mantiene la decisión provisional «humilló/degradó» con nota de controversia, sin suavizar el relato ni importar automáticamente la formulación ampliada de la Vulgata.
+
+### 8.3. Límite
+La comparación de versiones no resuelve por sí sola la cuestión del consentimiento ni convierte una glosa antigua en definición léxica exhaustiva. No se modifica el texto publicado.
+
+**Fuentes:** Ad Fontes, Génesis 34:2: https://adfonteslibrary.org/genesis-34-workspace ; van Wolde, *Vetus Testamentum* 52/4 (2002), DOI: https://doi.org/10.1163/156853302320764843

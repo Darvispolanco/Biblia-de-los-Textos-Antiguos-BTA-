@@ -40,3 +40,31 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites
 El episodio contiene expresiones ambiguas sobre el personaje que lucha con Jacob, el nombre Israel y la anatomía del tendón. La traducción conserva la secuencia y documenta las decisiones sin cerrar cuestiones que requieren investigación adicional.
+
+
+## 6. Cotejo crítico complementario — lote 31–40 (01-01-2027)
+
+### Génesis 32:1–3 — numeración y topónimo
+Algunas ediciones cuentan el actual 32:1 como 31:55 y comienzan Génesis 32 en el versículo siguiente. Es una diferencia de división/versificación editorial, no una variante del texto hebreo. La nota de la edición JPS consultada confirma esta diferencia. מַחֲנָיִם es un topónimo con forma dual asociada a מַחֲנֶה («campamento»); la explicación narrativa no obliga a reconstruir una etimología histórica completa.
+
+### Génesis 32:25–30 — identidad del contrincante
+El texto introduce al personaje como אִישׁ («hombre») y solo después desarrolla la interpretación del encuentro mediante las referencias a Dios. La traducción debe conservar el desarrollo narrativo sin sustituir אִישׁ por «ángel» en el primer punto ni resolver anticipadamente la identidad. La explicación del nombre Israel es una etimología narrativa; no prueba por sí sola la historia lingüística del antropónimo.
+
+**Estado del capítulo:** análisis lingüístico parcial; numeración editorial aclarada. Falta cotejo directo de testigos hebreos y versiones antiguas por locus. No se modifica el texto publicado.
+
+## 7. Fuentes complementarias
+- JPS/Sefaria, Génesis 32 y nota sobre la numeración alternativa 31:55: https://www.sefaria.org/Genesis.32?lang=bi
+
+
+## 8. Colación adicional — Génesis 32:32 (01-01-2027)
+
+### 8.1. גִּיד הַנָּשֶׁה
+El MT presenta «el nervio/tendón de la cadera» sin nombrar un ángel en la explicación etiológica final. La LXX, en su forma griega difundida, inserta ὁ ἄγγελος («el ángel») en la referencia al toque de la cadera; la Vulgata y Onkelos no presentan ese sustantivo en el mismo punto. La adición griega puede explicitar la identificación del personaje desarrollada en la escena, pero no debe retrovertirse como lectura hebrea sin testimonio hebreo independiente.
+
+### 8.2. Léxico anatómico
+La LXX interpreta el referente como νεῦρον («nervio/tendón») y explica que quedó entumecido; la Vulgata usa nervus y Onkelos una expresión aramea equivalente. Estas versiones confirman la antigua comprensión anatómica general, pero no identifican con certeza una estructura anatómica moderna concreta. Mantener una traducción prudente y una nota de incertidumbre.
+
+### 8.3. Decisión
+No se modifica el texto principal ni se añade «ángel» al hebreo. La expansión griega se registra como diferencia de versión, con su origen textual abierto.
+
+**Fuentes:** Ad Fontes, Génesis 32:32 y Polyglot: https://adfonteslibrary.org/genesis-32-polyglot ; https://adfonteslibrary.org/genesis-32-workspace

@@ -34,3 +34,17 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 ## 5. Límites del expediente
 
 Este documento registra decisiones provisionales y problemas abiertos; no equivale a una colación completa de manuscritos ni a una edición crítica. Las identificaciones históricas, geográficas y las variantes deben seguir verificándose contra testigos antiguos pertinentes. La traducción se publica en primera edición 1.0.
+
+
+## 6. Cotejo crítico complementario — lote 41–50 (01-01-2027)
+
+### Génesis 49:10 — שִׁילֹה
+La expresión es textualmente, morfológicamente, sintácticamente y semánticamente difícil. Entre las propuestas se encuentran leer el topónimo «Siló», repuntuar para obtener «hasta que venga el gobernante», interpretar «hasta que llegue el tributo» o entender «hasta que venga aquel a quien pertenece». Estas soluciones no son equivalentes y algunas requieren repuntuación o análisis sintáctico distinto. Las versiones antiguas aportan evidencia interpretativa, pero no bastan por sí solas para demostrar una Vorlage hebrea diferente. No insertar una identificación mesiánica o dinástica en el texto traducido como si fuera parte inequívoca del lexema.
+
+### Génesis 49:22, 26 — poesía de José
+בֵּן פֹּרָת y נְזִיר אֶחָיו son expresiones poéticas de interpretación discutida. Mantener el paralelismo y la imagen poética, y no sustituirlas por una paráfrasis teológica o histórica más precisa de lo que permite el hebreo.
+
+**Estado:** análisis poético y léxico parcial; aparato de versiones antiguas y manuscritos directos pendiente. No se modifica el texto publicado.
+
+## 7. Fuente complementaria
+- NET Bible, notas a Génesis 49:10–11: https://classic.net.bible.org/passage.php?xml/xml/passage.php?passage=Gen+49%3A10%2C11

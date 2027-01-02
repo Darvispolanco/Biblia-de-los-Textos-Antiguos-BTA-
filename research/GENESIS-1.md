@@ -56,7 +56,7 @@ https://cris.huji.ac.il/en/publications/genesis-2/
 - Verificar los identificadores de cada fragmento de Qumrán y consultar fotografías/transcripciones académicas autorizadas.
 - Preparar una tabla por versículo: lectura masorética, testigos hebreos de Qumrán disponibles, evidencia samaritana, evidencia de la Septuaginta, tipo de variante y evaluación.
 - Analizar por separado morfología, sintaxis y semántica del hebreo.
-- Redactar un borrador solo cuando las decisiones textuales estén documentadas.
+- Revisar la primera edición española publicada y mantener como provisionales las decisiones que aún no estén documentadas mediante testigos y análisis suficientes.
 - Someter el borrador a revisión independiente antes de marcarlo como revisado o publicado.
 
 ## 5. Bibliografía inicial
@@ -142,7 +142,7 @@ Referencia: Hendel, *The Text of Genesis 1–11: Textual Studies and Critical Ed
 
 ## 8. Estado editorial
 
-**Investigación documental preliminar.** No equivale a capítulo traducido, texto establecido ni revisión académica final. Las referencias y datos bibliográficos deben verificarse de nuevo al preparar el aparato crítico completo.
+**Investigación documental preliminar.** La página pública contiene una primera edición española de trabajo; este expediente no demuestra todavía que el texto hebreo esté establecido mediante colación crítica completa ni que exista revisión académica final. Las referencias y datos bibliográficos deben verificarse de nuevo al preparar el aparato crítico completo.
 
 
 ## 9. Expediente textual — Génesis 1:2
@@ -899,9 +899,11 @@ En 1:29 Dios entrega a la humanidad las plantas que producen semilla y los árbo
 
 El texto presenta una asignación vegetal para la humanidad y para los animales. La traducción debe expresar lo que el pasaje dice sin convertirlo, por sí sola, en una reconstrucción exhaustiva de la dieta de todas las épocas narrativas posteriores. La relación con otros pasajes bíblicos pertenece al comentario intertextual, no a una interpolación en el texto traducido.
 
-### 23.4 רוּחַ חַיִּים
+### 23.4 נֶפֶשׁ חַיָּה
 
-רוּחַ tiene un campo semántico amplio: viento, aliento, espíritu. En 1:30 el contexto de criaturas vivientes y respiración favorece el campo de aliento/vida. No debe trasladarse automáticamente la lectura teológica de רוּחַ אֱלֹהִים en 1:2 a esta construcción distinta.
+La expresión de Génesis 1:30 es נֶפֶשׁ חַיָּה (*néfesh ḥayyāh*), no רוּחַ חַיִּים (*rúaj ḥayyim*). Por tanto, no debe describirse aquí como si contuviera el sustantivo רוּחַ («viento/aliento/espíritu»). נֶפֶשׁ puede designar un ser viviente, vida o la vida de una criatura según la construcción; חַיָּה expresa «viviente». En este contexto, la frase caracteriza a los seres que reciben alimento. La traducción «tiene aliento de vida» introducía «aliento», término que no aparece en esta cláusula, y podía confundirla con otras construcciones del capítulo. Se ajustó el texto de trabajo a «todo ser que se arrastra sobre la tierra y tiene vida».
+
+La expresión debe cotejarse además con נֶפֶשׁ חַיָּה en 1:20, 1:21 y 1:24 para mantener una terminología coherente sin borrar las diferencias sintácticas entre los versículos.
 
 ### 23.5 Estado textual y confianza
 
@@ -1051,9 +1053,9 @@ La Septuaginta no se tratará automáticamente como traducción libre ni como te
 | Pasaje | Testigos / lecturas reportadas | Clasificación provisional | Consecuencia editorial |
 |---|---|---|---|
 | 1:1–5 | 4QGenᵇ no presenta diferencias respecto del texto masorético en el tramo conservado, según Schmid. | Coincidencia de testigos en el fragmento conservado. | No afirmar que todos los manuscritos de Génesis coinciden; la afirmación se limita a 4QGenᵇ y 1:1–5. |
-| 1:6–8 | La LXX coloca καὶ ἐγένετο οὕτως al final de 1:6 y añade en 1:8 «y vio Dios que era bueno»; el MT ubica וַיְהִי־כֵן en 1:7 y no contiene esa evaluación en 1:8. El Pentateuco samaritano coincide aquí con el MT según la colación citada. | Diferencia versional; posible armonización de fórmulas, no Vorlage hebrea demostrada. | Mantener el texto masorético como texto base de trabajo y registrar la forma griega en aparato. No reconstruir un hebreo alternativo sin evidencia. |
-| 1:9 | MT y Pentateuco samaritano: מקום («lugar»); fragmento de Qumrán identificado en la nota consultada como IAA Plate 275, Fragment 1: מקוה («reunión/acumulación»); LXX: συναγωγήν («reunión»). | Variante hebrea atestiguada en Qumrán y correspondencia versional griega. | Registrar como variante real relevante. No reemplazar מקום sin evaluar imagen del fragmento, lectura paleográfica, contexto y genealogía de testigos. |
-| 1:14–15 | MT sitúa להבדיל... en 1:14 sin la cláusula «para alumbrar sobre la tierra» en ese punto; el Pentateuco samaritano incluye להאיר על הארץ en 1:15; la LXX presenta una cláusula de alumbrar en 1:14. | Diferencia de ubicación y formulación; puede reflejar armonización o Vorlage diferente. | No insertar la cláusula en el texto base sin aparato crítico. Registrar que la diferencia no se resuelve con traducciones modernas. |
+| 1:6–8 | La LXX coloca καὶ ἐγένετο οὕτως al final de 1:6; MT, SP y 4QGenᵇ/ᵈ sitúan וַיְהִי־כֵן en 1:7. En 1:8 la LXX añade «y vio Dios que era bueno», ausente en MT, SP y 4QGenᵇ/ᵈ. Los fragmentos 4QGenʰ¹ y 4QGenᵏ no conservan esta sección. | Posible desplazamiento/armonización de la fórmula y adición de la fórmula de aprobación; no hay Vorlage hebrea de Qumrán conservada aquí que resuelva la diferencia. | Mantener el orden masorético en la traducción de trabajo; registrar las diferencias griegas. No atribuir a Qumrán lecturas que no conserva. |
+| 1:9 | MT y Pentateuco samaritano: מקום («lugar»); 4QGenh1 (4Q8; DJD XII, pp. 61–62, pl. XII; PAM 42.723; ROC 275), que conserva Génesis 1:8–10: מקוה («reunión/acumulación»); LXX: συναγωγήν («reunión»). | Variante hebrea atestiguada en Qumrán y correspondencia versional griega. | Registrar como variante real relevante. No reemplazar מקום sin evaluar imagen del fragmento, lectura paleográfica, contexto y genealogía de testigos. |
+| 1:14–15 | MT sitúa להבדיל בין היום ובין הלילה en 1:14 y להאיר על הארץ en 1:15. El Pentateuco samaritano presenta להאיר על הארץ y להבדיל בין היום ובין הלילה en 1:14, y vuelve a presentar להאיר על הארץ en 1:15. La LXX contiene en 1:14 una formulación ampliada que incluye εἰς φαῦσιν ἐπὶ τῆς γῆς («para iluminar sobre la tierra») y καὶ ἄρχειν τῆς ἡμέρας καὶ τῆς νυκτὸς («y gobernar el día y la noche»); en 1:15 conserva también una cláusula de iluminación sobre la tierra. | Diferencia de ubicación y formulación; puede reflejar armonización o Vorlage diferente. | No insertar la cláusula en el texto base sin aparato crítico. Registrar que la diferencia no se resuelve con traducciones modernas. |
 | 1:20 | La LXX añade καὶ ἐγένετο οὕτως («y fue así») al cierre de la orden; no está en el MT según la colación consultada. | Posible armonización con la fórmula de cumplimiento repetida en el capítulo. | Nota de variante versional; no reconstruir automáticamente una cláusula hebrea omitida. |
 | 1:27 | La LXX presenta κατ’ εἰκόνα θεοῦ («a imagen de Dios») donde el MT repite בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים («en su imagen, a imagen de Dios»). | Omisión o condensación versional; no se demuestra por sí sola una Vorlage hebrea más corta. | Conservar la repetición masorética en el texto base y consignar la lectura griega. |
 | 1:28 | La LXX representa וַיֹּאמֶר לָהֶם אֱלֹהִים («y Dios les dijo») mediante λέγων («diciendo») y presenta material adicional respecto de la formulación masorética. | Diferencia versional; la posibilidad de Vorlage distinta debe permanecer abierta. | No armonizar el hebreo con la forma griega. Examinar aparato de la LXX y testigos hebreos antes de cualquier decisión. |
@@ -1167,3 +1169,178 @@ El capítulo se incorpora a la web como página independiente `genesis-1.html`, 
 ## 32. Corrección lingüística posterior a la publicación
 
 En Génesis 1:29 se ajustó «les doy» a **«les he dado»** para conservar el aspecto perfecto de נָתַתִּי (Qal perfecto, primera persona singular). La corrección se incorporó al texto público y se añadió una nota para hacer visible el fundamento morfológico. Esta decisión no afecta la base textual, pero mejora la correspondencia formal con el hebreo.
+
+
+## 33. Aclaración del aparato de Génesis 1:9
+
+La nota de publicación distingue ahora dos diferencias que no deben fusionarse:
+
+1. **מָקוֹם frente a מִקְוֶה:** MT, SP y algunos testigos hebreos leen «lugar»; la Septuaginta y el fragmento 4QGenh¹ respaldan una lectura «reunión/acumulación». La evidencia y la historia de esta variante deben verificarse en la edición crítica y en el fragmento correspondiente.
+2. **Frase de cumplimiento:** la Septuaginta y 4QGenᵏ conservan palabras sobre la reunión de las aguas y la aparición de la tierra seca. Esta frase falta en MT y SP y en otros testigos de Qumrán. Su presencia puede reflejar una forma hebrea distinta; también se debe considerar la posibilidad de expansión o armonización. No se presenta la hipótesis de omisión como certeza.
+
+La primera diferencia afecta el sustantivo que sigue a «en un solo…»; la segunda afecta la presencia de una cláusula narrativa adicional. Deben ocupar entradas separadas en el aparato crítico.
+
+**Estado:** aclaración editorial incorporada en la página de lectura. El análisis crítico definitivo y la inspección paleográfica independiente siguen pendientes.
+
+**Referencias de contraste:** Hendel, *The Text of Genesis 1–11* (Oxford University Press, 1998), pp. 24–26; Cook, «The text-critical and exegetical value of the Dead Sea Scrolls», *HTS*; y el fragmento 4QGenᵏ reproducido y comentado por la Biblical Archaeology Society: https://library.biblicalarchaeology.org/sidebar/genesis-19/
+
+
+
+## 34. Corrección de concordancia y artículo — Génesis 1:26 y 1:31
+
+**Actualización: 1 de enero de 2027.** En la revisión de correspondencia entre el análisis morfológico ya documentado y el texto español publicado en la rama de trabajo se detectaron dos desajustes:
+
+1. **Génesis 1:26 — וְיִרְדּוּ.** La forma está identificada en la sección 21.2 como Qal yiqtol, tercera persona masculina plural. La redacción anterior «que gobierne» no reflejaba el número verbal hebreo. Se corrigió a **«que gobiernen»**, conservando el sujeto colectivo «el ser humano» en la primera parte de la oración y haciendo explícita en español la concordancia plural de la cláusula de gobierno.
+2. **Génesis 1:31 — יוֹם הַשִּׁשִּׁי.** La sección 24.2 ya registraba el artículo definido הַ־ en הַשִּׁשִּׁי y la sección 24.4 exigía mantenerlo. La redacción anterior «sexto día» no reflejaba ese rasgo. Se corrigió a **«el sexto día»**.
+
+**Alcance:** las dos correcciones se aplicaron a `genesis-1.html` en la rama `review/cotejo-critico-pentateuco`. No modifican la lectura hebrea base ni resuelven variantes manuscritas. Son ajustes de correspondencia morfosintáctica entre el texto hebreo de referencia y la traducción española.
+
+**Estado:** control puntual aplicado. Génesis 1 sigue sin aprobación de colación crítica integral: continúan pendientes la consulta directa de los aparatos críticos completos, la verificación paleográfica de los fragmentos pertinentes y la revisión especializada independiente.
+
+
+## 35. Corrección léxica — Génesis 1:30
+
+En la revisión del texto y del expediente se detectó una identificación incorrecta de la expresión de Génesis 1:30. El hebreo contiene **נֶפֶשׁ חַיָּה** (*néfesh ḥayyāh*), no **רוּחַ חַיִּים** (*rúaj ḥayyim*). El expediente había usado por error el segundo rótulo y la traducción «aliento de vida» podía introducir un componente léxico —«aliento»— que no aparece en esta cláusula.
+
+Se corrigió:
+- el encabezado y el análisis de la sección 23.4 para identificar correctamente נֶפֶשׁ חַיָּה;
+- el texto de Génesis 1:30, que ahora dice «todo ser que se arrastra sobre la tierra y tiene vida».
+
+La corrección distingue נֶפֶשׁ חַיָּה de רוּחַ y debe leerse en relación con los usos de נֶפֶשׁ חַיָּה en 1:20, 1:21 y 1:24. No implica que la discusión léxica esté cerrada ni sustituye la colación de las ediciones críticas.
+
+**Estado:** corrección léxica aplicada en la rama de revisión; colación crítica integral y revisión especializada independiente siguen pendientes.
+
+
+## 36. Revisión integral adicional del texto español — loci corregidos
+
+Se cotejó de nuevo la redacción española de los 31 versículos con las formas hebreas transcritas en este expediente. Se aplicaron cuatro ajustes en la página de lectura:
+
+1. **1:14 — אֹתֹת / מוֹעֲדִים.** La expresión contiene dos elementos coordinados: «señales» y «tiempos señalados». La versión anterior «señalar tiempos establecidos» comprimía la relación y no conservaba explícitamente el sustantivo אֹתֹת. Se corrigió a «que sirvan como señales, para tiempos señalados, días y años».
+2. **1:24 — חַיַּת הָאָרֶץ.** Se distinguió este grupo de בְּהֵמָה (ganado/bestias) mediante «animales silvestres», en vez del genérico «animales de la tierra». Es una equivalencia contextual, no una categoría zoológica moderna.
+3. **1:25 — חַיַּת הָאָרֶץ.** Se aplicó la misma distinción en la descripción de la ejecución.
+4. **1:26 — וְיִרְדּוּ.** Se aclaró el sujeto plural en español con «que ellos gobiernen», evitando que el lector relacione el verbo plural con un sujeto singular inmediato sin recuperar el referente colectivo.
+
+La auditoría también confirmó que la página contiene los 31 versículos en orden. Se revisaron especialmente las correspondencias de los bloques 1:1–5, 1:6–10, 1:11–19, 1:20–25 y 1:26–31. Las expresiones discutidas en 1:1–2, 1:6, 1:9, 1:20–21 y 1:30 conservan decisiones provisionales que no deben elevarse a certezas semánticas.
+
+### Límites de esta revisión
+
+Esta pasada permite corregir correspondencias lingüísticas claras, pero no convierte automáticamente el capítulo en una edición crítica certificada. La sintaxis de בְּרֵאשִׁית (1:1), el sentido contextual de רוּחַ אֱלֹהִים (1:2), la equivalencia de רָקִיעַ (1:6–8), la variante de 1:9, las diferencias de 1:14–15 y otros loci del aparato requieren decisión basada en los aparatos primarios y evidencia material. La evaluación semántica tampoco sustituye la revisión de un especialista independiente.
+
+**Resultado de la pasada:** correcciones lingüísticas aplicadas; 31/31 versículos presentes y secuenciales; aprobación crítica definitiva: **NO OTORGADA**.
+
+
+## 37. Auditoría de cierre solicitada — 1 de enero de 2027
+
+Se intentó cerrar la certificación de Génesis 1 mediante una revisión de los requisitos documentales y de las fuentes críticas identificables.
+
+### 37.1 Fuentes críticas identificadas y disponibilidad comprobada
+
+- **BHQ, Génesis, Abraham Tal (2016):** se verificó la ficha editorial, el alcance del aparato y la inclusión de fragmentos de Qumrán. La ficha editorial no equivale a consulta del aparato de Génesis 1.
+- **Septuaginta de Göttingen, Génesis, John William Wevers (1974):** se verificaron la ficha del proyecto académico de Göttingen y la existencia de un volumen de aparato separado. No se obtuvo acceso verificable a las páginas del aparato para cotejar Génesis 1.
+- **Pentateuco Samaritano, A Critical Editio Maior, Génesis, Stefan Schorch (2021):** se verificó la descripción editorial de una edición diplomática basada en treinta manuscritos samaritanos y comparada con MT, Qumrán y LXX. No se consultaron directamente las entradas del aparato para cada versículo de Génesis 1.
+- **Qumrán:** se localizaron descripciones y reproducciones digitales de fragmentos de Génesis, incluido 4QGenᵍ. Una transcripción secundaria o imagen aislada no sustituye la identificación de cada fragmento, la lectura paleográfica completa y su aparato en DJD.
+
+### 37.2 Resultado de la revisión del texto publicado
+
+- Se detectó una nota de traducción obsoleta en la página: el texto de 1:30 ya no decía «aliento de vida», pero la nota seguía titulándose así. Se sincronizó la nota con נֶפֶשׁ חַיָּה y se explicitó que la revisión sintáctica sigue abierta.
+- Se corrigió el cierre de comillas de la declaración de 1:29.
+- Se corrigieron tres formulaciones del expediente que daban a entender que aún no existía una primera edición española publicada. La página sí contiene una primera edición de trabajo; lo que no está aprobado es su certificación crítica definitiva.
+
+### 37.3 Dictamen
+
+La revisión actual confirma que la página contiene 31 versículos secuenciales y que se han aplicado correcciones lingüísticas concretas. Sin embargo, no se dispone en esta ejecución de evidencia directa de las entradas completas de BHQ Génesis, del aparato de Göttingen ni de las entradas correspondientes de la edición crítica mayor samaritana. Tampoco existe un dictamen independiente de un especialista humano incorporado al expediente.
+
+Por tanto, **no es metodológicamente válido emitir la certificación crítica definitiva**. No se sustituye la consulta de los aparatos por catálogos editoriales, resúmenes secundarios o transcripciones digitales. Tampoco se inventan lecturas ni se atribuyen decisiones a testigos que no se hayan comprobado.
+
+**Estado final de esta auditoría:** 31/31 versículos presentes; revisión lingüística adicional aplicada; aparato crítico integral no demostrado; verificación paleográfica integral no demostrada; dictamen independiente pendiente; **CERTIFICACIÓN DEFINITIVA: NO APROBADA**.
+
+Este dictamen no declara defectuosa toda la traducción ni invalida la primera edición publicada. Delimita con precisión lo que se ha revisado y lo que todavía no puede certificarse.
+
+
+## 38. Segunda pasada de colación documentada — Génesis 1:9, 1:14–15 y 1:30
+
+**Fecha:** 1 de enero de 2027. Esta actualización añade evidencia académica y corrige una correspondencia verbal detectada en el texto español. No equivale a la consulta completa de BHQ, Göttingen ni de toda la edición crítica samaritana.
+
+### 38.1 Génesis 1:9 — מָקוֹם / מִקְוֶה
+
+La colación publicada por Jürg Hutzli distingue las siguientes lecturas:
+
+- MT, Pentateuco Samaritano y 4QGenᵇ: מָקוֹם («lugar»).
+- 4QGenʰ¹: fragmento con מקוה («reunión»), identificado en DJD XII como 4Q8 / 4QGenʰ¹, fragmento de Génesis 1:8–10.
+- LXX: συναγωγήν, equivalente coherente con מקוה.
+
+Hutzli observa que la LXX traduce מָקוֹם por τόπος en las otras 47 apariciones de מָקוֹם en Génesis, mientras que en Levítico 11:36 traduce מקוה con συναγωγή. La coincidencia de 4QGenʰ¹ con la lectura griega confirma que la variante griega refleja una forma hebrea, no una mera elección libre del traductor. Sin embargo, Hutzli señala que ambas lecturas hebreas encajan en el contexto y que la similitud gráfica entre las letras finales pudo facilitar una confusión. La antigüedad relativa de מָקוֹם y מקוה no queda resuelta por esa evidencia.
+
+**Decisión:** conservar «un solo lugar» en el texto de trabajo mientras no se evalúe el conjunto de testigos y la evidencia paleográfica de forma suficiente. La lectura «reunión» queda registrada como variante hebrea antigua, no como error de traducción.
+
+### 38.2 Génesis 1:9 — cláusula de cumplimiento adicional
+
+Debe separarse la variante del sustantivo anterior de la cláusula adicional que describe la reunión efectiva de las aguas y la aparición de la tierra seca:
+
+- MT, SP, 4QGenᵇ y 4QGenᵍ: no contienen la cláusula adicional en el texto conservado.
+- LXX: contiene la cláusula de cumplimiento.
+- 4QGenᵏ (4Q10): el fragmento es asociado por Hutzli con esta lectura; el autor formula la atribución con cautela («muy probablemente»).
+
+Hutzli recoge el argumento de que la forma de la cláusula griega refleja una Vorlage hebrea, y la diferencia entre la formulación de la orden y la del cumplimiento no parece una simple repetición armonizadora del traductor. También registra la explicación paleográfica propuesta por Davila: la cláusula pudo perderse en una línea de transmisión por salto visual entre formas semejantes de ויקוו y ויקרא. Esta explicación es una hipótesis textual, no una observación directa del acto de copia.
+
+**Decisión:** no insertar la cláusula en la traducción base todavía. Debe registrarse como variante extensa antigua con apoyo de LXX y probable apoyo de 4QGenᵏ; su prioridad frente al texto más breve requiere evaluación crítica.
+
+### 38.3 Génesis 1:14–15 — distribución de las cláusulas
+
+La descripción anterior del expediente era demasiado resumida. La comparación de las transcripciones hebreas y griegas permite precisar:
+
+- **MT:** 1:14 contiene להבדיל בין היום ובין הלילה («para separar entre el día y la noche»); 1:15 contiene להאיר על הארץ («para alumbrar sobre la tierra»).
+- **Pentateuco Samaritano:** 1:14 contiene להאיר על הארץ y להבדיל בין היום ובין הלילה; 1:15 vuelve a contener להאיר על הארץ.
+- **LXX:** 1:14 presenta una formulación ampliada que incluye εἰς φαῦσιν ἐπὶ τῆς γῆς («para iluminar sobre la tierra») y καὶ ἄρχειν τῆς ἡμέρας καὶ τῆς νυκτὸς («y gobernar el día y la noche»); 1:15 también contiene una cláusula de iluminación sobre la tierra.
+
+La reproducción digital del manuscrito Rylands Samaritan Pentateuch MS 1, folio p002, ofrece evidencia visual del texto samaritano. La propia ficha de Masoretica aclara que su transcripción de referencia procede de Dublin CBL 751 y MS Garizim 1, mientras que el folio mostrado corresponde al alineamiento del manuscrito Rylands. Por ello, la imagen es evidencia manuscrita primaria, pero la transcripción que la acompaña no debe atribuirse sin matices a ese folio concreto.
+
+**Decisión:** mantener la distribución masorética en la traducción base y registrar las expansiones/duplicaciones samaritanas y griegas en el aparato. No se ha demostrado aún cuál distribución representa la forma más antigua.
+
+### 38.4 Génesis 1:30 — tiempo verbal elíptico
+
+El texto hebreo de 1:30 no repite un verbo finito después de la lista de destinatarios; la cláusula continúa el acto de dar expresado en 1:29 mediante נָתַתִּי («he dado»). La redacción española anterior «les doy» convertía la continuación en presente y rompía la continuidad verbal con 1:29.
+
+Se corrigió la página de lectura a **«también les he dado toda planta verde como alimento»**, haciendo explícita en español la elipsis del verbo de 1:29. La formulación no añade un segundo verbo hebreo; expresa el verbo que el contexto recupera.
+
+### 38.5 Fuentes nuevas registradas
+
+- Hutzli, Jürg. *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40*. Mohr Siebeck, 2023, pp. 38–42 (variantes de Génesis 1:9 y discusión textual). Vista digital: https://viewer.content-select.com/viewer/media/get/41263#page=51
+- Davila, James R. «New Qumran Readings for Genesis One», en *Of Scribes and Scrolls* (1990), pp. 3–11; referencia recogida por Hutzli y por la bibliografía de Qumrán.
+- Davila, James R. «4QGenᵍ» y «4QGenʰ¹», en *Qumran Cave 4.VII: Genesis to Numbers*, DJD XII (1994), pp. 57–62, lámina XII.
+- Rylands Samaritan Pentateuch MS 1, folio p002, Génesis 1:14: https://www.masoretica.org/?book=Genesis&chapter=1&manuscript=samaritan&verse=14
+- Texto paralelo de Génesis 1:14–15 y registro de testigos: https://tanakh.info/gn1-14 y https://tanakh.info/gn1-15
+- NETS, *A New English Translation of the Septuagint*, Génesis, 1:14–15: https://ccat.sas.upenn.edu/nets/edition/01-gen-nets.pdf
+
+**Resultado de esta fase:** tres loci reciben documentación más precisa y se corrige el tiempo verbal de 1:30. No se modifica el texto base en 1:9 ni 1:14–15 porque las variantes requieren decisión crítica adicional. La certificación definitiva continúa pendiente de aparatos completos, verificación paleográfica integral y revisión independiente.
+
+
+## 39. Segunda pasada de colación — Génesis 1:6–8
+
+El estudio de Jürg Hutzli (2023), pp. 38–40, permite precisar dos diferencias de la secuencia de creación de la extensión:
+
+### 39.1 Fórmula וַיְהִי־כֵן — 1:6–7
+
+- **MT, SP y 4QGenᵇ/ᵈ:** la fórmula «y así fue» aparece en 1:7, después del informe de la acción.
+- **LXX:** coloca καὶ ἐγένετο οὕτως al final de 1:6, junto a la orden.
+
+Hutzli considera posible que la LXX o su Vorlage haya desplazado la fórmula a la posición que ocupa en los otros días, por armonización. También recuerda que la secuencia masorética resulta llamativa porque la fórmula queda separada de la orden que parece cumplir. La evidencia no permite atribuir automáticamente la diferencia a una variante hebrea: puede ser una reubicación editorial o de transmisión.
+
+### 39.2 Fórmula de aprobación — 1:8
+
+- **MT, SP y 4QGenᵇ/ᵈ:** no incluyen «y vio Dios que era bueno» en 1:8.
+- **LXX:** sí la incluye, con lo que suma una aparición más de la fórmula de aprobación.
+
+Hutzli presenta como explicación posible una armonización de la LXX con las demás secciones. También señala una explicación literaria alternativa para la ausencia en MT/SP: la formación de los espacios habitables aún no se habría completado hasta la aparición de mares y tierra seca en 1:9–10. Los fragmentos 4QGenʰ¹ y 4QGenᵏ no conservan la parte relevante para decidir esta cuestión.
+
+### 39.3 Sujeto de וַיַּבְדֵּל — Génesis 1:7
+
+El texto masorético dice וַיַּעַשׂ אֱלֹהִים אֶת־הָרָקִיעַ וַיַּבְדֵּל («Dios hizo la extensión y separó…»), pero el segundo verbo no repite un sujeto explícito. Por continuidad narrativa puede entenderse que Dios sigue siendo el sujeto; teóricamente, también se ha planteado si la extensión podría funcionar como sujeto de la separación, dado que en la orden de 1:6 la extensión es presentada como aquello que separa las aguas. La LXX explicita a Dios como sujeto en ambas acciones: καὶ διεχώρισεν ὁ θεός. Hutzli considera posible que esa explicitación resuelva la ambigüedad, o que la tradición proto-masorética haya omitido אלהים para evitar una tensión con el versículo 6.
+
+**Decisión provisional:** la página conserva «Dios hizo la extensión y separó…», lectura sintáctica natural por continuidad del sujeto explícito inmediato. El expediente registra que la forma hebrea no repite el sujeto y que la versión griega lo explicita. No se convierte la lectura griega en una palabra hebrea reconstruida.
+
+### 39.4 Consecuencia editorial
+
+No se modifica el texto español de 1:6–8 en esta pasada. La traducción actual sigue la secuencia del MT para la fórmula de cumplimiento y no inserta la aprobación de 1:8. La ambigüedad de sujeto de 1:7 queda documentada para revisión final. No hay evidencia suficiente para afirmar que 4QGenʰ¹ o 4QGenᵏ respalden una de las opciones en estos versículos, porque los fragmentos no conservan ese tramo.
+
+**Fuente:** Hutzli, *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40* (Mohr Siebeck, 2023), pp. 38–40, https://viewer.content-select.com/viewer/media/get/41263#page=51.

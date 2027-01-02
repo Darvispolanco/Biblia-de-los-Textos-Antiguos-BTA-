@@ -36,3 +36,28 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites
 La forma שָׁלֵם de 33:18, el valor de קְשִׂיטָה y la expresión del nombre del altar requieren revisión adicional. La nota sobre las marcas extraordinarias en 33:4 no pretende resolver su historia textual.
+
+
+## 6. Cotejo crítico complementario — lote 31–40 (01-01-2027)
+
+### Génesis 33:4 — puntos extraordinarios sobre וישקהו
+Las marcas extraordinarias asociadas a la palabra «lo besó» pertenecen a la tradición masorética de anotación. No constituyen, por sí mismas, evidencia de que un manuscrito antiguo omitiera el verbo ni autorizan a sustituirlo. Para cerrar este locus se requiere documentar la distribución de las marcas en códices masoréticos concretos y revisar las notas de los masoretas; mientras tanto se conserva el texto recibido con observación editorial.
+
+### Génesis 33:18–19 — שָׁלֵם y קְשִׂיטָה
+La interpretación adverbial «sano y salvo» para שָׁלֵם y la transliteración «kesita» para קְשִׂיטָה continúan siendo decisiones provisionales. El valor monetario no debe convertirse en una cantidad moderna ni en una moneda acuñada sin evidencia independiente.
+
+**Estado del capítulo:** revisión léxica parcial; no se ha demostrado variante manuscrita en estos loci. No se modifica el texto publicado.
+
+
+## 8. Colación adicional — Génesis 33:4 (01-01-2027)
+
+### 8.1. וַיִּשָּׁקֵהוּ — marcas extraordinarias
+La forma masorética presenta marcas extraordinarias sobre la palabra וַיִּשָּׁקֵהוּ («lo besó»). Sin embargo, la LXX, la Vulgata y Onkelos incluyen el acto de besar en sus respectivas formas textuales. La presencia de las marcas masoréticas no demuestra que el verbo faltara en un antiguo ejemplar hebreo; tampoco autoriza a eliminarlo de la traducción. Las versiones antiguas disponibles confirman que la lectura fue conocida en sus tradiciones, pero no explican por sí mismas el origen de la anotación masorética.
+
+### 8.2. Clasificación
+Se trata de una cuestión de tradición masorética y recepción interpretativa, no de una variante manuscrita consonántica demostrada. Para una conclusión paleográfica se necesita cotejar códices masoréticos concretos y sus notas marginales.
+
+### 8.3. Decisión
+Mantener el verbo en el texto de trabajo y describir las marcas extraordinarias en nota. No adoptar hipótesis interpretativas como si fueran lecturas de manuscritos.
+
+**Fuente de cotejo:** Ad Fontes, Génesis 33:4, MT/LXX/Onkelos/Vulgata: https://adfonteslibrary.org/genesis-33-workspace

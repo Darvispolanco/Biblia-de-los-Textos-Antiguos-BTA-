@@ -40,3 +40,14 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites
 No se afirma una etimología segura para El-Shadday, כִּבְרַת־הָאָרֶץ ni todos los topónimos. La genealogía se conserva como resumen del narrador y no se reconstruyen datos biográficos ausentes.
+
+
+## 6. Cotejo crítico complementario — lote 31–40 (01-01-2027)
+
+### Génesis 35:16–18 — secuencia verbal y nombres
+En 35:16 el verbo וַתֵּלֶד se interpreta contextualmente como inicio del parto («entró en labor») antes del nacimiento narrado en 35:17–18; no se debe borrar la secuencia aspectual por traducirlo automáticamente como parto ya consumado. La expresión כִּבְרַת־הָאָרֶץ sigue sin equivalencia métrica segura: «cierta distancia» evita introducir una medida no atestiguada. En 35:18, בֶּן־אוֹנִי y בִּנְיָמִין deben conservarse como dos denominaciones sucesivas en boca de Raquel y Jacob; la explicación «hijo de mi dolor/aflicción» y «hijo de la mano derecha» es interpretativa, y no debe afirmarse como etimología histórica completa.
+
+**Estado del capítulo:** precisión semántica parcial; falta colación de manuscritos y revisión lingüística integral. No se modifica el texto publicado.
+
+## 7. Fuentes complementarias
+- NET Bible, notas a Génesis 35:16 y 35:18: https://classic.net.bible.org/passage.php?passage=gen+35%3A16%2C18

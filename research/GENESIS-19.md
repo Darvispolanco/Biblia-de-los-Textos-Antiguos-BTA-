@@ -58,3 +58,21 @@ Traducción de trabajo elaborada desde el texto hebreo. La forma masorética rep
 - Secciones narrativas: 5.
 - Notas: 24.
 - Borrador 0.1; no es edición crítica final ni traducción certificada.
+
+
+## 7. Ampliación del cotejo crítico y lingüístico (31-12-2026)
+
+### 7.1. Génesis 19:1–11 — registro textual y límites de traducción
+El relato contiene un episodio de violencia colectiva y abuso. La traducción debe ser fiel al sentido del texto, pero no añadir detalles físicos ni convertir eufemismos antiguos en descripciones explícitas que el hebreo no formula. En 19:5, el verbo יָדַע («conocer») funciona como eufemismo sexual en el contexto; una nota filológica puede identificar el valor contextual sin ampliar gráficamente la escena.
+En 19:8, la expresión טוֹבָה בְּעֵינֵיכֶם («lo que sea bueno a sus ojos») es una fórmula de valoración; el contexto muestra una propuesta moralmente perturbadora del personaje, pero el traductor no debe suavizarla ni añadir una aprobación narrativa que el texto no expresa.
+### 7.2. Génesis 19:29 — וַיִּזְכֹּר אֱלֹהִים אֶת־אַבְרָהָם
+El versículo atribuye la acción a Elohim y la vincula con la liberación de Lot. Conservar el sujeto gramatical explícito «Dios» y la relación causal con el recuerdo de Abraham; no sustituir el sujeto por un nombre divino distinto ni inferir que «recordar» significa que antes había olvidado.
+### 7.3. Génesis 19:30–38 — denominaciones étnicas
+Los nombres Moab y Ben-Ammi se relacionan narrativamente con los pueblos nombrados al final. Mantener la explicación etimológica como juego narrativo del texto, sin convertirla en una afirmación histórica/etnográfica independiente. La traducción y las notas no deben reproducir detalles explícitos de la escena familiar.
+### 7.4. Testigos y decisión
+No se ha verificado en las fuentes consultadas un fragmento de Qumrán que preserve directamente los loci citados. Esto no equivale a demostrar que no exista ningún fragmento pertinente. La revisión del capítulo debe cotejar la lectura de MT con SP, LXX, Peshitta y Targumim, especialmente donde las traducciones antiguas resuelven eufemismos o referentes de manera interpretativa.
+No se modifica el texto bíblico principal en este lote. La revisión permanece parcial y requiere una colación integral de los 38 versículos.
+
+### Fuentes añadidas
+- Arnold, Bill T., *Genesis*, New Cambridge Bible Commentary, discusión del ciclo de relatos ancestrales y convenciones literarias: https://www.uecf.net/books/genesis-new-cambridge-bible-commentary-arnold-bill-t-z-lib-org/chapter1.html
+- Texto hebreo WLC, Génesis 19: https://www.blueletterbible.org/wlc/gen/19/

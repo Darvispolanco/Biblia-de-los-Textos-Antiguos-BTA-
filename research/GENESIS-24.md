@@ -39,3 +39,20 @@ Traducción provisional desde el hebreo. La representación digital del Texto Ma
 - Secciones narrativas: 5.
 - Notas: 20.
 - Borrador de trabajo 0.1; colación crítica verso por verso y revisión externa independiente pendientes.
+
+## 7. Ampliación del cotejo crítico y lingüístico (01-01-2027)
+
+### 7.1. Génesis 24 — relato y repetición del relato
+El capítulo repite el encargo, el juramento, el encuentro junto al pozo y la respuesta de Rebeca. La segunda narración (24:34–49) no reproduce palabra por palabra la primera (24:1–27): abrevia, reorganiza y reformula. Estas diferencias pertenecen al diseño narrativo interno del texto; no deben clasificarse automáticamente como variantes manuscritas.
+### 7.2. Génesis 24:26, 48 y 52 — קָדַד
+El verbo describe inclinarse/postrarse. La LXX en 24:26 y 24:48 interpreta el acto como aprobación o reconocimiento, mientras Vulgata y Targum conservan el gesto corporal. La traducción debe representar el gesto si el hebreo lo expresa; la interpretación de la reacción puede ir en nota.
+### 7.3. Génesis 24:27 y 24:49 — חֶסֶד
+La LXX usa δικαιοσύνη («justicia») en lugares donde el hebreo חֶסֶד se asocia con bondad/lealtad. El Targum conserva un término arameo de bondad. No traducir חֶסֶד como «justicia» solo por la versión griega; examinar su campo semántico en el contexto del pacto y la fidelidad.
+### 7.4. Génesis 24:43–47 — variantes de la recapitulación griega
+La comparación digital registra adiciones/omisiones y reordenamientos entre el discurso original y su recapitulación, incluyendo material añadido en la LXX de 24:44 y la omisión del detalle de la nariz en 24:47. Antes de inferir Vorlage hebrea, comprobar si se trata de armonización con el relato anterior, expansión del traductor o variante griega interna.
+### 7.5. Decisión
+No se modifica el texto principal. El expediente debe distinguir variación literaria interna, decisiones del traductor griego y variantes de manuscritos hebreos. Falta la colación formal completa con Göttingen LXX, SP y testigos materiales disponibles.
+
+### Fuentes añadidas
+- Ad Fontes, Génesis 24, comparación del relato y su recapitulación, MT/LXX/Targum/Vulgata: https://adfonteslibrary.org/genesis-24
+- Texto hebreo WLC, Génesis 24: https://www.blueletterbible.org/wlc/gen/24/

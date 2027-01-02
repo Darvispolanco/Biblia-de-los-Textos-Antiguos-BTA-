@@ -54,3 +54,26 @@ Traducción de trabajo desde el hebreo bíblico. El texto principal sigue provis
 - Secciones narrativas: 4.
 - Notas de traducción: 21.
 - Borrador público 0.1; no es edición crítica final ni traducción certificada.
+
+
+## 7. Ampliación del cotejo crítico y lingüístico (31-12-2026)
+
+### 7.1. Génesis 15:6 — וַיַּחְשְׁבֶהָ לּוֹ צְדָקָה
+La forma וַיַּחְשְׁבֶהָ es tercera persona masculina singular con sufijo femenino singular como objeto («y la consideró/contó»). La discusión se concentra en el sujeto implícito y en el referente del sufijo: lectura habitual, YHWH considera la confianza de Abram como justicia; otra interpretación tradicional atribuye la acción a Abram y entiende que él considera la promesa como acto de justicia/favor divino. La ambigüedad no se resuelve simplemente cambiando la vocalización; debe verificarse el texto consonántico, la vocalización masorética y el contexto discursivo.
+**Decisión:** mantener la lectura publicada provisionalmente, pero la nota debe identificar explícitamente el sujeto asumido y no presentar la interpretación como si el hebreo expresara el sujeto mediante un nombre explícito.
+
+### 7.2. Génesis 15:13 — ארבע מאות שנה
+«Cuatrocientos años» aparece como cifra redonda dentro del anuncio de residencia/servidumbre y aflicción. No armonizarla automáticamente con otras cifras cronológicas del Pentateuco. El alcance sintáctico de ארבע מאות שנה debe estudiarse junto con כי גר יהיה זרעך בארץ לא להם ועבדום וענו אתם: el versículo no proporciona por sí solo una cronología matemática completa ni identifica todos los intervalos posteriores.
+### 7.3. Génesis 15:17 — תַּנּוּר עָשָׁן וְלַפִּיד אֵשׁ
+Las expresiones describen una imagen de humo y fuego que pasa entre las partes. Traducir los sustantivos sin convertir la escena en una descripción técnica de un rito conocido con certeza; las comparaciones con tratados o ceremonias del antiguo Cercano Oriente son contexto interpretativo, no variante textual.
+
+### 7.4. Testigos y límites
+No se ha verificado en las fuentes consultadas un fragmento de Qumrán que conserve directamente Génesis 15:6 o 15:13. No debe confundirse la discusión de interpretación antigua de 15:6 con evidencia de una variante manuscrita. Para cerrar el capítulo se requiere colación de Göttingen LXX, aparato del SP y los testigos secundarios pertinentes.
+
+### 7.5. Decisión provisional
+No se cambia el texto principal en este lote. Se mantiene abierto 15:6 por sujeto/referente y 15:13 por alcance cronológico. El capítulo no alcanza todavía estado de revisión integral.
+
+### Fuentes añadidas
+- Chizkuni, comentario a Génesis 15:6, documenta una interpretación alternativa del sujeto: https://www.sefaria.org/Chizkuni%2C_Genesis.15.6
+- Tov, Emanuel, *Textual Criticism of the Hebrew Bible*, para método de evaluación de testigos y variantes (referencia metodológica; consulta integral pendiente).
+- Texto hebreo WLC, Génesis 15: https://www.blueletterbible.org/wlc/gen/15/

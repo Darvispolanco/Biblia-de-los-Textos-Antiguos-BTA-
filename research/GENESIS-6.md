@@ -85,3 +85,41 @@ El codo (אַמָּה) es una unidad antigua variable. Se mantienen 300, 50 y 30
 ## 7. Estado editorial
 
 Génesis 6:1–22 está completo como borrador público 0.1, con 22 versículos y notas específicas. El expediente no afirma haber resuelto los debates de interpretación ni haber completado la colación de todos los testigos. La traducción conserva las expresiones abiertas y declara sus límites.
+
+
+## 8. Cotejo adicional de Génesis 6:2–4 (31-12-2026)
+
+### 8.1 Génesis 6:2, 4 — alcance del debate sobre «hijos de Dios» y nefilim
+
+Se consultó la monografía académica de Jaap Doedens, *The Sons of God in Genesis 6:1–4* (2013). Su estructura confirma que el debate no se limita a elegir entre «ángeles» y «hombres»: analiza las lecturas de las versiones antiguas, las interpretaciones de seres celestiales, poderosos/gobernantes y seres humanos, además de la relación sintáctica y narrativa entre בְּנֵי־הָאֱלֹהִים, נְפִלִים y גִּבֹּרִים. La obra trata por separado la forma נְפִלִים, su traducción en versiones antiguas y la cuestión de si los nefilim son idénticos a los hijos de Dios o a los héroes.
+
+**Decisión BTA:** conservar «hijos de Dios» y transliterar «nefilim». No convertir «gigantes» en definición léxica ni identificar automáticamente los tres grupos. La traducción no resuelve una discusión que el texto hebreo no explica de forma inequívoca.
+
+### 8.2 Génesis 6:3 — testimonio de 4Q252 y la forma ידור
+
+Se localizó la transcripción digital de 4Q252 (4QCommentary on Genesis A). En su primera columna, el comentario cita una forma que se lee לא ידור רוחי באדם לעולם («mi espíritu no habitará/permanecerá en la humanidad para siempre»), frente a la forma del MT/SP לא ידון רוחי באדם לעולם. El comentario continúa con una interpretación explícita de los 120 años «hasta el fin de las aguas del diluvio».
+
+Precaución textual: 4Q252 es un comentario/paráfrasis sobre Génesis, no una copia simple del libro de Génesis. Su forma ידור puede preservar una lectura hebrea alternativa, pero también puede ser una reformulación exegética que aclara el sentido de ידון. Por tanto, debe registrarse como testimonio hebreo antiguo indirecto y relevante, sin equipararlo sin más a un manuscrito bíblico que transmita Génesis 6:3 en forma continua.
+
+La lectura de 4Q252 apoya semánticamente el campo «habitar/permanecer», pero no decide por sí sola la etimología del verbo en el texto masorético. La misma pieza interpreta los 120 años como plazo hasta el diluvio, mientras que el análisis de Doedens documenta argumentos tanto para límite de vida como para plazo previo al diluvio. La cronología interna (Noé con 500 años en 5:32 y 600 al comienzo del diluvio en 7:6, 11) debe considerarse, pero no basta por sí sola para resolver la lectura.
+
+**Decisión BTA:** mantener «no permanecerá» como opción provisional, ahora con el apoyo semántico de la paráfrasis de 4Q252 expresamente señalado. Mantener abiertas las dos interpretaciones de los 120 años. No alterar el texto principal ni presentarlo como resuelto.
+
+### 8.3 Génesis 6:3 — בשגם
+
+בשגם es otro punto de análisis léxico complejo. Doedens examina su posible análisis como preposición compuesta (ב + ש + גם, aproximadamente causal: «porque/también que») y otras derivaciones. La traducción publicada «porque también él es carne» corresponde a una lectura causal/explicativa; no debe confundirse con una variante manuscrita. Se mantiene provisionalmente hasta completar el análisis filológico y comparativo.
+
+### 8.4 Génesis 6:14 y 6:16 — arquitectura y materiales
+
+Se mantiene la cautela de la edición:
+- גֹפֶר no permite identificar con seguridad una especie botánica moderna; «madera de gopher» es transliteración, no identificación de especie.
+- כֹּפֶר se traduce funcionalmente «brea», sin afirmar una composición química exacta.
+- צֹהַר (6:16) sigue siendo término raro. «Abertura para la luz» es una hipótesis de traducción, no una reconstrucción arquitectónica comprobada. No se sustituye por «ventana», «techo» o «tragaluz» sin justificar la decisión con evidencia léxica y contextual.
+
+### Fuentes añadidas
+
+- Jaap Doedens (2013), *The Sons of God in Genesis 6:1–4*, especialmente §§2.2–2.4: https://www.refoweb.nl/data/upload/documents/2013DoedensDissertation.pdf
+- Qumran-Digital, transcripción de 4Q252, columna 1: https://lexicon.qumran-digital.org/transcriptions/4Q252/2026-05-21/index.html
+- George J. Brooke, «4Q Commentaries on Genesis A–D», en *Qumran Cave 4.XVII: Parabiblical Texts, Part 3* (DJD 22), debe consultarse para la edición primaria y la evaluación de la naturaleza textual de 4Q252.
+
+**Estado de este suplemento:** evidencia manuscrita/comentarial y análisis académico añadidos. Falta revisar la edición primaria DJD 22 y el aparato crítico de las versiones. No se ha modificado el texto bíblico publicado.

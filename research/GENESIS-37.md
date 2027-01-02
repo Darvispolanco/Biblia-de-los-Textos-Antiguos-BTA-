@@ -35,3 +35,14 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 
 ## 5. Límites
 La expresión כְּתֹנֶת פַּסִּים no tiene una equivalencia española segura. La delimitación entre 36:43 y 37:2 también es objeto de discusión literaria; el texto conserva la fórmula hebrea de 37:2.
+
+
+## 6. Cotejo crítico complementario — lote 31–40 (01-01-2027)
+
+### Génesis 37:3 — כְּתֹנֶת פַּסִּים
+La expresión no autoriza una traducción categórica como «túnica de muchos colores». Las propuestas «túnica especial», «ornamentada» o «de mangas largas» dependen de comparación léxica y contexto; la forma hebrea no especifica directamente el color. «Túnica especial» continúa como opción provisional, no como equivalencia cerrada.
+
+### Génesis 37:25–28 — ismaelitas y madianitas
+La alternancia de designaciones debe mantenerse visible. No se debe corregir el relato suponiendo sin prueba que ambos nombres son sinónimos perfectos, que describen una sola caravana o que representan dos versiones textuales. La secuencia narrativa, los sujetos gramaticales y la posible composición literaria requieren análisis separado del cotejo de manuscritos.
+
+**Estado del capítulo:** revisión léxica y narrativa parcial; colación formal de los testigos hebreos y versiones antiguas pendiente. No se modifica el texto publicado.

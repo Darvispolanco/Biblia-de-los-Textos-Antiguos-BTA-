@@ -48,3 +48,27 @@ Traducción de trabajo desde el hebreo bíblico. El texto principal sigue provis
 - Secciones narrativas tituladas: 3.
 - Notas de traducción: 18.
 - Borrador público 0.1; no es edición crítica final ni traducción certificada.
+
+
+## 7. Ampliación del cotejo crítico y lingüístico (31-12-2026)
+
+### 7.1. Génesis 13:10 — כִּכַּר הַיַּרְדֵּן y la descripción de la llanura
+MT lee כִּכַּר הַיַּרְדֵּן y כֻלָּהּ מַשְׁקֶה: la llanura/región del Jordán estaba toda bien regada. La forma samaritana transmitida en el paralelo consultado presenta כֻלּוֹ, con diferencia de concordancia/pronombre respecto del femenino masorético; el mismo paralelo permite comprobar que LXX traduce la región como περίχωρος y el riego con ποτιζομένη. No debe convertirse esta diferencia de forma en una diferencia geográfica sustancial sin revisar la edición crítica del SP.
+La expresión כְּגַן־יְהוָה («como jardín de YHWH») es comparación literaria; no identifica por sí sola un emplazamiento histórico con Edén. «En dirección a Soar» interpreta בֹּאֲכָה צֹעַר como orientación/recorrido; la forma exacta de la frase merece revisión morfosintáctica.
+
+### 7.2. Génesis 13:11 — מִקֶּדֶם
+La expresión se puede entender como «hacia el oriente» o «desde el oriente», según construcción y contexto. No se debe fijar una dirección distinta de la lectura publicada sin cotejar el uso narrativo y la sintaxis del pasaje. Registrar la ambigüedad, no resolverla por armonización con otros itinerarios.
+
+### 7.3. Génesis 13:14 — אַחֲרֵי הִפָּרֶד־לוֹט
+La secuencia temporal vincula la nueva intervención con la separación de Lot. «Después de que Lot se separó de él» conserva la relación temporal sin añadir una duración. Revisar la forma reflexiva de פרד y el referente de לוֹ en la revisión integral.
+
+### 7.4. Testigos y antigüedad material
+El paralelo digital consultado permite comparar MT, SP, Onkelos, Peshitta, LXX y Vulgata en 13:10. No se ha identificado aquí un fragmento de Qumrán que conserve directamente este versículo; esta es una limitación de la búsqueda realizada, no una afirmación universal sobre todos los catálogos. La edición crítica del SP y la edición Göttingen de LXX siguen pendientes para cerrar el locus.
+
+### 7.5. Decisión provisional
+No se modifica el texto bíblico publicado en este lote. Se mantiene la traducción como provisional; se registra la diferencia de concordancia en 13:10 y la ambigüedad direccional de מִקֶּדֶם. El capítulo continúa sin colación integral ni validación externa.
+
+### Fuentes añadidas
+- Tanakh.info, Génesis 13:10, paralelo MT/SP/Onkelos/Peshitta/LXX/Vulgata: https://tanakh.info/gn13-10
+- Arnold, Bill T., *Genesis*, New Cambridge Bible Commentary, discusión de Génesis 13:1–18: https://www.uecf.net/books/genesis-new-cambridge-bible-commentary-arnold-bill-t-z-lib-org/chapter1.html
+- Texto hebreo WLC, Génesis 13: https://www.blueletterbible.org/wlc/gen/13/

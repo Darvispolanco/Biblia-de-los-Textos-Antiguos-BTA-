@@ -50,3 +50,32 @@ Traducción de trabajo desde el hebreo. No se emplean traducciones españolas co
 - Secciones narrativas: 4.
 - Notas: 24.
 - Borrador público 0.1. No es edición crítica final ni traducción certificada.
+
+## 7. Ampliación del cotejo crítico y lingüístico (01-01-2027)
+
+### 7.1. Génesis 29:17 — רַכּוֹת
+El adjetivo רַכּוֹת aplicado a los ojos de Lea admite valores como «suaves», «tiernos», «delicados» o «débiles», según el campo semántico y el contraste narrativo con la descripción de Raquel. No traducir automáticamente como defecto físico ni como ideal estético; el texto no especifica una condición médica ni explica de manera inequívoca el matiz.
+### 7.2. Génesis 29:25 — הִנֵּה־לֵאָה
+La sorpresa de Jacob se expresa con una cláusula breve: «¡He aquí que era Lea!». Preservar el efecto narrativo sin insertar explicaciones psicológicas adicionales.
+### 7.3. Génesis 29:32–35 — nombres y juegos verbales
+Los nombres Rubén, Simeón, Leví y Judá se vinculan con explicaciones narrativas basadas en raíces y juegos de sonido. Debe distinguirse la etimología popular/función literaria del relato de una derivación lingüística histórica demostrada.
+### 7.4. Decisión
+No se modifica el texto principal. La colación de SP, LXX, Peshitta y testigos de Qumrán para este capítulo no se ha completado; no se declara ausencia absoluta de fragmentos.
+
+### Fuentes añadidas
+- Texto hebreo WLC, Génesis 29: https://www.blueletterbible.org/wlc/gen/29/
+- Léxicos académicos de רַךְ y רַכּוֹת pendientes de consulta directa; no se cierra la decisión semántica.
+
+
+## 7.6. Colación adicional — Génesis 29:9 (01-01-2027)
+
+### 7.6.1. Identificación de Raquel
+En el MT, la cláusula nombra a רָחֵל y dice que llega con el rebaño de su padre; la frase «hija de Labán» no aparece en la forma hebrea cotejada en este versículo. La LXX explicita ἡ θυγάτηρ Λάβαν («la hija de Labán»), mientras Onkelos y la Vulgata no reproducen esa expansión en la misma posición. La adición griega puede ser aclaración contextual, pero no se debe clasificar como lectura de una Vorlage hebrea sin aparato y evidencia adicional.
+
+### 7.6.2. Estructura de versificación
+La comparación digital señala que la Vulgata distribuye varias frases a través de límites de versículos masoréticos en este capítulo. Es una diferencia de segmentación editorial/versificación, no una variante de contenido del hebreo. No trasladar límites de versículo de una tradición a otra sin registrar el sistema utilizado.
+
+### 7.6.3. Decisión
+No se añade «hija de Labán» al texto principal. Registrar la explicitación griega como variante de versión de origen no resuelto; revisar el aparato crítico de Göttingen y los manuscritos griegos antes de clasificarla como variante interna de la LXX.
+
+**Fuente de cotejo:** Ad Fontes, Génesis 29:9 y nota de versificación: https://adfonteslibrary.org/genesis-29
