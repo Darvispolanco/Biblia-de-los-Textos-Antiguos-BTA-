@@ -1,7 +1,7 @@
 # Isaías 2 — expediente de traducción BTA
 
-Estado: traducción inicial; no certificada. Alcance: Isaías 2:1–31. Lengua: hebreo. Texto base: hebreo; ninguna versión española se usa como autoridad.
+Estado: traducción inicial, no certificada. Alcance: Isaías 2:1–22. Lengua: hebreo. Base de trabajo: texto hebreo; ninguna traducción española se usa como autoridad.
 
-Términos y cuestiones que requieren revisión contextual: חָזוֹן, פָּשַׁע, קָדוֹשׁ יִשְׂרָאֵל, שָׂרִיד, צְבָאוֹת, מִשְׁפָּט, צְדָקָה, זָכַךְ, סִיג y אֵלִים.
+Decisiones léxicas pendientes: אַחֲרִית הַיָּמִים, נָהַר, תּוֹרָה, דָּבַר, שָׁפַט, כִּתְּתוּ, חָזָה, קֶסֶם, אֱלִילִים, גֵּאוּת, יוֹם יְהוָה y רוּחַ.
 
-Control de integridad: 31 versículos incluidos; numeración continua; página `isaias-2.html`. No se afirma colación exhaustiva ni certificación filológica.
+Control de integridad: 22 versículos incluidos y numeración continua. Página: `isaias-2.html`. No se afirma colación exhaustiva ni certificación filológica.
