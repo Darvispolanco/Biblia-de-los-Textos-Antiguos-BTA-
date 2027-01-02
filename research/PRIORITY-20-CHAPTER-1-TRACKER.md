@@ -19,7 +19,7 @@
 | 9 | Hebreos | Griego | Pendiente | Pendiente | No iniciado |
 | 10 | Isaías | Hebreo | Pendiente | Pendiente | No iniciado |
 | 11 | Efesios | Griego | Pendiente | Pendiente | No iniciado |
-| 12 | Deuteronomio | Hebreo | Pendiente | `research/DEUTERONOMY-1.md` | Expediente existente; verificar si corresponde al capítulo 1 y completar página |
+| 12 | Deuteronomio | Hebreo | Pendiente | `research/DEUTERONOMY-1.md` | Investigación parcial de 1:1–18; no contiene traducción completa y no está publicado |
 | 13 | Gálatas | Griego | Pendiente | Pendiente | No iniciado |
 | 14 | Apocalipsis | Griego | Pendiente | Pendiente | No iniciado |
 | 15 | Colosenses | Griego | Pendiente | Pendiente | No iniciado |
@@ -44,6 +44,6 @@ La certificación crítica es una fase posterior y separada. No se debe etiqueta
 
 - Libros prioritarios: 20.
 - Páginas de capítulo 1 identificadas en el repositorio: 3 (Juan, Salmos y Génesis).
-- Expediente adicional por revisar: Deuteronomio 1.
-- Capítulos restantes para completar el primer lote: 17, sujeto a la revisión del expediente de Deuteronomio.
+- Expediente de investigación parcial (Deuteronomio 1:1–18); no equivale a traducción ni publicación.
+- Capítulos restantes para completar el primer lote: 17; Deuteronomio sigue pendiente de traducción completa y página web.
 - Capítulo 2: bloqueado hasta completar el lote de capítulo 1.
