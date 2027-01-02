@@ -1,7 +1,7 @@
 # Hechos 2 — expediente de traducción BTA
 
-Estado: traducción inicial; no certificada. Alcance: Hechos 2:1–26. Lengua: griego. Texto base: griego; ninguna versión española se usa como autoridad.
+Estado: traducción inicial, no certificada. Alcance: Hechos 2:1–47. Lengua: griego. Base de trabajo: texto griego; ninguna traducción española se usa como autoridad.
 
-Términos y cuestiones que requieren revisión contextual: διήγησις, ἐντέλλομαι, ἀποκατάστασις, χρόνοι/καιροί, μάρτυς, ἐπήρθη, ὑπερῷον, κλῆρος, ἐπισκοπή y λαχεῖν.
+Decisiones léxicas pendientes: πεντηκοστή, φερομένης πνοῆς, διαμερίζω, γλῶσσα, ἀποφθέγγομαι, διάλεκτος, ἐκχέω, ἔσχατος ἡμέρα, ἀνάστασις, ἄφεσις, κοινωνία y προσευχή.
 
-Control de integridad: 26 versículos incluidos; numeración continua; página `hechos-2.html`. No se afirma colación exhaustiva ni certificación filológica.
+Control de integridad: 47 versículos incluidos y numeración continua. Página: `hechos-2.html`. No se afirma colación exhaustiva ni certificación filológica.
