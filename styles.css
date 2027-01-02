@@ -63,3 +63,26 @@ body.light input{color:#172334;font-weight:650}
 body.light input::placeholder{color:#596579;opacity:1;font-weight:600}
 body.light .notice{color:#172334}
 body.light .eyebrow{color:#80601e}
+
+
+/* Corrección específica: nombres de libros legibles en tema claro */
+body.light .book,
+body.light .book span,
+body.light .book small{
+  color:#14243a!important;
+  opacity:1!important;
+}
+body.light .book{
+  background:#fff!important;
+  border-color:#d4dbe3;
+  font-weight:800!important;
+}
+body.light .book small{
+  color:#465365!important;
+  font-weight:700!important;
+}
+body.light .book:hover,
+body.light .book:focus-visible{
+  background:#f0eadb!important;
+  color:#14243a!important;
+}
