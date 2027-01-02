@@ -473,3 +473,19 @@ assert.ok(luke1.includes("traducción inicial") && luke1.includes("siguen pendie
 assert.equal((luke1.match(/class="section-title"/g) || []).length, 5, "Lucas 1 debe tener cinco secciones de lectura");
 assert.ok(luke1.includes(".text-card{background:#1a2735") && luke1.includes(".chapter-page{background:#f7f5f0"), "Lucas 1 debe limitar el tema oscuro al cuerpo del capítulo");
 console.log("Validación correcta: Lucas 1, 80 versículos numerados, acceso desde la biblioteca, expediente, cinco secciones y tema oscuro limitado al texto.");
+
+
+// Validación del capítulo 1 de Hebreos integrado en la biblioteca.
+const hebrews1 = readFileSync("hebreos-1.html", "utf8");
+const hebrews1Dossier = readFileSync("research/HEBREWS-1-DRAFT.md", "utf8");
+const hebrews1Verses = [...hebrews1.matchAll(/class="verse"><sup>(\\d+)<\\/sup>/g)]
+  .map(match => Number(match[1]));
+assert.equal(hebrews1Verses.length, 14, "Hebreos 1 debe contener 14 versículos");
+assert.ok(hebrews1Verses.every((number, index) => number === index + 1), "Hebreos 1: numeración incompleta o repetida");
+assert.ok(app.includes('book==="Hebreos"') && app.includes('window.location.href="hebreos-1.html"'), "Hebreos 1 debe estar conectado desde la biblioteca");
+assert.ok(hebrews1.includes("research/HEBREWS-1-DRAFT.md"), "Hebreos 1 debe enlazar su expediente");
+assert.ok(hebrews1Dossier.includes("SBLGNT") && hebrews1Dossier.includes("no certificada"), "El expediente debe identificar la base griega y el estado editorial");
+assert.ok(hebrews1.includes("traducción inicial") && hebrews1.includes("siguen pendientes"), "Hebreos 1 debe mostrar su estado editorial sin certificación");
+assert.equal((hebrews1.match(/class="section-title"/g) || []).length, 2, "Hebreos 1 debe tener dos secciones de lectura");
+assert.ok(hebrews1.includes(".text-card{background:#1a2735") && hebrews1.includes(".chapter-page{background:#f7f5f0"), "Hebreos 1 debe limitar el tema oscuro al cuerpo del capítulo");
+console.log("Validación correcta: Hebreos 1, 14 versículos numerados, acceso desde la biblioteca, expediente, dos secciones y tema oscuro limitado al texto.");
