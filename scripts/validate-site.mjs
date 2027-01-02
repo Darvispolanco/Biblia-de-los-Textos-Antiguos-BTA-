@@ -478,7 +478,7 @@ console.log("Validación correcta: Lucas 1, 80 versículos numerados, acceso des
 // Validación del capítulo 1 de Hebreos integrado en la biblioteca.
 const hebrews1 = readFileSync("hebreos-1.html", "utf8");
 const hebrews1Dossier = readFileSync("research/HEBREWS-1-DRAFT.md", "utf8");
-const hebrews1Verses = [...hebrews1.matchAll(/class="verse"><sup>(\\d+)<\\/sup>/g)]
+const hebrews1Verses = [...hebrews1.matchAll(/class="verse"><sup>(\d+)<\/sup>/g)]
   .map(match => Number(match[1]));
 assert.equal(hebrews1Verses.length, 14, "Hebreos 1 debe contener 14 versículos");
 assert.ok(hebrews1Verses.every((number, index) => number === index + 1), "Hebreos 1: numeración incompleta o repetida");
