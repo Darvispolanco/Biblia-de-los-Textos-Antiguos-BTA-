@@ -30,4 +30,36 @@ populateVerses();
 bookSelect.addEventListener("change",()=>{fillChapters(bookSelect.value);const n=Number(chapterSelect.value);if(available.has(bookSelect.value+"-"+n))location.href=bookSelect.value+"-"+n+".html"});
 chapterSelect.addEventListener("change",()=>{const target=bookSelect.value+"-"+chapterSelect.value;if(available.has(target))location.href=target+".html"});
 verseSelect.addEventListener("change",()=>{const target=document.getElementById(verseSelect.value);if(target){target.scrollIntoView({behavior:"smooth",block:"center"});target.setAttribute("tabindex","-1");target.focus({preventScroll:true})}});
+
+/* Navegación secuencial entre todos los capítulos publicados */
+const orderedPages=DATA.books.flatMap(book=>Array.from({length:book.count},(_,i)=>book.slug+"-"+(i+1))).filter(page=>available.has(page));
+const pageIndex=orderedPages.indexOf(current);
+const navStyle=document.createElement("style");
+navStyle.textContent=`
+.chapter-navigation{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:30px 0 8px;padding-top:20px;border-top:1px solid var(--line,#e4e0d7);font-family:system-ui,-apple-system,Segoe UI,sans-serif}
+.chapter-nav-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:11px 17px;border:1px solid #d5b46a;border-radius:9px;background:#14243a;color:#fff;text-decoration:none;font-size:14px;font-weight:700;transition:transform .15s,opacity .15s}
+.chapter-nav-button:hover{transform:translateY(-1px);opacity:.92}
+.chapter-nav-home{color:var(--muted,#68717b);font-size:13px;font-weight:600;text-decoration:none;padding:10px}
+.chapter-nav-button.unavailable{background:var(--card,#fff);border-color:var(--line,#e4e0d7);color:var(--muted,#68717b);opacity:.65;cursor:not-allowed}
+@media(max-width:520px){.chapter-navigation{display:grid;grid-template-columns:1fr 1fr}.chapter-nav-home{grid-column:1/-1;grid-row:1;text-align:center}.chapter-nav-button{width:100%;font-size:13px;padding:10px 8px}.chapter-nav-button.previous{grid-column:1;grid-row:2}.chapter-nav-button.next{grid-column:2;grid-row:2}}
+`;
+document.head.appendChild(navStyle);
+const navElement=document.createElement("nav");
+navElement.className="chapter-navigation";
+navElement.setAttribute("aria-label","Navegación entre capítulos");
+function bookChapterLabel(page){const m=page.match(/^(.*)-(\\d+)$/);const book=DATA.books.find(b=>b.slug===m[1]);return (book?book.name:m[1])+" "+m[2];}
+function navLink(page,kind){
+ const a=document.createElement("a");a.className="chapter-nav-button "+kind;a.href=page+".html";
+ a.textContent=kind==="previous"?"← Capítulo anterior":"Siguiente capítulo →";return a;
+}
+function unavailable(kind,label){
+ const s=document.createElement("span");s.className="chapter-nav-button unavailable "+kind;s.setAttribute("aria-disabled","true");s.textContent=label;return s;
+}
+if(pageIndex>0){const p=orderedPages[pageIndex-1];const a=navLink(p,"previous");if(p.slice(0,p.lastIndexOf("-"))!==currentSlug)a.textContent="← "+bookChapterLabel(p);navElement.appendChild(a);}
+else navElement.appendChild(unavailable("previous","← Capítulo anterior"));
+const home=document.createElement("a");home.className="chapter-nav-home";home.href="index.html";home.textContent="Biblioteca";navElement.appendChild(home);
+if(pageIndex>=0&&pageIndex<orderedPages.length-1){const p=orderedPages[pageIndex+1];const a=navLink(p,"next");if(p.slice(0,p.lastIndexOf("-"))!==currentSlug)a.textContent=bookChapterLabel(p)+" →";navElement.appendChild(a);}
+else navElement.appendChild(unavailable("next","Siguiente capítulo →"));
+const oldNav=document.querySelector(".chapter-navigation");if(oldNav)oldNav.replaceWith(navElement);else{const main=document.querySelector("main");if(main)main.appendChild(navElement);else document.body.appendChild(navElement);}
+
 })();
