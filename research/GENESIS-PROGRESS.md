@@ -480,3 +480,10 @@ En 1:14–15 se corrigió el registro: el Pentateuco Samaritano contiene להא�
 En 1:30 se corrigió «les doy» por «también les he dado», recuperando en español el verbo נָתַתִּי de 1:29 que la continuación hebrea deja elíptico.
 
 **Validación ejecutada:** 31/31 versículos presentes y consecutivos; Génesis 1:30 refleja «también les he dado»; el expediente identifica 4QGenh1 y distingue las dos variantes de 1:9; la distribución de 1:14–15 quedó precisada. No se activó ninguna ejecución de GitHub Actions asociada al commit consultado y no se reportaron estados de CI para ese SHA. La certificación crítica definitiva sigue sin aprobarse.
+
+
+### Ampliación del cotejo — Génesis 1:6–8 (1 de enero de 2027)
+
+Se añadió al expediente crítico el análisis de Hutzli (2023) sobre la ubicación de וַיְהִי־כֵן en 1:6–7, la fórmula «y vio Dios que era bueno» en 1:8 y la ambigüedad del sujeto de וַיַּבְדֵּל en 1:7. Se precisó que MT/SP/4QGenᵇ/ᵈ sitúan la fórmula de cumplimiento en 1:7 y omiten la fórmula de aprobación en 1:8, mientras la LXX la desplaza a 1:6 y añade la aprobación en 1:8. Los fragmentos 4QGenʰ¹/ᵏ no conservan el tramo relevante. La traducción de trabajo se mantiene sin cambios; la ambigüedad de sujeto queda registrada para la revisión final.
+
+**Estado:** documentación crítica ampliada; texto español de 1:6–8 sin cambios; certificación definitiva pendiente.
