@@ -457,3 +457,19 @@ assert.ok(corinthians1.includes("research/1CORINTHIANS-1-DRAFT.md"), "1 Corintio
 assert.ok(corinthians1Dossier.includes("SBLGNT") && corinthians1Dossier.includes("no certificada"), "El expediente debe identificar la base griega y el estado editorial");
 assert.ok(corinthians1.includes("traducción inicial") && corinthians1.includes("siguen pendientes"), "1 Corintios 1 debe mostrar su estado editorial sin certificación");
 console.log("Validación correcta: 1 Corintios 1, 31 versículos numerados, acceso desde la biblioteca, expediente y estado editorial.");
+
+
+// Validación del capítulo 1 de Lucas integrado en la biblioteca.
+const luke1 = readFileSync("lucas-1.html", "utf8");
+const luke1Dossier = readFileSync("research/LUKE-1-DRAFT.md", "utf8");
+const luke1Verses = [...luke1.matchAll(/class="verse"><sup>(\d+)<\/sup>/g)]
+  .map(match => Number(match[1]));
+assert.equal(luke1Verses.length, 80, "Lucas 1 debe contener 80 versículos");
+assert.ok(luke1Verses.every((number, index) => number === index + 1), "Lucas 1: numeración incompleta o repetida");
+assert.ok(app.includes('book==="Lucas"') && app.includes('window.location.href="lucas-1.html"'), "Lucas 1 debe estar conectado desde la biblioteca");
+assert.ok(luke1.includes("research/LUKE-1-DRAFT.md"), "Lucas 1 debe enlazar su expediente");
+assert.ok(luke1Dossier.includes("SBLGNT") && luke1Dossier.includes("no certificada"), "El expediente debe identificar la base griega y el estado editorial");
+assert.ok(luke1.includes("traducción inicial") && luke1.includes("siguen pendientes"), "Lucas 1 debe mostrar su estado editorial sin certificación");
+assert.equal((luke1.match(/class="section-title"/g) || []).length, 5, "Lucas 1 debe tener cinco secciones de lectura");
+assert.ok(luke1.includes(".text-card{background:#1a2735") && luke1.includes(".chapter-page{background:#f7f5f0"), "Lucas 1 debe limitar el tema oscuro al cuerpo del capítulo");
+console.log("Validación correcta: Lucas 1, 80 versículos numerados, acceso desde la biblioteca, expediente, cinco secciones y tema oscuro limitado al texto.");
