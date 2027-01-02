@@ -392,7 +392,7 @@ console.log(`Auditoría integral correcta: 50 capítulos, ${genesisTotalVerses} 
 // Validación del primer capítulo de Salmos integrado en la biblioteca.
 const psalms1 = readFileSync("salmos-1.html", "utf8");
 const psalms1Dossier = readFileSync("research/PSALM-1-DRAFT.md", "utf8");
-const psalms1Verses = [...psalms1.matchAll(/class="verse"><sup>(\\d+)<\\/sup>/g)]
+const psalms1Verses = [...psalms1.matchAll(/class="verse"><sup>(\d+)<\/sup>/g)]
   .map(match => Number(match[1]));
 assert.equal(psalms1Verses.length, 6, "Salmos 1 debe contener seis versículos");
 assert.ok(psalms1Verses.every((number, index) => number === index + 1), "Salmos 1: numeración incompleta o repetida");
@@ -401,3 +401,17 @@ assert.ok(psalms1.includes("research/PSALM-1-DRAFT.md"), "Salmos 1 debe enlazar 
 assert.ok(psalms1Dossier.includes("Westminster Leningrad Codex") && psalms1Dossier.includes("no certificada"), "El expediente debe identificar la base textual y el estado editorial");
 assert.ok(psalms1.includes("traducción inicial") && psalms1.includes("no está certificada"), "Salmos 1 debe mostrar su estado editorial sin certificación");
 console.log("Validación correcta: Salmos 1, seis versículos numerados, acceso desde la biblioteca, expediente y estado editorial.");
+
+
+// Validación del capítulo 1 de Romanos integrado en la biblioteca.
+const romans1 = readFileSync("romanos-1.html", "utf8");
+const romans1Dossier = readFileSync("research/ROMANS-1-DRAFT.md", "utf8");
+const romans1Verses = [...romans1.matchAll(/class="verse"><sup>(\d+)<\/sup>/g)]
+  .map(match => Number(match[1]));
+assert.equal(romans1Verses.length, 32, "Romanos 1 debe contener 32 versículos");
+assert.ok(romans1Verses.every((number, index) => number === index + 1), "Romanos 1: numeración incompleta o repetida");
+assert.ok(app.includes('book==="Romanos"') && app.includes('window.location.href="romanos-1.html"'), "Romanos 1 debe estar conectado desde la biblioteca");
+assert.ok(romans1.includes("research/ROMANS-1-DRAFT.md"), "Romanos 1 debe enlazar su expediente");
+assert.ok(romans1Dossier.includes("SBLGNT") && romans1Dossier.includes("no certificada"), "El expediente debe identificar la base griega y el estado editorial");
+assert.ok(romans1.includes("traducción inicial") && romans1.includes("siguen pendientes"), "Romanos 1 debe mostrar su estado editorial sin certificación");
+console.log("Validación correcta: Romanos 1, 32 versículos numerados, acceso desde la biblioteca, expediente y estado editorial.");
