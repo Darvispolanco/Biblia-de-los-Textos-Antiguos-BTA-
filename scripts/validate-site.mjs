@@ -415,3 +415,17 @@ assert.ok(romans1.includes("research/ROMANS-1-DRAFT.md"), "Romanos 1 debe enlaza
 assert.ok(romans1Dossier.includes("SBLGNT") && romans1Dossier.includes("no certificada"), "El expediente debe identificar la base griega y el estado editorial");
 assert.ok(romans1.includes("traducción inicial") && romans1.includes("siguen pendientes"), "Romanos 1 debe mostrar su estado editorial sin certificación");
 console.log("Validación correcta: Romanos 1, 32 versículos numerados, acceso desde la biblioteca, expediente y estado editorial.");
+
+
+// Validación del capítulo 1 de Mateo integrado en la biblioteca.
+const matthew1 = readFileSync("mateo-1.html", "utf8");
+const matthew1Dossier = readFileSync("research/MATTHEW-1-DRAFT.md", "utf8");
+const matthew1Verses = [...matthew1.matchAll(/class="verse"><sup>(\d+)<\/sup>/g)]
+  .map(match => Number(match[1]));
+assert.equal(matthew1Verses.length, 25, "Mateo 1 debe contener 25 versículos");
+assert.ok(matthew1Verses.every((number, index) => number === index + 1), "Mateo 1: numeración incompleta o repetida");
+assert.ok(app.includes('book==="Mateo"') && app.includes('window.location.href="mateo-1.html"'), "Mateo 1 debe estar conectado desde la biblioteca");
+assert.ok(matthew1.includes("research/MATTHEW-1-DRAFT.md"), "Mateo 1 debe enlazar su expediente");
+assert.ok(matthew1Dossier.includes("SBLGNT") && matthew1Dossier.includes("no certificada"), "El expediente debe identificar la base griega y el estado editorial");
+assert.ok(matthew1.includes("traducción inicial") && matthew1.includes("siguen pendientes"), "Mateo 1 debe mostrar su estado editorial sin certificación");
+console.log("Validación correcta: Mateo 1, 25 versículos numerados, acceso desde la biblioteca, expediente y estado editorial.");
