@@ -25,6 +25,7 @@ function showBook(book){
    if(book==="Números"&&number<=36){window.location.href="numeros-"+number+".html";return;}
    if(book==="Juan"&&number===1){window.location.href="juan-1.html";return;}
    if(book==="Juan"&&number===2){window.location.href="juan-2.html";return;}
+   if(book==="Juan"&&number===3){window.location.href="juan-3.html";return;}
    if(book==="Salmos"&&number===1){window.location.href="salmos-1.html";return;}
    if(book==="Salmos"&&number===2){window.location.href="salmos-2.html";return;}
    if(book==="Romanos"&&number===1){window.location.href="romanos-1.html";return;}
