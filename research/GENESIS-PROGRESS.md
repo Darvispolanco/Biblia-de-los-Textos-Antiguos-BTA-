@@ -479,4 +479,4 @@ En 1:14–15 se corrigió el registro: el Pentateuco Samaritano contiene להא�
 
 En 1:30 se corrigió «les doy» por «también les he dado», recuperando en español el verbo נָתַתִּי de 1:29 que la continuación hebrea deja elíptico.
 
-**Validación prevista:** 31 versículos y secuencia; texto de 1:30 sincronizado; las decisiones no cerradas permanecen señaladas como variantes. La certificación crítica definitiva sigue sin aprobarse.
+**Validación ejecutada:** 31/31 versículos presentes y consecutivos; Génesis 1:30 refleja «también les he dado»; el expediente identifica 4QGenh1 y distingue las dos variantes de 1:9; la distribución de 1:14–15 quedó precisada. No se activó ninguna ejecución de GitHub Actions asociada al commit consultado y no se reportaron estados de CI para ese SHA. La certificación crítica definitiva sigue sin aprobarse.
