@@ -469,3 +469,14 @@ Se revisó de nuevo el estado de la rama y la página genesis-1.html. Se aplicar
 Se verificaron las fichas oficiales/editoriales de BHQ Génesis, Göttingen Génesis y la edición crítica mayor del Pentateuco Samaritano. Esto confirma la identidad y el alcance declarado de las ediciones, pero no acredita la consulta directa de sus aparatos. Se localizaron descripciones de fragmentos de Qumrán, pero no se completó la comprobación paleográfica de todos los loci.
 
 **Resultado:** 31/31 versículos presentes y secuenciales; correcciones editoriales aplicadas; colación crítica integral de BHQ/Göttingen/SP pendiente de consulta directa; verificación integral de Qumrán pendiente; dictamen independiente pendiente. **Génesis 1 no recibe certificación crítica definitiva.** No se altera main ni se publica una nueva edición.
+
+
+### Segunda pasada documentada — Génesis 1 (1 de enero de 2027)
+
+Se amplió el cotejo de Génesis 1:9 y 1:14–15 mediante el estudio de Jürg Hutzli (2023), la transcripción paralela de testigos y la ficha digital del manuscrito samaritano Rylands MS 1. Se precisó que 4QGenh1 (4Q8; DJD XII, pp. 61–62, pl. XII) conserva Génesis 1:8–10 y apoya la lectura מקוה junto con la LXX, mientras MT/SP/4QGenb conservan מקום. Se separó esta variante nominal de la cláusula de cumplimiento adicional de 1:9, asociada por Hutzli a la LXX y probablemente a 4QGenk.
+
+En 1:14–15 se corrigió el registro: el Pentateuco Samaritano contiene להאיר על הארץ y להבדיל en 1:14 y vuelve a contener להאיר על הארץ en 1:15; la LXX contiene una formulación ampliada en 1:14 y una cláusula de iluminación en 1:15. Se mantiene el texto base masorético sin reconstruir la distribución más antigua.
+
+En 1:30 se corrigió «les doy» por «también les he dado», recuperando en español el verbo נָתַתִּי de 1:29 que la continuación hebrea deja elíptico.
+
+**Validación prevista:** 31 versículos y secuencia; texto de 1:30 sincronizado; las decisiones no cerradas permanecen señaladas como variantes. La certificación crítica definitiva sigue sin aprobarse.
