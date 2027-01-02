@@ -1053,7 +1053,7 @@ La Septuaginta no se tratará automáticamente como traducción libre ni como te
 | Pasaje | Testigos / lecturas reportadas | Clasificación provisional | Consecuencia editorial |
 |---|---|---|---|
 | 1:1–5 | 4QGenᵇ no presenta diferencias respecto del texto masorético en el tramo conservado, según Schmid. | Coincidencia de testigos en el fragmento conservado. | No afirmar que todos los manuscritos de Génesis coinciden; la afirmación se limita a 4QGenᵇ y 1:1–5. |
-| 1:6–8 | La LXX coloca καὶ ἐγένετο οὕτως al final de 1:6 y añade en 1:8 «y vio Dios que era bueno»; el MT ubica וַיְהִי־כֵן en 1:7 y no contiene esa evaluación en 1:8. El Pentateuco samaritano coincide aquí con el MT según la colación citada. | Diferencia versional; posible armonización de fórmulas, no Vorlage hebrea demostrada. | Mantener el texto masorético como texto base de trabajo y registrar la forma griega en aparato. No reconstruir un hebreo alternativo sin evidencia. |
+| 1:6–8 | La LXX coloca καὶ ἐγένετο οὕτως al final de 1:6; MT, SP y 4QGenᵇ/ᵈ sitúan וַיְהִי־כֵן en 1:7. En 1:8 la LXX añade «y vio Dios que era bueno», ausente en MT, SP y 4QGenᵇ/ᵈ. Los fragmentos 4QGenʰ¹ y 4QGenᵏ no conservan esta sección. | Posible desplazamiento/armonización de la fórmula y adición de la fórmula de aprobación; no hay Vorlage hebrea de Qumrán conservada aquí que resuelva la diferencia. | Mantener el orden masorético en la traducción de trabajo; registrar las diferencias griegas. No atribuir a Qumrán lecturas que no conserva. |
 | 1:9 | MT y Pentateuco samaritano: מקום («lugar»); 4QGenh1 (4Q8; DJD XII, pp. 61–62, pl. XII; PAM 42.723; ROC 275), que conserva Génesis 1:8–10: מקוה («reunión/acumulación»); LXX: συναγωγήν («reunión»). | Variante hebrea atestiguada en Qumrán y correspondencia versional griega. | Registrar como variante real relevante. No reemplazar מקום sin evaluar imagen del fragmento, lectura paleográfica, contexto y genealogía de testigos. |
 | 1:14–15 | MT sitúa להבדיל בין היום ובין הלילה en 1:14 y להאיר על הארץ en 1:15. El Pentateuco samaritano presenta להאיר על הארץ y להבדיל בין היום ובין הלילה en 1:14, y vuelve a presentar להאיר על הארץ en 1:15. La LXX contiene en 1:14 una formulación ampliada que incluye εἰς φαῦσιν ἐπὶ τῆς γῆς («para iluminar sobre la tierra») y καὶ ἄρχειν τῆς ἡμέρας καὶ τῆς νυκτὸς («y gobernar el día y la noche»); en 1:15 conserva también una cláusula de iluminación sobre la tierra. | Diferencia de ubicación y formulación; puede reflejar armonización o Vorlage diferente. | No insertar la cláusula en el texto base sin aparato crítico. Registrar que la diferencia no se resuelve con traducciones modernas. |
 | 1:20 | La LXX añade καὶ ἐγένετο οὕτως («y fue así») al cierre de la orden; no está en el MT según la colación consultada. | Posible armonización con la fórmula de cumplimiento repetida en el capítulo. | Nota de variante versional; no reconstruir automáticamente una cláusula hebrea omitida. |
@@ -1313,3 +1313,34 @@ Se corrigió la página de lectura a **«también les he dado toda planta verde 
 - NETS, *A New English Translation of the Septuagint*, Génesis, 1:14–15: https://ccat.sas.upenn.edu/nets/edition/01-gen-nets.pdf
 
 **Resultado de esta fase:** tres loci reciben documentación más precisa y se corrige el tiempo verbal de 1:30. No se modifica el texto base en 1:9 ni 1:14–15 porque las variantes requieren decisión crítica adicional. La certificación definitiva continúa pendiente de aparatos completos, verificación paleográfica integral y revisión independiente.
+
+
+## 39. Segunda pasada de colación — Génesis 1:6–8
+
+El estudio de Jürg Hutzli (2023), pp. 38–40, permite precisar dos diferencias de la secuencia de creación de la extensión:
+
+### 39.1 Fórmula וַיְהִי־כֵן — 1:6–7
+
+- **MT, SP y 4QGenᵇ/ᵈ:** la fórmula «y así fue» aparece en 1:7, después del informe de la acción.
+- **LXX:** coloca καὶ ἐγένετο οὕτως al final de 1:6, junto a la orden.
+
+Hutzli considera posible que la LXX o su Vorlage haya desplazado la fórmula a la posición que ocupa en los otros días, por armonización. También recuerda que la secuencia masorética resulta llamativa porque la fórmula queda separada de la orden que parece cumplir. La evidencia no permite atribuir automáticamente la diferencia a una variante hebrea: puede ser una reubicación editorial o de transmisión.
+
+### 39.2 Fórmula de aprobación — 1:8
+
+- **MT, SP y 4QGenᵇ/ᵈ:** no incluyen «y vio Dios que era bueno» en 1:8.
+- **LXX:** sí la incluye, con lo que suma una aparición más de la fórmula de aprobación.
+
+Hutzli presenta como explicación posible una armonización de la LXX con las demás secciones. También señala una explicación literaria alternativa para la ausencia en MT/SP: la formación de los espacios habitables aún no se habría completado hasta la aparición de mares y tierra seca en 1:9–10. Los fragmentos 4QGenʰ¹ y 4QGenᵏ no conservan la parte relevante para decidir esta cuestión.
+
+### 39.3 Sujeto de וַיַּבְדֵּל — Génesis 1:7
+
+El texto masorético dice וַיַּעַשׂ אֱלֹהִים אֶת־הָרָקִיעַ וַיַּבְדֵּל («Dios hizo la extensión y separó…»), pero el segundo verbo no repite un sujeto explícito. Por continuidad narrativa puede entenderse que Dios sigue siendo el sujeto; teóricamente, también se ha planteado si la extensión podría funcionar como sujeto de la separación, dado que en la orden de 1:6 la extensión es presentada como aquello que separa las aguas. La LXX explicita a Dios como sujeto en ambas acciones: καὶ διεχώρισεν ὁ θεός. Hutzli considera posible que esa explicitación resuelva la ambigüedad, o que la tradición proto-masorética haya omitido אלהים para evitar una tensión con el versículo 6.
+
+**Decisión provisional:** la página conserva «Dios hizo la extensión y separó…», lectura sintáctica natural por continuidad del sujeto explícito inmediato. El expediente registra que la forma hebrea no repite el sujeto y que la versión griega lo explicita. No se convierte la lectura griega en una palabra hebrea reconstruida.
+
+### 39.4 Consecuencia editorial
+
+No se modifica el texto español de 1:6–8 en esta pasada. La traducción actual sigue la secuencia del MT para la fórmula de cumplimiento y no inserta la aprobación de 1:8. La ambigüedad de sujeto de 1:7 queda documentada para revisión final. No hay evidencia suficiente para afirmar que 4QGenʰ¹ o 4QGenᵏ respalden una de las opciones en estos versículos, porque los fragmentos no conservan ese tramo.
+
+**Fuente:** Hutzli, *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40* (Mohr Siebeck, 2023), pp. 38–40, https://viewer.content-select.com/viewer/media/get/41263#page=51.
