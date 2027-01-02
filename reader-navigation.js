@@ -31,9 +31,11 @@ bookSelect.addEventListener("change",()=>{fillChapters(bookSelect.value);const n
 chapterSelect.addEventListener("change",()=>{const target=bookSelect.value+"-"+chapterSelect.value;if(available.has(target))location.href=target+".html"});
 verseSelect.addEventListener("change",()=>{const target=document.getElementById(verseSelect.value);if(target){target.scrollIntoView({behavior:"smooth",block:"center"});target.setAttribute("tabindex","-1");target.focus({preventScroll:true})}});
 
-/* Navegación secuencial entre todos los capítulos publicados */
-const orderedPages=DATA.books.flatMap(book=>Array.from({length:book.count},(_,i)=>book.slug+"-"+(i+1))).filter(page=>available.has(page));
-const pageIndex=orderedPages.indexOf(current);
+/* Navegación limitada al libro actual: no mezcla Génesis con Éxodo, etc. */
+const bookPages=DATA.pages
+ .filter(page=>page.startsWith(currentSlug+"-"))
+ .sort((a,b)=>Number(a.slice(a.lastIndexOf("-")+1))-Number(b.slice(b.lastIndexOf("-")+1)));
+const pageIndex=bookPages.indexOf(current);
 const navStyle=document.createElement("style");
 navStyle.textContent=`
 .chapter-navigation{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:30px 0 8px;padding-top:20px;border-top:1px solid var(--line,#e4e0d7);font-family:system-ui,-apple-system,Segoe UI,sans-serif}
@@ -46,8 +48,7 @@ navStyle.textContent=`
 document.head.appendChild(navStyle);
 const navElement=document.createElement("nav");
 navElement.className="chapter-navigation";
-navElement.setAttribute("aria-label","Navegación entre capítulos");
-function bookChapterLabel(page){const m=page.match(/^(.*)-(\d+)$/);const book=DATA.books.find(b=>b.slug===m[1]);return (book?book.name:m[1])+" "+m[2];}
+navElement.setAttribute("aria-label","Navegación entre capítulos de "+currentBook.name);
 function navLink(page,kind){
  const a=document.createElement("a");a.className="chapter-nav-button "+kind;a.href=page+".html";
  a.textContent=kind==="previous"?"← Capítulo anterior":"Siguiente capítulo →";return a;
@@ -55,11 +56,13 @@ function navLink(page,kind){
 function unavailable(kind,label){
  const s=document.createElement("span");s.className="chapter-nav-button unavailable "+kind;s.setAttribute("aria-disabled","true");s.textContent=label;return s;
 }
-if(pageIndex>0){const p=orderedPages[pageIndex-1];const a=navLink(p,"previous");if(p.slice(0,p.lastIndexOf("-"))!==currentSlug)a.textContent="← "+bookChapterLabel(p);navElement.appendChild(a);}
-else navElement.appendChild(unavailable("previous","← Capítulo anterior"));
+if(pageIndex>0)navElement.appendChild(navLink(bookPages[pageIndex-1],"previous"));
+else navElement.appendChild(unavailable("previous","← Inicio de "+currentBook.name));
 const home=document.createElement("a");home.className="chapter-nav-home";home.href="index.html";home.textContent="Biblioteca";navElement.appendChild(home);
-if(pageIndex>=0&&pageIndex<orderedPages.length-1){const p=orderedPages[pageIndex+1];const a=navLink(p,"next");if(p.slice(0,p.lastIndexOf("-"))!==currentSlug)a.textContent=bookChapterLabel(p)+" →";navElement.appendChild(a);}
-else navElement.appendChild(unavailable("next","Siguiente capítulo →"));
-const oldNav=document.querySelector(".chapter-navigation");if(oldNav)oldNav.replaceWith(navElement);else{const main=document.querySelector("main");if(main)main.appendChild(navElement);else document.body.appendChild(navElement);}
+if(pageIndex>=0&&pageIndex<bookPages.length-1)navElement.appendChild(navLink(bookPages[pageIndex+1],"next"));
+else navElement.appendChild(unavailable("next","Fin de capítulos publicados"));
+const oldNav=document.querySelector(".chapter-navigation");
+if(oldNav)oldNav.replaceWith(navElement);
+else{const main=document.querySelector("main");if(main)main.appendChild(navElement);else document.body.appendChild(navElement);}
 
 })();
