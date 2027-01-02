@@ -30,6 +30,6 @@ function showBook(book){
 }
 document.querySelectorAll(".tab").forEach(btn=>btn.addEventListener("click",()=>{testament=btn.dataset.testament;document.querySelectorAll(".tab").forEach(t=>{const active=t===btn;t.classList.toggle("active",active);t.setAttribute("aria-selected",String(active));});reader.hidden=true;grid.hidden=false;search.hidden=false;document.querySelector(".section-heading").classList.remove("reader-mode");render();}));
 search.addEventListener("input",render);
-document.querySelector("#themeToggle").addEventListener("click",()=>{const dark=document.body.classList.toggle("dark");document.querySelector("#themeToggle").setAttribute("aria-pressed",String(dark));});
+document.querySelector("#themeToggle").addEventListener("click",()=>{const light=document.body.classList.toggle("light");document.querySelector("#themeToggle").setAttribute("aria-pressed",String(!light));});
 document.querySelector("#closeReader").addEventListener("click",()=>{reader.hidden=true;grid.hidden=false;document.querySelector(".tabs").hidden=false;search.hidden=false;document.querySelector(".section-heading").classList.remove("reader-mode");});
 render();
