@@ -388,3 +388,16 @@ for (let chapter = 1; chapter <= 50; chapter++) {
 assert.equal(genesisVerseCounts.length, 50, "La tabla de control debe cubrir los 50 capítulos");
 assert.ok(app.includes("Array.from({length:50"), "La biblioteca debe exponer los 50 capítulos");
 console.log(`Auditoría integral correcta: 50 capítulos, ${genesisTotalVerses} versículos, ${genesisTotalSections} secciones narrativas, numeración continua, rangos completos, tres paneles, expedientes y navegación.`);
+
+// Validación del primer capítulo de Salmos integrado en la biblioteca.
+const psalms1 = readFileSync("salmos-1.html", "utf8");
+const psalms1Dossier = readFileSync("research/PSALM-1-DRAFT.md", "utf8");
+const psalms1Verses = [...psalms1.matchAll(/class="verse"><sup>(\\d+)<\\/sup>/g)]
+  .map(match => Number(match[1]));
+assert.equal(psalms1Verses.length, 6, "Salmos 1 debe contener seis versículos");
+assert.ok(psalms1Verses.every((number, index) => number === index + 1), "Salmos 1: numeración incompleta o repetida");
+assert.ok(app.includes('book==="Salmos"') && app.includes('window.location.href="salmos-1.html"'), "Salmos 1 debe estar conectado desde la biblioteca");
+assert.ok(psalms1.includes("research/PSALM-1-DRAFT.md"), "Salmos 1 debe enlazar su expediente");
+assert.ok(psalms1Dossier.includes("Westminster Leningrad Codex") && psalms1Dossier.includes("no certificada"), "El expediente debe identificar la base textual y el estado editorial");
+assert.ok(psalms1.includes("traducción inicial") && psalms1.includes("no está certificada"), "Salmos 1 debe mostrar su estado editorial sin certificación");
+console.log("Validación correcta: Salmos 1, seis versículos numerados, acceso desde la biblioteca, expediente y estado editorial.");
