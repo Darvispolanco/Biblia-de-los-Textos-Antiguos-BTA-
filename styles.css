@@ -24,3 +24,42 @@ body.light .chapter.available:hover{background:#f0eadb;color:var(--navy)}
 .book:focus-visible,.chapter:focus-visible,.tab:focus-visible,.close-reader:focus-visible,.icon-btn:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .reader-status{line-height:1.5}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Tipografía adaptativa: contraste reforzado en ambos temas */
+body.dark{
+  --ink:#f1f5f9;
+  --muted:#c2ccd8;
+}
+body.dark main{color:#f1f5f9}
+body.dark .intro,
+body.dark .notice p,
+body.dark .method p,
+body.dark .reader-status,
+body.dark .empty,
+body.dark .book small{color:#cbd5e1;font-weight:500}
+body.dark .book{color:#f1f5f9}
+body.dark .method h3,
+body.dark .section-heading h2,
+body.dark .reader-heading h2{color:#f1f5f9}
+body.light{
+  --ink:#172334;
+  --muted:#465365;
+}
+body.light main{color:#172334;font-weight:600}
+body.light .intro,
+body.light .notice p,
+body.light .method p,
+body.light .reader-status,
+body.light .empty,
+body.light .book small{color:#3f4b5b;font-weight:650}
+body.light .book,
+body.light .chapter.available,
+body.light .tab,
+body.light .reader-status{font-weight:700}
+body.light .method h3,
+body.light .section-heading h2,
+body.light .reader-heading h2{color:#14243a;font-weight:800}
+body.light input{color:#172334;font-weight:650}
+body.light input::placeholder{color:#596579;opacity:1;font-weight:600}
+body.light .notice{color:#172334}
+body.light .eyebrow{color:#80601e}
