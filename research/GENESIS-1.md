@@ -1054,8 +1054,8 @@ La Septuaginta no se tratará automáticamente como traducción libre ni como te
 |---|---|---|---|
 | 1:1–5 | 4QGenᵇ no presenta diferencias respecto del texto masorético en el tramo conservado, según Schmid. | Coincidencia de testigos en el fragmento conservado. | No afirmar que todos los manuscritos de Génesis coinciden; la afirmación se limita a 4QGenᵇ y 1:1–5. |
 | 1:6–8 | La LXX coloca καὶ ἐγένετο οὕτως al final de 1:6 y añade en 1:8 «y vio Dios que era bueno»; el MT ubica וַיְהִי־כֵן en 1:7 y no contiene esa evaluación en 1:8. El Pentateuco samaritano coincide aquí con el MT según la colación citada. | Diferencia versional; posible armonización de fórmulas, no Vorlage hebrea demostrada. | Mantener el texto masorético como texto base de trabajo y registrar la forma griega en aparato. No reconstruir un hebreo alternativo sin evidencia. |
-| 1:9 | MT y Pentateuco samaritano: מקום («lugar»); fragmento de Qumrán identificado en la nota consultada como IAA Plate 275, Fragment 1: מקוה («reunión/acumulación»); LXX: συναγωγήν («reunión»). | Variante hebrea atestiguada en Qumrán y correspondencia versional griega. | Registrar como variante real relevante. No reemplazar מקום sin evaluar imagen del fragmento, lectura paleográfica, contexto y genealogía de testigos. |
-| 1:14–15 | MT sitúa להבדיל... en 1:14 sin la cláusula «para alumbrar sobre la tierra» en ese punto; el Pentateuco samaritano incluye להאיר על הארץ en 1:15; la LXX presenta una cláusula de alumbrar en 1:14. | Diferencia de ubicación y formulación; puede reflejar armonización o Vorlage diferente. | No insertar la cláusula en el texto base sin aparato crítico. Registrar que la diferencia no se resuelve con traducciones modernas. |
+| 1:9 | MT y Pentateuco samaritano: מקום («lugar»); 4QGenh1 (4Q8; DJD XII, pp. 61–62, pl. XII; PAM 42.723; ROC 275), que conserva Génesis 1:8–10: מקוה («reunión/acumulación»); LXX: συναγωγήν («reunión»). | Variante hebrea atestiguada en Qumrán y correspondencia versional griega. | Registrar como variante real relevante. No reemplazar מקום sin evaluar imagen del fragmento, lectura paleográfica, contexto y genealogía de testigos. |
+| 1:14–15 | MT sitúa להבדיל בין היום ובין הלילה en 1:14 y להאיר על הארץ en 1:15. El Pentateuco samaritano presenta להאיר על הארץ y להבדיל בין היום ובין הלילה en 1:14, y vuelve a presentar להאיר על הארץ en 1:15. La LXX contiene en 1:14 una formulación ampliada que incluye εἰς φαῦσιν ἐπὶ τῆς γῆς («para iluminar sobre la tierra») y καὶ ἄρχειν τῆς ἡμέρας καὶ τῆς νυκτὸς («y gobernar el día y la noche»); en 1:15 conserva también una cláusula de iluminación sobre la tierra. | Diferencia de ubicación y formulación; puede reflejar armonización o Vorlage diferente. | No insertar la cláusula en el texto base sin aparato crítico. Registrar que la diferencia no se resuelve con traducciones modernas. |
 | 1:20 | La LXX añade καὶ ἐγένετο οὕτως («y fue así») al cierre de la orden; no está en el MT según la colación consultada. | Posible armonización con la fórmula de cumplimiento repetida en el capítulo. | Nota de variante versional; no reconstruir automáticamente una cláusula hebrea omitida. |
 | 1:27 | La LXX presenta κατ’ εἰκόνα θεοῦ («a imagen de Dios») donde el MT repite בְּצַלְמוֹ בְּצֶלֶם אֱלֹהִים («en su imagen, a imagen de Dios»). | Omisión o condensación versional; no se demuestra por sí sola una Vorlage hebrea más corta. | Conservar la repetición masorética en el texto base y consignar la lectura griega. |
 | 1:28 | La LXX representa וַיֹּאמֶר לָהֶם אֱלֹהִים («y Dios les dijo») mediante λέγων («diciendo») y presenta material adicional respecto de la formulación masorética. | Diferencia versional; la posibilidad de Vorlage distinta debe permanecer abierta. | No armonizar el hebreo con la forma griega. Examinar aparato de la LXX y testigos hebreos antes de cualquier decisión. |
@@ -1255,3 +1255,61 @@ Por tanto, **no es metodológicamente válido emitir la certificación crítica 
 **Estado final de esta auditoría:** 31/31 versículos presentes; revisión lingüística adicional aplicada; aparato crítico integral no demostrado; verificación paleográfica integral no demostrada; dictamen independiente pendiente; **CERTIFICACIÓN DEFINITIVA: NO APROBADA**.
 
 Este dictamen no declara defectuosa toda la traducción ni invalida la primera edición publicada. Delimita con precisión lo que se ha revisado y lo que todavía no puede certificarse.
+
+
+## 38. Segunda pasada de colación documentada — Génesis 1:9, 1:14–15 y 1:30
+
+**Fecha:** 1 de enero de 2027. Esta actualización añade evidencia académica y corrige una correspondencia verbal detectada en el texto español. No equivale a la consulta completa de BHQ, Göttingen ni de toda la edición crítica samaritana.
+
+### 38.1 Génesis 1:9 — מָקוֹם / מִקְוֶה
+
+La colación publicada por Jürg Hutzli distingue las siguientes lecturas:
+
+- MT, Pentateuco Samaritano y 4QGenᵇ: מָקוֹם («lugar»).
+- 4QGenʰ¹: fragmento con מקוה («reunión»), identificado en DJD XII como 4Q8 / 4QGenʰ¹, fragmento de Génesis 1:8–10.
+- LXX: συναγωγήν, equivalente coherente con מקוה.
+
+Hutzli observa que la LXX traduce מָקוֹם por τόπος en las otras 47 apariciones de מָקוֹם en Génesis, mientras que en Levítico 11:36 traduce מקוה con συναγωγή. La coincidencia de 4QGenʰ¹ con la lectura griega confirma que la variante griega refleja una forma hebrea, no una mera elección libre del traductor. Sin embargo, Hutzli señala que ambas lecturas hebreas encajan en el contexto y que la similitud gráfica entre las letras finales pudo facilitar una confusión. La antigüedad relativa de מָקוֹם y מקוה no queda resuelta por esa evidencia.
+
+**Decisión:** conservar «un solo lugar» en el texto de trabajo mientras no se evalúe el conjunto de testigos y la evidencia paleográfica de forma suficiente. La lectura «reunión» queda registrada como variante hebrea antigua, no como error de traducción.
+
+### 38.2 Génesis 1:9 — cláusula de cumplimiento adicional
+
+Debe separarse la variante del sustantivo anterior de la cláusula adicional que describe la reunión efectiva de las aguas y la aparición de la tierra seca:
+
+- MT, SP, 4QGenᵇ y 4QGenᵍ: no contienen la cláusula adicional en el texto conservado.
+- LXX: contiene la cláusula de cumplimiento.
+- 4QGenᵏ (4Q10): el fragmento es asociado por Hutzli con esta lectura; el autor formula la atribución con cautela («muy probablemente»).
+
+Hutzli recoge el argumento de que la forma de la cláusula griega refleja una Vorlage hebrea, y la diferencia entre la formulación de la orden y la del cumplimiento no parece una simple repetición armonizadora del traductor. También registra la explicación paleográfica propuesta por Davila: la cláusula pudo perderse en una línea de transmisión por salto visual entre formas semejantes de ויקוו y ויקרא. Esta explicación es una hipótesis textual, no una observación directa del acto de copia.
+
+**Decisión:** no insertar la cláusula en la traducción base todavía. Debe registrarse como variante extensa antigua con apoyo de LXX y probable apoyo de 4QGenᵏ; su prioridad frente al texto más breve requiere evaluación crítica.
+
+### 38.3 Génesis 1:14–15 — distribución de las cláusulas
+
+La descripción anterior del expediente era demasiado resumida. La comparación de las transcripciones hebreas y griegas permite precisar:
+
+- **MT:** 1:14 contiene להבדיל בין היום ובין הלילה («para separar entre el día y la noche»); 1:15 contiene להאיר על הארץ («para alumbrar sobre la tierra»).
+- **Pentateuco Samaritano:** 1:14 contiene להאיר על הארץ y להבדיל בין היום ובין הלילה; 1:15 vuelve a contener להאיר על הארץ.
+- **LXX:** 1:14 presenta una formulación ampliada que incluye εἰς φαῦσιν ἐπὶ τῆς γῆς («para iluminar sobre la tierra») y καὶ ἄρχειν τῆς ἡμέρας καὶ τῆς νυκτὸς («y gobernar el día y la noche»); 1:15 también contiene una cláusula de iluminación sobre la tierra.
+
+La reproducción digital del manuscrito Rylands Samaritan Pentateuch MS 1, folio p002, ofrece evidencia visual del texto samaritano. La propia ficha de Masoretica aclara que su transcripción de referencia procede de Dublin CBL 751 y MS Garizim 1, mientras que el folio mostrado corresponde al alineamiento del manuscrito Rylands. Por ello, la imagen es evidencia manuscrita primaria, pero la transcripción que la acompaña no debe atribuirse sin matices a ese folio concreto.
+
+**Decisión:** mantener la distribución masorética en la traducción base y registrar las expansiones/duplicaciones samaritanas y griegas en el aparato. No se ha demostrado aún cuál distribución representa la forma más antigua.
+
+### 38.4 Génesis 1:30 — tiempo verbal elíptico
+
+El texto hebreo de 1:30 no repite un verbo finito después de la lista de destinatarios; la cláusula continúa el acto de dar expresado en 1:29 mediante נָתַתִּי («he dado»). La redacción española anterior «les doy» convertía la continuación en presente y rompía la continuidad verbal con 1:29.
+
+Se corrigió la página de lectura a **«también les he dado toda planta verde como alimento»**, haciendo explícita en español la elipsis del verbo de 1:29. La formulación no añade un segundo verbo hebreo; expresa el verbo que el contexto recupera.
+
+### 38.5 Fuentes nuevas registradas
+
+- Hutzli, Jürg. *The Origins of P: Literary Profiles and Strata of the Priestly Texts in Genesis 1–Exodus 40*. Mohr Siebeck, 2023, pp. 38–42 (variantes de Génesis 1:9 y discusión textual). Vista digital: https://viewer.content-select.com/viewer/media/get/41263#page=51
+- Davila, James R. «New Qumran Readings for Genesis One», en *Of Scribes and Scrolls* (1990), pp. 3–11; referencia recogida por Hutzli y por la bibliografía de Qumrán.
+- Davila, James R. «4QGenᵍ» y «4QGenʰ¹», en *Qumran Cave 4.VII: Genesis to Numbers*, DJD XII (1994), pp. 57–62, lámina XII.
+- Rylands Samaritan Pentateuch MS 1, folio p002, Génesis 1:14: https://www.masoretica.org/?book=Genesis&chapter=1&manuscript=samaritan&verse=14
+- Texto paralelo de Génesis 1:14–15 y registro de testigos: https://tanakh.info/gn1-14 y https://tanakh.info/gn1-15
+- NETS, *A New English Translation of the Septuagint*, Génesis, 1:14–15: https://ccat.sas.upenn.edu/nets/edition/01-gen-nets.pdf
+
+**Resultado de esta fase:** tres loci reciben documentación más precisa y se corrige el tiempo verbal de 1:30. No se modifica el texto base en 1:9 ni 1:14–15 porque las variantes requieren decisión crítica adicional. La certificación definitiva continúa pendiente de aparatos completos, verificación paleográfica integral y revisión independiente.
