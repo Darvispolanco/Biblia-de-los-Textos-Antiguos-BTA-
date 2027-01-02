@@ -15,7 +15,7 @@
 | 5 | Hechos | Griego | `hechos-1.html` | `research/ACTS-1-DRAFT.md` | Publicado; traducción inicial (26/26 versículos) |
 | 6 | Génesis | Hebreo | `genesis-1.html` | `research/GENESIS-1.md` | Publicado; edición inicial |
 | 7 | 1 Corintios | Griego | `1-corintios-1.html` | `research/1CORINTHIANS-1-DRAFT.md` | Publicado; traducción inicial (31/31 versículos) |
-| 8 | Lucas | Griego | Pendiente | Pendiente | No iniciado |
+| 8 | Lucas | Griego | `lucas-1.html` | `research/LUKE-1-DRAFT.md` | Publicado; traducción inicial (80/80 versículos) |
 | 9 | Hebreos | Griego | Pendiente | Pendiente | No iniciado |
 | 10 | Isaías | Hebreo | Pendiente | Pendiente | No iniciado |
 | 11 | Efesios | Griego | Pendiente | Pendiente | No iniciado |
@@ -43,7 +43,7 @@ La certificación crítica es una fase posterior y separada. No se debe etiqueta
 ## Conteo de control
 
 - Libros prioritarios: 20.
-- Páginas de capítulo 1 publicadas dentro del lote prioritario: 7 (Juan, Salmos, Romanos, Mateo, Hechos, Génesis y 1 Corintios).
+- Páginas de capítulo 1 publicadas dentro del lote prioritario: 8 (Juan, Salmos, Romanos, Mateo, Hechos, Génesis, 1 Corintios y Lucas).
 - Expediente de investigación parcial (Deuteronomio 1:1–18); no equivale a traducción ni publicación.
-- Capítulos restantes para completar el primer lote: 13; Deuteronomio sigue pendiente de traducción completa y página web.
+- Capítulos restantes para completar el primer lote: 12; Deuteronomio sigue pendiente de traducción completa y página web.
 - Capítulo 2: bloqueado hasta completar el lote de capítulo 1.
